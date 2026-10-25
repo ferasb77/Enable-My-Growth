@@ -19,6 +19,13 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# Local browser profiles and one-off audit evidence
+/.tmp-edge-tech-local/
+/.tmp-edge-tech-diagnostic/
+/.tmp.driveupload/
+/screenshots/
+/design-references/
+
 # Environment
 .env
 .env*.local

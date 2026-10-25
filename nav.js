@@ -13,7 +13,7 @@
 
   const current      = location.pathname.split('/').pop() || 'index.html';
   const insightPages = current === 'ideas.html' || current.startsWith('essay-');
-  const techPages    = current === 'tech.html' || current === 'ai-thinking-studio.html' || current === 'contextual.html' || current === 'capability-os.html' || current === 'phys-valid.html' || current === 'lebtech.html';
+  const techPages    = current === 'tech.html' || current === 'ai-thinking-studio.html' || current === 'contextual.html' || current === 'capability-os.html' || current === 'phys-valid.html';
 
   /* Approved dimensional Möbius, cropped responsively from the brand hero asset. */
   const symbolSVG = `<span aria-hidden="true" style="display:block;width:48px;height:42px;flex:0 0 48px;background:url('emg-mobius-hero.png') right center / auto 42px no-repeat;"></span>`;
@@ -36,7 +36,7 @@
       }).join('')}
     </ul>
     <div class="nav-right">
-      <a href="contact.html" class="nav-cta-mobile btn btn-gold" style="display:none;">Talk</a>
+      <a href="contact.html" class="nav-cta-mobile btn btn-gold" style="display:none;">Begin a Conversation</a>
       <button class="nav-toggle" id="nav-toggle" type="button"
         aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -82,7 +82,7 @@
           <ul>
             <li><a href="work.html">Work with Feras</a></li>
             <li><a href="training.html">Workshops &amp; Facilitation</a></li>
-            <li><a href="tech.html#custom-solutions">Custom Technology Solutions</a></li>
+            <li><a href="tech.html#tv2-contact">Custom Technology Solutions</a></li>
             <li><a href="contact.html">Begin a conversation</a></li>
           </ul>
         </div>
@@ -90,8 +90,8 @@
           <h4>More</h4>
           <ul>
             <li><a href="books.html">Books</a></li>
-            <li><a href="resources.html">Resources</a></li>
             <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
           </ul>
         </div>
       </div>

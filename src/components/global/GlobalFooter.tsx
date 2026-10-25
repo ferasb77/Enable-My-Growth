@@ -81,7 +81,7 @@ export function GlobalFooter() {
                 <a href="/training.html">Workshops &amp; Facilitation</a>
               </li>
               <li>
-                <a href="/tech.html#custom-solutions">Custom Technology Solutions</a>
+                <a href="/tech.html#tv2-contact">Custom Technology Solutions</a>
               </li>
               <li>
                 <a href="/contact.html">Begin a conversation</a>
@@ -96,10 +96,10 @@ export function GlobalFooter() {
                 <a href="/books.html">Books</a>
               </li>
               <li>
-                <a href="/resources.html">Resources</a>
+                <a href="/privacy.html">Privacy</a>
               </li>
               <li>
-                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
               </li>
             </ul>
           </div>
