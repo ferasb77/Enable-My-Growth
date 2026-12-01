@@ -5,19 +5,18 @@
    Markup lives in nav.js (shared pages), the inline headers of the v3 pages,
    and src/components/global/GlobalNav.tsx + GlobalFooter.tsx (tech page).
    ═══════════════════════════════════════════════════════════════════════════ */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
-  --chrome-bg: rgba(8, 8, 12, 0.9);
+  --chrome-bg: rgba(10, 10, 15, 0.92);
   --chrome-gold: #C9A96E;
   --chrome-gold-glow: #E8CCA0;
-  --chrome-gold-dim: #796440;
+  --chrome-gold-dim: #9A8156;
   --chrome-hairline: rgba(201, 169, 110, 0.14);
   --chrome-text: #EDEAE3;
   --chrome-bright: #FFFFFF;
   --chrome-muted: #9E9EAF;
   --chrome-link: #B5B5C6;
-  --chrome-dim: #5C5C70;
+  --chrome-dim: #7C7C90;
   --chrome-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --chrome-mono: 'JetBrains Mono', monospace;
 }
@@ -44,13 +43,14 @@ nav#site-nav.emg-chrome {
 nav#site-nav.emg-chrome *, nav#site-nav.emg-chrome *::before, nav#site-nav.emg-chrome *::after { box-sizing: border-box; }
 
 #site-nav.emg-chrome .nav-brand {
-  display: flex; align-items: center; gap: 0.9rem;
+  display: flex; align-items: center; gap: 0.1rem;
   text-decoration: none; color: var(--chrome-bright);
   flex: 0 0 auto;
 }
 #site-nav.emg-chrome .nav-brand-symbol {
-  display: block; width: 44px; height: 40px; flex: 0 0 44px;
-  background: url('/emg-mobius-hero.png') right center / auto 40px no-repeat;
+  display: block; width: 120px; height: 60px; flex: 0 0 120px;
+  background: url('/emg-3d-nav-dark-192x96.png') center / 120px 60px no-repeat;
+  mix-blend-mode: lighten;
 }
 #site-nav.emg-chrome .nav-brand-copy { display: flex; flex-direction: column; line-height: 1.15; }
 #site-nav.emg-chrome .nav-brand-copy b {
@@ -118,7 +118,7 @@ nav#site-nav.emg-chrome *, nav#site-nav.emg-chrome *::before, nav#site-nav.emg-c
 
 /* ── FOOTER ─────────────────────────────────────────────────────────────── */
 footer.emg-footer {
-  background: #08080d;
+  background: #0A0A0F;
   border-top: 1px solid var(--chrome-hairline);
   padding: clamp(4rem, 8vh, 6rem) 0 0;
   margin: 0;
@@ -135,8 +135,9 @@ footer.emg-footer .emg-footer-grid {
 footer.emg-footer .emg-footer-brand-col { display: flex; flex-direction: column; gap: 1.2rem; }
 footer.emg-footer .nav-brand { display: flex; align-items: center; gap: 0.9rem; text-decoration: none; color: var(--chrome-bright); }
 footer.emg-footer .nav-brand-symbol {
-  display: block; width: 44px; height: 40px; flex: 0 0 44px;
-  background: url('/emg-mobius-hero.png') right center / auto 40px no-repeat;
+  display: block; width: 120px; height: 60px; flex: 0 0 120px;
+  background: url('/emg-3d-nav-dark-192x96.png') center / 120px 60px no-repeat;
+  mix-blend-mode: lighten;
 }
 footer.emg-footer .nav-brand-copy { display: flex; flex-direction: column; line-height: 1.15; }
 footer.emg-footer .nav-brand-copy b { font-family: var(--chrome-sans); font-size: 1.05rem; font-weight: 500; letter-spacing: 0.02em; color: var(--chrome-bright); }
@@ -167,7 +168,7 @@ footer.emg-footer .emg-footer-bottom {
   #site-nav.emg-chrome .nav-center-links.open {
     display: flex; flex-direction: column; align-items: stretch;
     position: absolute; top: 100%; left: 0; right: 0;
-    background: #08080C;
+    background: #0A0A0F;
     backdrop-filter: none; -webkit-backdrop-filter: none;
     padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem); gap: 0.25rem;
     border-bottom: 1px solid rgba(201, 169, 110, 0.2);
@@ -185,7 +186,7 @@ footer.emg-footer .emg-footer-bottom {
 @media (max-width: 768px) {
   nav#site-nav.emg-chrome { height: 60px; padding: 0 1.25rem !important; }
   #site-nav.emg-chrome .btn-nav-cta { display: none; }
-  #site-nav.emg-chrome .nav-brand-symbol { width: 38px; height: 34px; flex-basis: 38px; background-size: auto 34px; }
+  #site-nav.emg-chrome .nav-brand-symbol { width: 96px; height: 48px; flex-basis: 96px; background-size: 96px 48px; }
   footer.emg-footer .emg-footer-grid { grid-template-columns: 1fr; }
   footer.emg-footer .emg-footer-bottom { flex-direction: column; text-align: center; gap: 0.75rem; }
 }

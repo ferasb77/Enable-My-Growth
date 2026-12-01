@@ -14,10 +14,11 @@
   <link rel="apple-touch-icon" href="favicon-128.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="site-v3.css" />
   <link rel="stylesheet" href="site-chrome.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://enablemygrowth.com/#org", "name": "Enable My Growth", "url": "https://enablemygrowth.com/", "logo": "https://enablemygrowth.com/emg-3d-nav-dark-192x96.png", "slogan": "Perspective changes what becomes possible.", "founder": {"@id": "https://enablemygrowth.com/#feras"}, "areaServed": ["Qatar", "United Arab Emirates", "Saudi Arabia", "Kuwait", "Oman", "Lebanon", "Sudan", "Ethiopia"], "description": "Leadership, management, assessment, commercial and AI capability development programs for organizations across the GCC and MENA."}, {"@type": "Person", "@id": "https://enablemygrowth.com/#feras", "name": "Feras Banna", "jobTitle": "Founder and Lead Facilitator", "worksFor": {"@id": "https://enablemygrowth.com/#org"}, "url": "https://enablemygrowth.com/about.html", "image": "https://enablemygrowth.com/feras-banna.jpg", "knowsAbout": ["Leadership development", "Hogan assessment", "Saville assessment", "Executive coaching", "Facilitation", "AI in the workplace"]}, {"@type": "WebSite", "url": "https://enablemygrowth.com/", "name": "Enable My Growth", "publisher": {"@id": "https://enablemygrowth.com/#org"}}]}</script>
 </head>
 <body>
 
@@ -91,7 +92,7 @@
             
             <!-- Standalone High-Res Landscape Plate (Human Silhouette + Horizon Glow) -->
             <div class="hero-landscape-frame" aria-hidden="true">
-              <img src="emg-hero-landscape.jpg" alt="Human figure on mountain summit gazing toward the illuminated horizon" class="hero-landscape-img" />
+              <picture><source srcset="emg-hero-landscape.webp" type="image/webp" /><img fetchpriority="high" src="emg-hero-landscape.jpg" alt="Human figure on mountain summit gazing toward the illuminated horizon" class="hero-landscape-img" /></picture>
             </div>
 
             <!-- Warm Horizon Glow Core -->
@@ -305,42 +306,42 @@
         </div>
 
         <div class="v3-cap-grid">
-          <a class="v3-cap-card" href="capabilities.html#capabilities">
+          <a class="v3-cap-card" href="capabilities.html#leadership">
             <span class="v3-cap-num">01</span>
             <h3>Leadership &amp; People Management</h3>
             <p>Build managers and leaders who get performance through people.</p>
             <ul><li>Leadership development programs</li><li>Managing performance</li><li>Leading change</li></ul>
             <span class="v3-cap-more">View programs &rarr;</span>
           </a>
-          <a class="v3-cap-card" href="capabilities.html#capabilities">
+          <a class="v3-cap-card" href="capabilities.html#communication">
             <span class="v3-cap-num">02</span>
             <h3>Communication, Coaching &amp; Influence</h3>
             <p>Strengthen how leaders inform, persuade, coach and resolve conflict.</p>
             <ul><li>Communicating with influence</li><li>Coaching skills for leaders</li><li>Negotiation</li></ul>
             <span class="v3-cap-more">View programs &rarr;</span>
           </a>
-          <a class="v3-cap-card" href="capabilities.html#assessment">
+          <a class="v3-cap-card" href="capabilities.html#talent-assessment">
             <span class="v3-cap-num">03</span>
             <h3>Talent Assessment &amp; Performance</h3>
             <p>Equip HR and line leaders to assess, select and develop talent on evidence.</p>
             <ul><li>Assessment centers</li><li>Competency-based interviewing</li><li>Hogan practitioner workshops</li></ul>
             <span class="v3-cap-more">View programs &rarr;</span>
           </a>
-          <a class="v3-cap-card" href="capabilities.html#capabilities">
+          <a class="v3-cap-card" href="capabilities.html#decisions">
             <span class="v3-cap-num">04</span>
             <h3>Decisions &amp; Organizational Effectiveness</h3>
             <p>Improve how people solve problems, decide under pressure and deliver results.</p>
             <ul><li>Problem solving and decision making</li><li>Planning and delivering results</li><li>Business ethics and professional judgment</li></ul>
             <span class="v3-cap-more">View programs &rarr;</span>
           </a>
-          <a class="v3-cap-card" href="capabilities.html#capabilities">
+          <a class="v3-cap-card" href="capabilities.html#sales">
             <span class="v3-cap-num">05</span>
             <h3>Sales &amp; Customer Excellence</h3>
             <p>Lift commercial and service performance, outside and inside the organization.</p>
             <ul><li>Consultative selling</li><li>Managing sales teams</li><li>Service excellence</li></ul>
             <span class="v3-cap-more">View programs &rarr;</span>
           </a>
-          <a class="v3-cap-card" href="capabilities.html#capabilities">
+          <a class="v3-cap-card" href="capabilities.html#ai">
             <span class="v3-cap-num">06</span>
             <h3>Modern Workplace &amp; AI</h3>
             <p>Help professionals use AI productively and think well alongside it.</p>
@@ -554,10 +555,11 @@
       </div>
 
       <div class="emg-footer-bottom">
-        <span>&copy; 2026 Enable My Growth. All rights reserved.</span>
-        <span>Founder-Led Practice &middot; GCC &amp; MENA</span>
+        <span>&copy; <span class="js-year">2026</span> Enable My Growth. All rights reserved.</span>
+        <span>Perspective changes what becomes possible.</span>
       </div>
     </div>
+    <script>document.querySelectorAll(".js-year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
   </footer>
 
 

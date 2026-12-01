@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from 'next';
 import React from 'react';
+import Script from 'next/script';
 import '../../style.css';
 import '../../site-chrome.css';
 
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
     title: 'Enable My Growth Tech — Where expertise becomes technology.',
     description: 'AI-enabled platforms, decision systems, and custom digital tools built around organizational capability and human judgment.',
     url: 'https://enablemygrowth.com/tech.html',
-    images: ['/emg-mobius-hero.png'],
+    images: ['/og-image.jpg'],
   },
   icons: {
     icon: [
@@ -43,6 +44,7 @@ export default function RootLayout({
       </head>
       <body className="tech-page-body">
         {children}
+        <Script src="/analytics.js" strategy="afterInteractive" />
       </body>
     </html>
   );

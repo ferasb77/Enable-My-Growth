@@ -58,7 +58,7 @@ export function GlobalFooter() {
 
       <div className="emg-footer-bottom">
         <span>&copy; {new Date().getFullYear()} Enable My Growth. All rights reserved.</span>
-        <span>Founder-Led Practice &middot; GCC &amp; MENA</span>
+        <span>Perspective changes what becomes possible.</span>
       </div>
     </div>
   </footer>

@@ -1,99 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Feras Banna — Enable My Growth</title>
   <meta name="description" content="Feras Banna designs and delivers leadership and capability development programs for 85 organizations across eight countries. Certified Hogan and Saville practitioner, executive coach, keynote speaker and author." />
   <link rel="canonical" href="https://enablemygrowth.com/about.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About Feras Banna — Enable My Growth" />
+  <meta property="og:description" content="Feras Banna designs and delivers leadership and capability development programs for 85 organizations across eight countries. Certified Hogan and Saville practitioner, executive coach, keynote speaker and author." />
+  <meta property="og:url" content="https://enablemygrowth.com/about.html" />
+  <meta property="og:image" content="https://enablemygrowth.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="apple-touch-icon" href="favicon-128.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="site-v3.css" />
   <style>
-    .about-layout { align-items:start; display:grid; gap:6rem; grid-template-columns:1fr 360px; margin:0 auto; max-width:1080px; padding:0 3rem; }
-    .portrait-block { position:sticky; top:7rem; }
-    .portrait-frame { border:1px solid var(--border); margin-bottom:1.5rem; overflow:hidden; }
-    .portrait-frame img { display:block; width:100%; }
-    .portrait-creds { color:var(--muted); font-size:.78rem; line-height:1.9; }
-    .about-body-section { border-top:1px solid var(--border2); padding:2.8rem 0; }
-    .about-body-section:first-child { border-top:0; padding-top:0; }
-    .about-section-label { color:var(--subtle); font-size:.65rem; letter-spacing:.2em; margin-bottom:1.2rem; text-transform:uppercase; }
-    .stats-row { border-top:1px solid var(--border2); display:grid; gap:1.5rem; grid-template-columns:repeat(3,1fr); margin-top:2rem; padding-top:2rem; }
-    .stat-val { color:var(--gold); font-family:'Cormorant Garamond',serif; font-size:2.8rem; font-weight:300; line-height:1; }
-    .stat-label { color:var(--muted); font-size:.66rem; letter-spacing:.1em; margin-top:.35rem; text-transform:uppercase; }
-    @media(max-width:900px){.about-layout{grid-template-columns:1fr;gap:3rem;padding:0 1.5rem}.portrait-block{position:static}.stats-row{grid-template-columns:1fr 1fr}}
-    .cred-list { list-style:none; margin:0; padding:0; }
-    .cred-list li { border-bottom:1px solid var(--border2); color:var(--text, #EDEAE3); font-size:.95rem; line-height:1.7; padding:.85rem 0; }
-    .clients-section { border-top:1px solid var(--border2); padding:6rem 0; }
-    .client-countries { columns:3; column-gap:3rem; margin-top:3.5rem; }
-    .client-country { break-inside:avoid; margin-bottom:2.5rem; }
-    .client-country h3 { border-bottom:1px solid var(--border); color:var(--gold); font-family:'Cormorant Garamond',serif; font-size:1.5rem; font-weight:400; margin:0 0 .8rem; padding-bottom:.6rem; }
-    .client-country h3 span { color:var(--subtle); font-family:Inter,sans-serif; font-size:.7rem; letter-spacing:.12em; margin-left:.4rem; }
-    .client-country ul { list-style:none; margin:0; padding:0; }
-    .client-country li { color:var(--muted); font-size:.9rem; line-height:1.55; padding:.3rem 0; }
-    @media(max-width:1000px){ .client-countries{columns:2} } @media(max-width:640px){ .client-countries{columns:1} .stats-row{grid-template-columns:1fr 1fr} }
-    .stats-row { grid-template-columns:repeat(5,1fr) !important; }
-    @media(max-width:900px){ .stats-row{grid-template-columns:repeat(3,1fr) !important} } @media(max-width:560px){ .stats-row{grid-template-columns:1fr 1fr !important} }
+    .v3-about-hero { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: end; }
+    .v3-about-hero .emg-portrait-frame { max-width: 360px; justify-self: end; width: 100%; }
+    .v3-countries-grid { columns: 3; column-gap: clamp(2rem, 4vw, 4rem); }
+    .v3-country { break-inside: avoid; margin: 0 0 2.5rem; }
+    .v3-country h3 { font-family: var(--emg-serif); font-size: 1.6rem; font-weight: 400; color: var(--emg-text-bright); margin: 0 0 .9rem; padding-bottom: .7rem; border-bottom: 1px solid var(--emg-gold-border); display: flex; justify-content: space-between; align-items: baseline; }
+    .v3-country h3 span { font-family: var(--emg-mono); font-size: .66rem; letter-spacing: .16em; color: var(--emg-gold-dim); }
+    .v3-country ul { list-style: none; margin: 0; padding: 0; }
+    .v3-country li { font-size: .92rem; line-height: 1.5; color: var(--emg-text-muted); padding: .32rem 0; }
+    .v3-contact-layout { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }
+    .v3-contact-direct { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--emg-gold-border); font-size: .95rem; color: var(--emg-text-muted); line-height: 1.8; }
+    .v3-contact-direct a { color: var(--emg-gold); text-decoration: none; }
+    .v3-form-card { background: var(--emg-surface); border: 1px solid var(--emg-gold-hairline); padding: clamp(1.75rem, 3.5vw, 2.75rem); }
+    .v3-form-card .form-group label { font-family: var(--emg-mono); font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--emg-text-muted); }
+    @media (max-width: 1024px) { .v3-about-hero, .v3-contact-layout { grid-template-columns: 1fr; } .v3-about-hero .emg-portrait-frame { justify-self: start; max-width: 300px; } .v3-countries-grid { columns: 2; } }
+    @media (max-width: 640px) { .v3-countries-grid { columns: 1; } }
   </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://enablemygrowth.com/#feras", "name": "Feras Banna", "jobTitle": "Founder and Lead Facilitator", "worksFor": {"@type": "Organization", "@id": "https://enablemygrowth.com/#org", "name": "Enable My Growth"}, "url": "https://enablemygrowth.com/about.html", "image": "https://enablemygrowth.com/feras-banna.jpg", "knowsAbout": ["Leadership development", "Hogan assessment", "Saville assessment", "Executive coaching", "Facilitation", "AI in the workplace"]}</script>
   <link rel="stylesheet" href="site-chrome.css" />
 </head>
 <body>
+
+  <nav id="site-nav" class="emg-chrome" aria-label="Primary navigation">
+    <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
+      <span class="nav-brand-symbol" aria-hidden="true"></span>
+      <span class="nav-brand-copy">
+        <b>Enable My <span>Growth</span></b>
+        <small>Feras Banna</small>
+      </span>
+    </a>
+
+    <ul class="nav-center-links" id="nav-links">
+      <li><a href="capabilities.html">Capabilities</a></li>
+      <li><a href="how-i-work.html">How I Work</a></li>
+      <li><a href="about.html" class="active" aria-current="page">About</a></li>
+      <li><a href="ideas.html">Insights</a></li>
+      <li class="v3-nav-tech-item"><a href="tech.html" class="v3-nav-tech">EMG Technology <span aria-hidden="true">&#8599;</span></a></li>
+      <li class="nav-cta-item"><a href="contact.html">Discuss a Program</a></li>
+    </ul>
+
+    <div class="nav-right-actions">
+      <a href="tech.html" class="v3-nav-tech v3-nav-tech-desktop">EMG Technology <span aria-hidden="true">&#8599;</span></a>
+      <a href="contact.html" class="btn-nav-cta">Discuss a Program</a>
+      <button class="nav-mobile-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
   <main>
-    <header class="page-hero"><div class="container"><p class="eyebrow mb-sm">About</p><h1 class="display display-xl" style="max-width:760px;">The person behind Enable My Growth.</h1><p class="lead mt-md" style="max-width:670px;">Feras Banna designs and delivers leadership and capability development programs for organizations across the GCC and MENA.</p></div></header>
-    <section>
-      <div class="about-layout">
-        <div>
-          <div class="about-body-section">
-            <div class="about-section-label">Professional practice</div>
-            <p>For more than twenty-five years, I have supported leaders, teams, and organizations across eight countries—in government, banking, energy, healthcare, telecommunications, infrastructure, and the private sector. The settings have varied—executive assessment, leadership development, organizational effectiveness, facilitated dialogue, and advisory work—but one question keeps returning:</p>
-            <p class="lead">What conditions are shaping the judgment we are seeing here?</p>
-            <p>That question became the foundation of Enable My Growth: a founder-led practice that designs and delivers leadership, management, assessment, commercial and AI capability programs, built around the context people actually work in.</p>
-            <div class="stats-row"><div><div class="stat-val">25+</div><div class="stat-label">Years' experience</div></div><div><div class="stat-val">1,000+</div><div class="stat-label">Professionals trained a year</div></div><div><div class="stat-val">100+</div><div class="stat-label">Leaders coached a year</div></div><div><div class="stat-val">85</div><div class="stat-label">Client organizations</div></div><div><div class="stat-val">8</div><div class="stat-label">Countries</div></div></div>
+    <header class="v3-page-hero">
+      <div class="emg-bound">
+        <div class="v3-about-hero">
+          <div>
+            <div class="hero-eyebrow"><div class="hero-eyebrow-line" aria-hidden="true"></div><span class="hero-eyebrow-text">About</span></div>
+            <h1>Feras Banna, founder and <em>lead facilitator.</em></h1>
+            <p class="v3-lead">I design and deliver leadership and capability development programs for organizations across the GCC and MENA, and every program is led by me.</p>
+            <div class="hero-actions">
+              <a href="contact.html" class="btn-hero-primary">Discuss a Program <span>&rarr;</span></a>
+              <a href="speaking.html" class="btn-hero-ghost">Keynote Speaking</a>
+            </div>
           </div>
-          <div class="about-body-section">
-            <div class="about-section-label">Credentials &amp; specialisms</div>
-            <ul class="cred-list">
-              <li>Certified Hogan practitioner, including Hogan Certification, Advanced Interpretation and Advanced Feedback workshops</li>
-              <li>Certified Saville practitioner</li>
-              <li>Psytech assessments, delivered through Phoenix</li>
-              <li>Executive coach to 100+ leaders a year</li>
-              <li>Keynote speaker on AI, leadership development and personal growth &mdash; <a href="speaking.html" style="color:var(--gold); text-decoration:none;">see keynote topics</a></li>
-            </ul>
+          <div class="emg-portrait-frame">
+            <img src="feras-banna.jpg" alt="Feras Banna, founder of Enable My Growth" class="emg-portrait-img" width="360" height="450" />
+            <div class="emg-portrait-caption"><span>FERAS BANNA</span><span>FOUNDER &amp; LEAD FACILITATOR</span></div>
           </div>
-          <div class="about-body-section">
-            <div class="about-section-label">Author &amp; intellectual work</div>
-            <p>For more than twenty-five years, much of my work has taken place at the point where information becomes interpretation, interpretation becomes judgment, and judgment begins shaping what happens next.</p>
-            <p>That inquiry eventually became <a href="conditions-before-conviction.html" style="color:var(--gold); text-decoration:none;"><em>Conditions Before Conviction</em></a>, currently in development, examining how conclusions become convincing enough to rely on, and what our certainty changes once we act.</p>
-            <p>Part of the question grew from a technical venture, Banna-Venturi. When an attempt to validate the venture eventually failed, what stayed with me was a different question: what does the evidence actually permit us to claim? That question later reappeared in Phys-Valid, a deterministic validation and governance system, before returning to the human judgment at the heart of <em>Conditions Before Conviction</em>.</p>
-            <a href="conditions-before-conviction.html" class="btn-text btn" style="margin-top:0.5rem; display:inline-block;">Read about the book</a>
-          </div>
-          <div class="about-body-section">
-            <div class="about-section-label">Perspective</div>
-            <div class="quote-panel"><blockquote>Most explanations arrive too quickly.</blockquote></div>
-            <p class="mt-md">Organizations explain performance through personality. Leaders explain hesitation through motivation. Teams explain disagreement through resistance. These explanations may contain truth, yet they can also close inquiry before the conditions have been examined.</p>
-            <p>My role is to create enough structure and space for a better question to emerge—and then help the people responsible make a decision they can genuinely own.</p>
-          </div>
-          <div class="about-body-section">
-            <div class="about-section-label">How I work</div>
-            <p>The form follows the context. Most work is a designed program, but I also work as an assessor, coach, facilitator and speaker—and often combine those modes deliberately. What remains constant is a respect for professional judgment, disciplined inquiry, and the human responsibility at the center of every consequential choice.</p>
-          </div>
-          <div class="about-body-section"><a href="how-i-work.html" class="btn btn-outline">How I work</a><a href="contact.html" class="btn btn-gold" style="margin-left:1rem;">Discuss a program</a></div>
         </div>
-        <aside class="portrait-block"><div class="portrait-frame"><img src="feras-banna.jpg" alt="Feras Banna" /></div><div class="portrait-creds"><strong>Feras Banna</strong><br/>Founder &amp; Lead Facilitator, Enable My Growth<br/>Certified Hogan &amp; Saville Practitioner<br/>Executive Coach &amp; Keynote Speaker<br/>Author of <em>Conditions Before Conviction</em>, currently in development<br/>Based in the Middle East, working globally</div></aside>
+      </div>
+    </header>
+
+    <section class="v3-stats" aria-label="Experience at a glance">
+      <div class="emg-bound">
+        <dl class="v3-stats-row">
+          <div class="v3-stat"><dt class="v3-stat-num">25+</dt><dd class="v3-stat-label">Years developing capability</dd></div>
+          <div class="v3-stat"><dt class="v3-stat-num">1,000+</dt><dd class="v3-stat-label">Professionals trained a year</dd></div>
+          <div class="v3-stat"><dt class="v3-stat-num">100+</dt><dd class="v3-stat-label">Leaders coached a year</dd></div>
+          <div class="v3-stat"><dt class="v3-stat-num">85</dt><dd class="v3-stat-label">Client organizations</dd></div>
+          <div class="v3-stat"><dt class="v3-stat-num">8</dt><dd class="v3-stat-label">Countries</dd></div>
+        </dl>
       </div>
     </section>
-    <section class="clients-section" id="clients" aria-labelledby="clients-title">
-      <div class="container">
-        <p class="eyebrow mb-sm">Clients</p>
-        <h2 class="display display-lg" id="clients-title" style="max-width:760px;">85 organizations across eight countries.</h2>
-        <p class="lead mt-md" style="max-width:640px;">Organizations I have designed programs for, delivered to, assessed, coached or facilitated with.</p>
-        <div class="client-countries">
-          <div class="client-country"><h3>Qatar <span>21</span></h3><ul><li>QatarGas / RasGas</li><li>Vodafone Qatar</li><li>Ooredoo</li><li>Qatar General Electricity and Water Corporation (Kahramaa)</li><li>Qatar Museums</li><li>Qatar Development Bank</li><li>Ahli United Bank</li><li>Barwa Bank</li><li>Qatar National Bank (QNB)</li><li>Ali Bin Ali</li><li>Qatari Diar</li><li>Msheireb Properties</li><li>Qatar Council for Health Practitioners</li><li>Qatar Fund for Development</li><li>RDK / Qatar Rail Project</li><li>Mirage Digital Media</li><li>Grow Branding</li><li>Thales Qatar</li><li>Primary Health Care Corporation</li><li>North Oil Company</li><li>Qatar Airways (Hamad International Airport / ORAT)</li></ul></div><div class="client-country"><h3>United Arab Emirates <span>16</span></h3><ul><li>UAE Ministry of Labor</li><li>Environment Agency Abu Dhabi</li><li>Abu Dhabi National Oil Company (ADNOC Distribution)</li><li>Abu Dhabi Oil Refining Company (Takreer)</li><li>Dubai Electricity and Water Authority (DEWA)</li><li>Abu Dhabi Farmers Services Centre</li><li>Road and Transport Authority (RTA Dubai)</li><li>Khalifa University</li><li>The Executive Council of Dubai</li><li>Securities and Commodities Authority (SCA)</li><li>AstraZeneca</li><li>Al Masaood</li><li>HSBC Bank UAE</li><li>Dubai Islamic Bank</li><li>Thales Dubai</li><li>Sheikh Shakhbout Medical City Abu Dhabi</li></ul></div><div class="client-country"><h3>Kuwait <span>15</span></h3><ul><li>State Audit Bureau</li><li>Public Institute for Social Security</li><li>National Bank of Kuwait (NBK)</li><li>Al Ahli Bank of Kuwait</li><li>Kuwait Finance House</li><li>Kuwait International Bank</li><li>Dar Al Shifa Hospital</li><li>Boubyan Bank</li><li>Burgan Bank</li><li>Commercial Bank of Kuwait</li><li>Al Ahli United Bank</li><li>Kuwait Asset Management Company (KAMCO)</li><li>IMCO Engineering and Construction</li><li>Saudi Arabian Chevron / TQLS</li><li>Future Communications Co.</li></ul></div><div class="client-country"><h3>Saudi Arabia <span>14</span></h3><ul><li>Saudi Investment Bank</li><li>SABIC</li><li>Alinma Bank</li><li>Tasnee</li><li>Maaden</li><li>Saudi Tourism Authority</li><li>National Center for Nonprofit Sector (NCNP)</li><li>Riyadh Bank</li><li>Ministry of HR and Social Development</li><li>The Academy of Developing Administrative Leaders</li><li>MISK Foundation</li><li>Waqaa Center</li><li>Tanmia Program</li><li>Saudi Water Authority</li></ul></div><div class="client-country"><h3>Oman <span>11</span></h3><ul><li>Omantel</li><li>Oman Data Park</li><li>Electricity Holding Company (Nama Holding)</li><li>Muscat Electrical Distribution Company (MEDC)</li><li>Oman Environmental Services Holding Company (Be'ah)</li><li>Nama Institute for Competency Development / UCCD</li><li>HSBC Bank Oman</li><li>Capital Market Authority</li><li>Bank of Beirut Oman</li><li>Nizwa Bank</li><li>Bank Muscat</li></ul></div><div class="client-country"><h3>Lebanon <span>6</span></h3><ul><li>BLOM Bank</li><li>Wonder 8</li><li>HSBC Lebanon</li><li>Jubaili Brothers Company</li><li>Debbas Group</li><li>Rural Entrepreneurs</li></ul></div><div class="client-country"><h3>Sudan <span>1</span></h3><ul><li>CTC Group</li></ul></div><div class="client-country"><h3>Ethiopia <span>1</span></h3><ul><li>Awash International Bank</li></ul></div>
+
+    <section class="v3-section" aria-labelledby="practice-title">
+      <div class="emg-bound">
+        <div class="v3-two-col">
+          <div>
+            <div class="emg-rail-num">01 // THE PRACTICE</div>
+            <div class="emg-rail-label">What I Do</div>
+            <h2 id="practice-title">Programs built around the context people actually work in.</h2>
+          </div>
+          <div class="v3-prose">
+            <p>For more than twenty-five years I have developed leaders, managers and professionals across eight countries, in government, banking, energy, healthcare, telecommunications, aviation and infrastructure.</p>
+            <p>The work spans leadership development, assessment, coaching, facilitation and keynotes. Whatever the format, one question keeps returning: <em>what conditions are shaping the judgment we are seeing here?</em></p>
+            <p>That question is why every program starts with the audience and the situation, not with a course title. Enable My Growth is the founder-led practice that carries it.</p>
+            <a href="how-i-work.html" class="v3-text-link">How I work &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="v3-section v3-design" aria-labelledby="creds-title">
+      <div class="emg-bound">
+        <div class="v3-two-col">
+          <div>
+            <div class="emg-rail-num">02 // CREDENTIALS</div>
+            <div class="emg-rail-label">Specialisms</div>
+            <h2 id="creds-title">Certified practice, not just experience.</h2>
+          </div>
+          <ol class="v3-list-rows">
+            <li><h3>Hogan</h3><p>Certified practitioner. I deliver Hogan Certification, Advanced Interpretation and Advanced Feedback workshops.</p></li>
+            <li><h3>Saville</h3><p>Certified practitioner.</p></li>
+            <li><h3>Psytech</h3><p>Assessments delivered through Phoenix.</p></li>
+            <li><h3>Executive coaching</h3><p>Coaching for 100+ leaders a year.</p></li>
+            <li><h3>Keynote speaking</h3><p>AI, leadership development, personal growth and technology for non-profits. <a href="speaking.html" style="color:var(--emg-gold);text-decoration:none;">See topics &rarr;</a></p></li>
+            <li><h3>Author</h3><p><em>Conditions Before Conviction</em>, in development. <a href="conditions-before-conviction.html" style="color:var(--emg-gold);text-decoration:none;">About the book &rarr;</a></p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="v3-section" id="clients" aria-labelledby="clients-title" style="scroll-margin-top:90px;">
+      <div class="emg-bound">
+        <div class="v3-head">
+          <div>
+            <div class="emg-rail-num">03 // CLIENTS</div>
+            <div class="emg-rail-label">Where the Work Has Been</div>
+            <h2 id="clients-title">85 organizations across eight countries.</h2>
+          </div>
+          <p class="v3-head-note">Organizations I have designed programs for, delivered to, assessed, coached or facilitated with.</p>
+        </div>
+        <div class="v3-countries-grid">
+          <div class="v3-country"><h3>Qatar <span>21</span></h3><ul><li>QatarGas / RasGas</li><li>Vodafone Qatar</li><li>Ooredoo</li><li>Qatar General Electricity and Water Corporation (Kahramaa)</li><li>Qatar Museums</li><li>Qatar Development Bank</li><li>Ahli United Bank</li><li>Barwa Bank</li><li>Qatar National Bank (QNB)</li><li>Ali Bin Ali</li><li>Qatari Diar</li><li>Msheireb Properties</li><li>Qatar Council for Health Practitioners</li><li>Qatar Fund for Development</li><li>RDK / Qatar Rail Project</li><li>Mirage Digital Media</li><li>Grow Branding</li><li>Thales Qatar</li><li>Primary Health Care Corporation</li><li>North Oil Company</li><li>Qatar Airways (Hamad International Airport / ORAT)</li></ul></div><div class="v3-country"><h3>United Arab Emirates <span>16</span></h3><ul><li>UAE Ministry of Labor</li><li>Environment Agency Abu Dhabi</li><li>Abu Dhabi National Oil Company (ADNOC Distribution)</li><li>Abu Dhabi Oil Refining Company (Takreer)</li><li>Dubai Electricity and Water Authority (DEWA)</li><li>Abu Dhabi Farmers Services Centre</li><li>Road and Transport Authority (RTA Dubai)</li><li>Khalifa University</li><li>The Executive Council of Dubai</li><li>Securities and Commodities Authority (SCA)</li><li>AstraZeneca</li><li>Al Masaood</li><li>HSBC Bank UAE</li><li>Dubai Islamic Bank</li><li>Thales Dubai</li><li>Sheikh Shakhbout Medical City Abu Dhabi</li></ul></div><div class="v3-country"><h3>Kuwait <span>15</span></h3><ul><li>State Audit Bureau</li><li>Public Institute for Social Security</li><li>National Bank of Kuwait (NBK)</li><li>Al Ahli Bank of Kuwait</li><li>Kuwait Finance House</li><li>Kuwait International Bank</li><li>Dar Al Shifa Hospital</li><li>Boubyan Bank</li><li>Burgan Bank</li><li>Commercial Bank of Kuwait</li><li>Al Ahli United Bank</li><li>Kuwait Asset Management Company (KAMCO)</li><li>IMCO Engineering and Construction</li><li>Saudi Arabian Chevron / TQLS</li><li>Future Communications Co.</li></ul></div><div class="v3-country"><h3>Saudi Arabia <span>14</span></h3><ul><li>Saudi Investment Bank</li><li>SABIC</li><li>Alinma Bank</li><li>Tasnee</li><li>Maaden</li><li>Saudi Tourism Authority</li><li>National Center for Nonprofit Sector (NCNP)</li><li>Riyadh Bank</li><li>Ministry of HR and Social Development</li><li>The Academy of Developing Administrative Leaders</li><li>MISK Foundation</li><li>Waqaa Center</li><li>Tanmia Program</li><li>Saudi Water Authority</li></ul></div><div class="v3-country"><h3>Oman <span>11</span></h3><ul><li>Omantel</li><li>Oman Data Park</li><li>Electricity Holding Company (Nama Holding)</li><li>Muscat Electrical Distribution Company (MEDC)</li><li>Oman Environmental Services Holding Company (Be'ah)</li><li>Nama Institute for Competency Development / UCCD</li><li>HSBC Bank Oman</li><li>Capital Market Authority</li><li>Bank of Beirut Oman</li><li>Nizwa Bank</li><li>Bank Muscat</li></ul></div><div class="v3-country"><h3>Lebanon <span>6</span></h3><ul><li>BLOM Bank</li><li>Wonder 8</li><li>HSBC Lebanon</li><li>Jubaili Brothers Company</li><li>Debbas Group</li><li>Rural Entrepreneurs</li></ul></div><div class="v3-country"><h3>Sudan <span>1</span></h3><ul><li>CTC Group</li></ul></div><div class="v3-country"><h3>Ethiopia <span>1</span></h3><ul><li>Awash International Bank</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="v3-section v3-ai" aria-labelledby="thinking-title">
+      <div class="emg-bound">
+        <div class="v3-ai-layout">
+          <div>
+            <div class="emg-rail-num">04 // HOW I THINK</div>
+            <div class="emg-rail-label">Perspective</div>
+            <h2 id="thinking-title">Most explanations arrive too quickly.</h2>
+          </div>
+          <div>
+            <p class="v3-lead">Organizations explain performance through personality, hesitation through motivation and disagreement through resistance. These explanations may contain truth, but they can close the inquiry before the conditions have been examined. My role is to create enough structure for a better question to emerge, and then help the people responsible act on it.</p>
+            <a href="philosophy.html" class="v3-text-link">Read the philosophy &rarr;</a>&nbsp;&nbsp;&nbsp;
+            <a href="ideas.html" class="v3-text-link">Insights &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="emg-final-horizon">
+      <div class="emg-bound">
+        <div class="emg-horizon-inner">
+          <div class="emg-horizon-kicker">05 // DISCUSS A PROGRAM</div>
+          <h2>What do your people need to do differently?</h2>
+          <p>Tell me about the audience, the challenge and the outcome that matters. I&rsquo;ll come back with how a program could be shaped around it.</p>
+          <a href="contact.html" class="btn-hero-primary" style="padding:1.1rem 3.2rem; font-size:0.8rem;">Discuss a Program</a>
         </div>
       </div>
     </section>
   </main>
-  <script src="analytics.js"></script><script src="effects.js"></script>
-  <script src="nav.js"></script>
+
+  <footer class="emg-footer">
+    <div class="emg-bound">
+      <div class="emg-footer-grid">
+        <div class="emg-footer-brand-col">
+          <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
+            <span class="nav-brand-symbol" aria-hidden="true"></span>
+            <span class="nav-brand-copy">
+              <b>Enable My <span>Growth</span></b>
+              <small>Feras Banna</small>
+            </span>
+          </a>
+          <p class="emg-footer-creds">Leadership and capability development programs for organizations across the GCC and MENA.</p>
+        </div>
+
+        <div class="emg-footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="capabilities.html">Capabilities</a></li>
+            <li><a href="capabilities.html#assessment">Hogan Workshops</a></li>
+            <li><a href="how-i-work.html">How I Work</a></li>
+            <li><a href="contact.html">Discuss a Program</a></li>
+          </ul>
+        </div>
+
+        <div class="emg-footer-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">About Feras</a></li>
+            <li><a href="about.html#clients">Clients</a></li>
+            <li><a href="speaking.html">Keynote Speaking</a></li>
+          </ul>
+        </div>
+
+        <div class="emg-footer-col">
+          <h4>Thinking &amp; Writing</h4>
+          <ul>
+            <li><a href="ideas.html">Insights</a></li>
+            <li><a href="philosophy.html">Philosophy</a></li>
+            <li><a href="conditions-before-conviction.html">Conditions Before Conviction</a></li>
+            <li><a href="books.html">Books</a></li>
+          </ul>
+        </div>
+
+        <div class="emg-footer-col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="tech.html">EMG Technology &#8599;</a></li>
+            <li><a href="privacy.html">Privacy Notice</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="emg-footer-bottom">
+        <span>&copy; <span class="js-year">2026</span> Enable My Growth. All rights reserved.</span>
+        <span>Perspective changes what becomes possible.</span>
+      </div>
+    </div>
+    <script>document.querySelectorAll(".js-year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+  </footer>
+
+  <script src="analytics.js"></script>
+  <script src="effects.js"></script>
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const links = document.getElementById('nav-links');
+    if (toggle && links) {
+      toggle.addEventListener('click', () => {
+        const open = links.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+    }
+  </script>
 </body>
 </html>

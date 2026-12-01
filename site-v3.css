@@ -4,18 +4,18 @@
        ═════════════════════════════════════════════════════════════════════════ */
 
     :root {
-      --emg-bg: #08080C;
-      --emg-surface: #101017;
+      --emg-bg: #0A0A0F;
+      --emg-surface: #111118;
       --emg-subtle: #14141E;
       --emg-gold: #C9A96E;
       --emg-gold-glow: #E8CCA0;
-      --emg-gold-dim: #796440;
+      --emg-gold-dim: #9A8156;
       --emg-gold-border: rgba(201, 169, 110, 0.22);
       --emg-gold-hairline: rgba(201, 169, 110, 0.14);
       --emg-text: #EDEAE3;
       --emg-text-bright: #FFFFFF;
       --emg-text-muted: #9E9EAF;
-      --emg-text-dim: #5C5C70;
+      --emg-text-dim: #7C7C90;
       --emg-serif: 'Cormorant Garamond', Georgia, serif;
       --emg-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --emg-mono: 'JetBrains Mono', monospace;
@@ -78,7 +78,7 @@
       width: 44px;
       height: 40px;
       flex: 0 0 44px;
-      background: url('emg-mobius-hero.png') right center / auto 40px no-repeat;
+      background: url('emg-3d-nav-dark-192x96.png') center / contain no-repeat;
       display: block;
     }
 
@@ -139,7 +139,7 @@
       align-items: center;
       justify-content: center;
       background: var(--emg-gold);
-      color: #08080C;
+      color: #0A0A0F;
       font-family: var(--emg-sans);
       font-size: 0.7rem;
       font-weight: 600;
@@ -240,7 +240,7 @@
 
     .hero-headline em {
       font-style: italic;
-      color: var(--emg-gold);
+      color: var(--emg-text);
       font-weight: 400;
     }
 
@@ -265,7 +265,7 @@
       align-items: center;
       gap: 0.65rem;
       background: var(--emg-gold);
-      color: #08080C;
+      color: #0A0A0F;
       font-family: var(--emg-sans);
       font-size: 0.74rem;
       font-weight: 600;
@@ -1082,7 +1082,7 @@
     .emg-book-feature {
       position: relative;
       padding: clamp(6.5rem, 12vh, 9rem) 0;
-      background: #08080c;
+      background: #0A0A0F;
       border-bottom: 1px solid var(--emg-gold-hairline);
     }
 
@@ -1437,7 +1437,7 @@
     .emg-founder-stage {
       position: relative;
       padding: clamp(6.5rem, 12vh, 9.5rem) 0;
-      background: #08080c;
+      background: #0A0A0F;
       border-bottom: 1px solid var(--emg-gold-hairline);
     }
 
@@ -2014,7 +2014,7 @@
 
     /* 08. AI bridge */
     .v3-ai {
-      background: linear-gradient(180deg, #0b0b12 0%, #08080C 100%);
+      background: linear-gradient(180deg, #0b0b12 0%, #0A0A0F 100%);
     }
     .v3-ai-layout {
       display: grid;
@@ -2110,7 +2110,7 @@
       margin: 1.2rem 0 0;
       max-width: 18ch;
     }
-    .v3-page-hero h1 em { color: var(--emg-gold); font-style: italic; }
+    .v3-page-hero h1 em { color: var(--emg-text); font-style: italic; }
     .v3-page-hero .v3-lead { max-width: 58ch; color: var(--emg-text-muted); }
     .v3-page-hero .hero-actions { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
     .v3-prose { max-width: 62ch; }
@@ -2132,4 +2132,10 @@
     @media (max-width: 768px) {
       .v3-page-hero { padding-top: calc(60px + 3.5rem); }
       .v3-list-rows li { grid-template-columns: 1fr; gap: 0.6rem; }
+    }
+
+    /* Mobile: shorter client lists on the homepage (full list on About) */
+    @media (max-width: 768px) {
+      .v3-client-col li:nth-child(n+4) { display: none; }
+      .v3-cap-card ul li:nth-child(n+3) { display: none; }
     }
