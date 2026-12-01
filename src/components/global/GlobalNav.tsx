@@ -10,13 +10,12 @@ export function GlobalNav({ currentPath = 'tech.html' }: GlobalNavProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   const pages = [
-    { href: '/philosophy.html', label: 'Philosophy' },
-    { href: '/tech.html', label: 'Technology' },
-    { href: '/training.html', label: 'Workshops' },
-    { href: '/ideas.html', label: 'Insights' },
-    { href: '/work.html', label: 'Services' },
+    { href: '/capabilities.html', label: 'Capabilities' },
+    { href: '/how-i-work.html', label: 'How I Work' },
     { href: '/about.html', label: 'About' },
-    { href: '/contact.html', label: 'Begin a Conversation', cta: true },
+    { href: '/ideas.html', label: 'Insights' },
+    { href: '/tech.html', label: 'EMG Technology \u2197' },
+    { href: '/contact.html', label: 'Discuss a Program', cta: true },
   ];
 
   return (

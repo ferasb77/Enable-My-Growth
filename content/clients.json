@@ -1,0 +1,130 @@
+{
+  "_note": "Client organizations Feras Banna has worked with, by country. Approved for publication (D5, 1 Dec 2026). Source: list supplied by Feras.",
+  "countries": [
+    {
+      "country": "Qatar",
+      "clients": [
+        "QatarGas / RasGas",
+        "Vodafone Qatar",
+        "Ooredoo",
+        "Qatar General Electricity and Water Corporation (Kahramaa)",
+        "Qatar Museums",
+        "Qatar Development Bank",
+        "Ahli United Bank",
+        "Barwa Bank",
+        "Qatar National Bank (QNB)",
+        "Ali Bin Ali",
+        "Qatari Diar",
+        "Msheireb Properties",
+        "Qatar Council for Health Practitioners",
+        "Qatar Fund for Development",
+        "RDK / Qatar Rail Project",
+        "Mirage Digital Media",
+        "Grow Branding",
+        "Thales Qatar",
+        "Primary Health Care Corporation",
+        "North Oil Company",
+        "Qatar Airways (Hamad International Airport / ORAT)"
+      ]
+    },
+    {
+      "country": "United Arab Emirates",
+      "clients": [
+        "UAE Ministry of Labor",
+        "Environment Agency Abu Dhabi",
+        "Abu Dhabi National Oil Company (ADNOC Distribution)",
+        "Abu Dhabi Oil Refining Company (Takreer)",
+        "Dubai Electricity and Water Authority (DEWA)",
+        "Abu Dhabi Farmers Services Centre",
+        "Road and Transport Authority (RTA Dubai)",
+        "Khalifa University",
+        "The Executive Council of Dubai",
+        "Securities and Commodities Authority (SCA)",
+        "AstraZeneca",
+        "Al Masaood",
+        "HSBC Bank UAE",
+        "Dubai Islamic Bank",
+        "Thales Dubai",
+        "Sheikh Shakhbout Medical City Abu Dhabi"
+      ]
+    },
+    {
+      "country": "Kuwait",
+      "clients": [
+        "State Audit Bureau",
+        "Public Institute for Social Security",
+        "National Bank of Kuwait (NBK)",
+        "Al Ahli Bank of Kuwait",
+        "Kuwait Finance House",
+        "Kuwait International Bank",
+        "Dar Al Shifa Hospital",
+        "Boubyan Bank",
+        "Burgan Bank",
+        "Commercial Bank of Kuwait",
+        "Al Ahli United Bank",
+        "Kuwait Asset Management Company (KAMCO)",
+        "IMCO Engineering and Construction",
+        "Saudi Arabian Chevron / TQLS",
+        "Future Communications Co."
+      ]
+    },
+    {
+      "country": "Saudi Arabia",
+      "clients": [
+        "Saudi Investment Bank",
+        "SABIC",
+        "Alinma Bank",
+        "Tasnee",
+        "Maaden",
+        "Saudi Tourism Authority",
+        "National Center for Nonprofit Sector (NCNP)",
+        "Riyadh Bank",
+        "Ministry of HR and Social Development",
+        "The Academy of Developing Administrative Leaders",
+        "MISK Foundation",
+        "Waqaa Center",
+        "Tanmia Program",
+        "Saudi Water Authority"
+      ]
+    },
+    {
+      "country": "Oman",
+      "clients": [
+        "Omantel",
+        "Oman Data Park",
+        "Electricity Holding Company (Nama Holding)",
+        "Muscat Electrical Distribution Company (MEDC)",
+        "Oman Environmental Services Holding Company (Be'ah)",
+        "Nama Institute for Competency Development / UCCD",
+        "HSBC Bank Oman",
+        "Capital Market Authority",
+        "Bank of Beirut Oman",
+        "Nizwa Bank",
+        "Bank Muscat"
+      ]
+    },
+    {
+      "country": "Lebanon",
+      "clients": [
+        "BLOM Bank",
+        "Wonder 8",
+        "HSBC Lebanon",
+        "Jubaili Brothers Company",
+        "Debbas Group",
+        "Rural Entrepreneurs"
+      ]
+    },
+    {
+      "country": "Sudan",
+      "clients": [
+        "CTC Group"
+      ]
+    },
+    {
+      "country": "Ethiopia",
+      "clients": [
+        "Awash International Bank"
+      ]
+    }
+  ]
+}

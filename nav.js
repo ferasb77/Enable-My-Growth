@@ -2,13 +2,12 @@
 (function () {
 
   const pages = [
-    { href: 'philosophy.html', label: 'Philosophy' },
-    { href: 'tech.html',       label: 'Technology' },
-    { href: 'training.html',   label: 'Workshops' },
-    { href: 'ideas.html',      label: 'Insights' },
-    { href: 'work.html',       label: 'Services' },
-    { href: 'about.html',      label: 'About' },
-    { href: 'contact.html',    label: 'Begin a Conversation', cta: true },
+    { href: 'capabilities.html', label: 'Capabilities' },
+    { href: 'how-i-work.html',   label: 'How I Work' },
+    { href: 'about.html',        label: 'About' },
+    { href: 'ideas.html',        label: 'Insights' },
+    { href: 'tech.html',         label: 'EMG Technology \u2197', tech: true },
+    { href: 'contact.html',      label: 'Discuss a Program', cta: true },
   ];
 
   const current      = location.pathname.split('/').pop() || 'index.html';
@@ -32,11 +31,12 @@
         const active = current === p.href || 
                        (p.href === 'ideas.html' && insightPages) || 
                        (p.href === 'tech.html' && techPages);
-        return `<li><a href="${p.href}" class="${p.cta ? 'nav-cta ' : ''}${active ? 'active' : ''}">${p.label}</a></li>`;
+        const techStyle = p.tech ? ' style="font-size:.68em;letter-spacing:.14em;opacity:.75;"' : '';
+        return `<li><a href="${p.href}"${techStyle} class="${p.cta ? 'nav-cta ' : ''}${active ? 'active' : ''}">${p.label}</a></li>`;
       }).join('')}
     </ul>
     <div class="nav-right">
-      <a href="contact.html" class="nav-cta-mobile btn btn-gold" style="display:none;">Begin a Conversation</a>
+      <a href="contact.html" class="nav-cta-mobile btn btn-gold" style="display:none;">Discuss a Program</a>
       <button class="nav-toggle" id="nav-toggle" type="button"
         aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -54,42 +54,40 @@
         ${footerSymbol}
         <div>
           <div class="footer-name">Enable My <span>Growth</span></div>
-          <div class="footer-creds">Perspective changes what becomes possible.<br/>Founded and led by Feras Banna.</div>
+          <div class="footer-creds">Leadership and capability development programs<br/>for organizations across the GCC and MENA.</div>
         </div>
       </div>
       <div class="footer-links-group">
         <div class="footer-col">
-          <h4>Explore</h4>
+          <h4>Programs</h4>
           <ul>
+            <li><a href="capabilities.html">Capabilities</a></li>
+            <li><a href="capabilities.html#assessment">Hogan Workshops</a></li>
+            <li><a href="how-i-work.html">How I Work</a></li>
+            <li><a href="contact.html">Discuss a Program</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">About Feras</a></li>
+            <li><a href="about.html#clients">Clients</a></li>
+            <li><a href="speaking.html">Keynote Speaking</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Thinking &amp; Writing</h4>
+          <ul>
+            <li><a href="ideas.html">Insights</a></li>
             <li><a href="philosophy.html">Philosophy</a></li>
             <li><a href="conditions-before-conviction.html">Conditions Before Conviction</a></li>
-            <li><a href="ideas.html">Insights &amp; Essays</a></li>
-            <li><a href="about.html">About Feras</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Tech &amp; Platforms</h4>
-          <ul>
-            <li><a href="tech.html"><strong>Enable My Growth Tech</strong></a></li>
-            <li><a href="ai-thinking-studio.html">Thinking Studio</a></li>
-            <li><a href="contextual.html">Contextual</a></li>
-            <li><a href="capability-os.html">CapabilityOS</a></li>
-            <li><a href="phys-valid.html">Phys-Valid</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Engage</h4>
-          <ul>
-            <li><a href="work.html">Work with Feras</a></li>
-            <li><a href="training.html">Workshops &amp; Facilitation</a></li>
-            <li><a href="tech.html#tv2-contact">Custom Technology Solutions</a></li>
-            <li><a href="contact.html">Begin a conversation</a></li>
+            <li><a href="books.html">Books</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>More</h4>
           <ul>
-            <li><a href="books.html">Books</a></li>
+            <li><a href="tech.html">EMG Technology &#8599;</a></li>
             <li><a href="privacy.html">Privacy</a></li>
             <li><a href="terms.html">Terms</a></li>
           </ul>
@@ -98,7 +96,7 @@
     </div>
     <div class="footer-copy">
       <span>&copy; ${new Date().getFullYear()} Enable My Growth. All rights reserved.</span>
-      <span>Perspective changes what becomes possible.</span>
+      <span>Founder-Led Practice &middot; GCC &amp; MENA</span>
     </div>
   </footer>`;
 
