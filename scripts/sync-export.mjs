@@ -13,7 +13,7 @@ fs.mkdirSync(deployDir, { recursive: true });
 
 // 2. Files to include in clean production deployment
 const staticExtensions = ['.html', '.png', '.jpg', '.jpeg', '.svg', '.ico', '.pdf', '.xml', '.txt'];
-const specificFiles = ['CNAME', 'style.css', 'site-v3.css', 'analytics.js', 'effects.js', 'nav.js'];
+const specificFiles = ['CNAME', 'style.css', 'site-v3.css', 'site-chrome.css', 'analytics.js', 'effects.js', 'nav.js'];
 
 // Copy root production assets (excluding source, dev config, node_modules, and internal prototypes)
 const excludedFromDeploy = ['tech-v2.html', 'tech-hero-3d.html', 'tech-hero-lab.html', 'home-v2.html', 'philosophy-v2.html', 'training-v2.html', 'ideas-v2.html', 'work-v2.html', 'home-v3.html'];

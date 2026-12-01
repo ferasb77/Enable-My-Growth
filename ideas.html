@@ -1429,38 +1429,39 @@
   
     .emg-nav .v3-nav-tech { color: #9E9EAF; font-size: 0.64rem; letter-spacing: 0.16em; }
   </style>
+  <link rel="stylesheet" href="site-chrome.css" />
 </head>
 <body>
 
   <!-- ═══════════════════════════════════════════════════════════════════════
        GLOBAL HEADER — Canonical Order: Philosophy, Technology, Workshops, Insights (active), Services, About
   ═══════════════════════════════════════════════════════════════════════════ -->
-  <header class="emg-header">
-    <div class="emg-bound emg-header-inner">
-      <a href="index.html" class="emg-brand" aria-label="Enable My Growth home">
-        <div class="emg-brand-mark" aria-hidden="true"></div>
-        <div class="emg-brand-text">
-          <span class="emg-brand-title">Enable My <span>Growth</span></span>
-          <span class="emg-brand-sub">Feras Banna</span>
-        </div>
-      </a>
+  <nav id="site-nav" class="emg-chrome" aria-label="Primary navigation">
+    <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
+      <span class="nav-brand-symbol" aria-hidden="true"></span>
+      <span class="nav-brand-copy">
+        <b>Enable My <span>Growth</span></b>
+        <small>Feras Banna</small>
+      </span>
+    </a>
 
-      <nav class="emg-nav" id="nav-links" aria-label="Main Navigation">
-        <a href="capabilities.html">Capabilities</a>
-        <a href="how-i-work.html">How I Work</a>
-        <a href="about.html">About</a>
-        <a href="ideas.html" class="active" aria-current="page">Insights</a>
-        <a href="tech.html" class="v3-nav-tech">EMG Technology &#8599;</a>
-      </nav>
+    <ul class="nav-center-links" id="nav-links">
+      <li><a href="capabilities.html">Capabilities</a></li>
+      <li><a href="how-i-work.html">How I Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="ideas.html" class="active" aria-current="page">Insights</a></li>
+      <li class="v3-nav-tech-item"><a href="tech.html" class="v3-nav-tech">EMG Technology <span aria-hidden="true">&#8599;</span></a></li>
+      <li class="nav-cta-item"><a href="contact.html">Discuss a Program</a></li>
+    </ul>
 
-      <div style="display: flex; align-items: center; gap: 1rem;">
-        <a href="contact.html" class="emg-header-cta">Discuss a Program</a>
-        <button class="emg-nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          <span></span>
-        </button>
-      </div>
+    <div class="nav-right-actions">
+      <a href="tech.html" class="v3-nav-tech v3-nav-tech-desktop">EMG Technology <span aria-hidden="true">&#8599;</span></a>
+      <a href="contact.html" class="btn-nav-cta">Discuss a Program</a>
+      <button class="nav-mobile-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-  </header>
+  </nav>
 
   <main>
 
@@ -2120,19 +2121,17 @@
           <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
             <span class="nav-brand-symbol" aria-hidden="true"></span>
             <span class="nav-brand-copy">
-              <b>Enable My <span style="color:#C9A96E;">Growth</span></b>
+              <b>Enable My <span>Growth</span></b>
               <small>Feras Banna</small>
             </span>
           </a>
-          <p class="emg-footer-creds">
-            Leadership and capability development programs for organizations across the GCC and MENA.
-          </p>
+          <p class="emg-footer-creds">Leadership and capability development programs for organizations across the GCC and MENA.</p>
         </div>
 
         <div class="emg-footer-col">
           <h4>Programs</h4>
           <ul>
-            <li><a href="capabilities.html#capabilities">Capabilities</a></li>
+            <li><a href="capabilities.html">Capabilities</a></li>
             <li><a href="capabilities.html#assessment">Hogan Workshops</a></li>
             <li><a href="how-i-work.html">How I Work</a></li>
             <li><a href="contact.html">Discuss a Program</a></li>

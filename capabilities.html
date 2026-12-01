@@ -1834,17 +1834,18 @@
     .v3-nav-tech-item { display: none; }
     @media (max-width: 1024px) { .v3-nav-tech-desktop { display: none; } .v3-nav-tech-item { display: list-item; } }
   </style>
+  <link rel="stylesheet" href="site-chrome.css" />
 </head>
 <body>
 
   <!-- ═══════════════════════════════════════════════════════════════════════
        GLOBAL HEADER — Locked Navigation System
   ═══════════════════════════════════════════════════════════════════════════ -->
-  <nav id="site-nav" aria-label="Primary navigation">
+  <nav id="site-nav" class="emg-chrome" aria-label="Primary navigation">
     <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
       <span class="nav-brand-symbol" aria-hidden="true"></span>
       <span class="nav-brand-copy">
-        <b>Enable My <span style="color:#C9A96E;">Growth</span></b>
+        <b>Enable My <span>Growth</span></b>
         <small>Feras Banna</small>
       </span>
     </a>
@@ -1855,6 +1856,7 @@
       <li><a href="about.html">About</a></li>
       <li><a href="ideas.html">Insights</a></li>
       <li class="v3-nav-tech-item"><a href="tech.html" class="v3-nav-tech">EMG Technology <span aria-hidden="true">&#8599;</span></a></li>
+      <li class="nav-cta-item"><a href="contact.html">Discuss a Program</a></li>
     </ul>
 
     <div class="nav-right-actions">
@@ -2634,19 +2636,17 @@
           <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
             <span class="nav-brand-symbol" aria-hidden="true"></span>
             <span class="nav-brand-copy">
-              <b>Enable My <span style="color:#C9A96E;">Growth</span></b>
+              <b>Enable My <span>Growth</span></b>
               <small>Feras Banna</small>
             </span>
           </a>
-          <p class="emg-footer-creds">
-            Leadership and capability development programs for organizations across the GCC and MENA.
-          </p>
+          <p class="emg-footer-creds">Leadership and capability development programs for organizations across the GCC and MENA.</p>
         </div>
 
         <div class="emg-footer-col">
           <h4>Programs</h4>
           <ul>
-            <li><a href="capabilities.html#capabilities">Capabilities</a></li>
+            <li><a href="capabilities.html">Capabilities</a></li>
             <li><a href="capabilities.html#assessment">Hogan Workshops</a></li>
             <li><a href="how-i-work.html">How I Work</a></li>
             <li><a href="contact.html">Discuss a Program</a></li>

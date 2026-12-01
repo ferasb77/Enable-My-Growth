@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from 'next';
 import React from 'react';
 import '../../style.css';
+import '../../site-chrome.css';
 
 export const metadata: Metadata = {
   title: 'Enable My Growth Tech — Decision Intelligence, Digital Platforms & Governance Systems',
