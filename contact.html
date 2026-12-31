@@ -12,64 +12,30 @@
   <meta property="og:url" content="https://enablemygrowth.com/contact.html" />
   <meta property="og:image" content="https://enablemygrowth.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="favicon-128.png" />
-  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon-128.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="site-v3.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/site-v3.css" />
   <style>
-    .v3-about-hero { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: end; }
-    .v3-about-hero .emg-portrait-frame { max-width: 360px; justify-self: end; width: 100%; }
-    .v3-countries-grid { columns: 3; column-gap: clamp(2rem, 4vw, 4rem); }
-    .v3-country { break-inside: avoid; margin: 0 0 2.5rem; }
-    .v3-country h3 { font-family: var(--emg-serif); font-size: 1.6rem; font-weight: 400; color: var(--emg-text-bright); margin: 0 0 .9rem; padding-bottom: .7rem; border-bottom: 1px solid var(--emg-gold-border); display: flex; justify-content: space-between; align-items: baseline; }
-    .v3-country h3 span { font-family: var(--emg-mono); font-size: .66rem; letter-spacing: .16em; color: var(--emg-gold-dim); }
-    .v3-country ul { list-style: none; margin: 0; padding: 0; }
-    .v3-country li { font-size: .92rem; line-height: 1.5; color: var(--emg-text-muted); padding: .32rem 0; }
     .v3-contact-layout { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }
-    .v3-contact-direct { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--emg-gold-border); font-size: .95rem; color: var(--emg-text-muted); line-height: 1.8; }
+    .v3-contact-direct { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--emg-gold-border); font-size: var(--fs-body); color: var(--emg-text-muted); line-height: 1.8; }
     .v3-contact-direct a { color: var(--emg-gold); text-decoration: none; }
     .v3-form-card { background: var(--emg-surface); border: 1px solid var(--emg-gold-hairline); padding: clamp(1.75rem, 3.5vw, 2.75rem); }
-    .v3-form-card .form-group label { font-family: var(--emg-mono); font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--emg-text-muted); }
-    @media (max-width: 1024px) { .v3-about-hero, .v3-contact-layout { grid-template-columns: 1fr; } .v3-about-hero .emg-portrait-frame { justify-self: start; max-width: 300px; } .v3-countries-grid { columns: 2; } }
-    @media (max-width: 640px) { .v3-countries-grid { columns: 1; } }
+    .v3-form-card .form-group label { font-family: var(--emg-mono); font-size: var(--fs-label); letter-spacing: 0.1em; text-transform: uppercase; color: var(--emg-text-muted); }
+    @media (max-width: 1024px) { .v3-contact-layout { grid-template-columns: 1fr; } }
   </style>
-  <link rel="stylesheet" href="site-chrome.css" />
+  <link rel="stylesheet" href="/site-chrome.css" />
 </head>
 <body>
+  <!-- emg:header -->
 
-  <nav id="site-nav" class="emg-chrome" aria-label="Primary navigation">
-    <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
-      <span class="nav-brand-symbol" aria-hidden="true"></span>
-      <span class="nav-brand-copy">
-        <b>Enable My <span>Growth</span></b>
-        <small>Feras Banna</small>
-      </span>
-    </a>
 
-    <ul class="nav-center-links" id="nav-links">
-      <li><a href="capabilities.html">Capabilities</a></li>
-      <li><a href="how-i-work.html">How I Work</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="ideas.html">Insights</a></li>
-      <li class="v3-nav-tech-item"><a href="tech.html" class="v3-nav-tech">EMG Technology <span aria-hidden="true">&#8599;</span></a></li>
-      <li class="nav-cta-item"><a href="contact.html">Discuss a Program</a></li>
-    </ul>
-
-    <div class="nav-right-actions">
-      <a href="tech.html" class="v3-nav-tech v3-nav-tech-desktop">EMG Technology <span aria-hidden="true">&#8599;</span></a>
-      <a href="contact.html" class="btn-nav-cta">Discuss a Program</a>
-      <button class="nav-mobile-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <main>
+  <main id="main-content">
     <header class="v3-page-hero">
       <div class="emg-bound">
         <div class="hero-eyebrow"><div class="hero-eyebrow-line" aria-hidden="true"></div><span class="hero-eyebrow-text">Discuss a Program</span></div>
@@ -106,7 +72,7 @@
           <div class="form-group"><label for="c-outcome">What would a useful outcome make possible?</label><textarea id="c-outcome" name="useful_outcome" placeholder="What would success look like after the program?"></textarea></div>
           <div class="form-group"><label for="c-method">Preferred first contact</label><select id="c-method" name="preferred_contact"><option>Email</option><option>Video call</option><option>Phone call</option></select></div>
           <button type="submit" class="btn btn-gold" style="width:100%;padding:1rem;">Send enquiry</button>
-          <p style="font-size:.72rem;text-align:center;">Your information is used only to respond to this enquiry.</p>
+          <p style="font-size:var(--fs-label);text-align:center;">Your information is used only to respond to this enquiry.</p>
         </form>
           </div>
         </div>
@@ -114,84 +80,14 @@
     </section>
   </main>
 
-  <footer class="emg-footer">
-    <div class="emg-bound">
-      <div class="emg-footer-grid">
-        <div class="emg-footer-brand-col">
-          <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
-            <span class="nav-brand-symbol" aria-hidden="true"></span>
-            <span class="nav-brand-copy">
-              <b>Enable My <span>Growth</span></b>
-              <small>Feras Banna</small>
-            </span>
-          </a>
-          <p class="emg-footer-creds">Leadership and capability development programs for organizations across the GCC and MENA.</p>
-        </div>
+  <!-- emg:footer -->
 
-        <div class="emg-footer-col">
-          <h4>Programs</h4>
-          <ul>
-            <li><a href="capabilities.html">Capabilities</a></li>
-            <li><a href="capabilities.html#assessment">Hogan Workshops</a></li>
-            <li><a href="how-i-work.html">How I Work</a></li>
-            <li><a href="contact.html">Discuss a Program</a></li>
-          </ul>
-        </div>
 
-        <div class="emg-footer-col">
-          <h4>About</h4>
-          <ul>
-            <li><a href="about.html">About Feras</a></li>
-            <li><a href="about.html#clients">Clients</a></li>
-            <li><a href="speaking.html">Keynote Speaking</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>Thinking &amp; Writing</h4>
-          <ul>
-            <li><a href="ideas.html">Insights</a></li>
-            <li><a href="philosophy.html">Philosophy</a></li>
-            <li><a href="conditions-before-conviction.html">Conditions Before Conviction</a></li>
-            <li><a href="books.html">Books</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>More</h4>
-          <ul>
-            <li><a href="tech.html">EMG Technology &#8599;</a></li>
-            <li><a href="privacy.html">Privacy Notice</a></li>
-            <li><a href="terms.html">Terms</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="emg-footer-bottom">
-        <span>&copy; <span class="js-year">2026</span> Enable My Growth. All rights reserved.</span>
-        <span>Perspective changes what becomes possible.</span>
-      </div>
-    </div>
-    <script>document.querySelectorAll(".js-year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
-  </footer>
-
-  <script src="analytics.js"></script>
-  <script src="effects.js"></script>
-  <script>
-    const toggle = document.getElementById('nav-toggle');
-    const links = document.getElementById('nav-links');
-    if (toggle && links) {
-      toggle.addEventListener('click', () => {
-        const open = links.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', String(open));
-      });
-    }
-  </script>
   <script>
     if(location.search.includes('submitted=true')){
       const m=document.createElement('div');m.className='submission-toast';
       m.textContent='Thank you. I will be in touch within two business days.';
-      m.style.cssText='position:fixed;bottom:2rem;right:2rem;max-width:340px;background:#C9A96E;color:#0A0A0F;padding:1rem 1.5rem;z-index:999;font:500 .82rem Inter,sans-serif';
+      m.style.cssText='position:fixed;bottom:2rem;right:2rem;max-width:340px;background:#C9A96E;color:#0A0A0F;padding:1rem 1.5rem;z-index:999;font:500 var(--fs-small) Inter,sans-serif';
       document.body.appendChild(m);
       setTimeout(()=>m.remove(),7000);
     }
@@ -215,5 +111,8 @@
       }
     }
   </script>
+  <script src="/analytics.js"></script>
+  <script src="/effects.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

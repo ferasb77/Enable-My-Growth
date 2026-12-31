@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Insights — Enable My Growth</title>
   <meta name="description" content="Questions worth keeping open. Essays and lines of inquiry about judgment, leadership, behavior, and the explanations we accept too quickly." />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="favicon-128.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon-128.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
@@ -50,11 +50,11 @@
       background-color: var(--emg-bg);
       color: var(--emg-text);
       font-family: var(--emg-sans);
-      font-size: 16px;
+      font-size: var(--fs-body);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      overflow-x: hidden;
+      overflow-x: clip;
     }
 
     /* ═════════════════════════════════════════════════════════════════════════
@@ -71,172 +71,6 @@
     /* ═════════════════════════════════════════════════════════════════════════
        GLOBAL HEADER — LOCKED ACROSS ALL EMG PAGES
        ═════════════════════════════════════════════════════════════════════════ */
-    .emg-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(8, 8, 12, 0.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--emg-gold-hairline);
-      height: 72px;
-      display: flex;
-      align-items: center;
-    }
-
-    .emg-header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-    }
-
-    .emg-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.85rem;
-      text-decoration: none;
-      color: var(--emg-text-bright);
-    }
-
-    .emg-brand-mark {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      border: 1px solid var(--emg-gold-border);
-      background: radial-gradient(circle at 35% 35%, rgba(201, 169, 110, 0.25), transparent 75%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .emg-brand-mark::after {
-      content: '';
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--emg-gold);
-    }
-
-    .emg-brand-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-
-    .emg-brand-title {
-      font-size: 0.95rem;
-      font-weight: 500;
-      letter-spacing: -0.01em;
-      color: var(--emg-text-bright);
-    }
-
-    .emg-brand-title span {
-      color: var(--emg-gold);
-    }
-
-    .emg-brand-sub {
-      font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--emg-text-dim);
-    }
-
-    .emg-nav {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-    }
-
-    .emg-nav a {
-      font-family: var(--emg-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--emg-text-muted);
-      text-decoration: none;
-      transition: color 0.2s ease;
-      position: relative;
-    }
-
-    .emg-nav a:hover {
-      color: var(--emg-text-bright);
-    }
-
-    .emg-nav a.active {
-      color: var(--emg-gold);
-    }
-
-    .emg-nav a.active::after {
-      content: '';
-      position: absolute;
-      bottom: -6px;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: var(--emg-gold);
-    }
-
-    .emg-header-cta {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.55rem 1.15rem;
-      background: var(--emg-gold);
-      color: #0A0A0F;
-      font-family: var(--emg-mono);
-      font-size: 0.7rem;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      text-decoration: none;
-      border: 1px solid var(--emg-gold);
-      border-radius: 2px;
-      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .emg-header-cta:hover {
-      background: #dfc28d;
-      border-color: #dfc28d;
-      color: #0A0A0F;
-    }
-
-    .emg-nav-toggle {
-      display: none;
-      background: transparent;
-      border: 1px solid var(--emg-gold-border);
-      border-radius: 4px;
-      width: 40px;
-      height: 40px;
-      color: var(--emg-gold);
-      cursor: pointer;
-      align-items: center;
-      justify-content: center;
-      padding: 0;
-    }
-
-    .emg-nav-toggle span {
-      display: block;
-      width: 18px;
-      height: 2px;
-      background: var(--emg-gold);
-      position: relative;
-    }
-
-    .emg-nav-toggle span::before,
-    .emg-nav-toggle span::after {
-      content: '';
-      position: absolute;
-      width: 18px;
-      height: 2px;
-      background: var(--emg-gold);
-      left: 0;
-    }
-
-    .emg-nav-toggle span::before { top: -6px; }
-    .emg-nav-toggle span::after { top: 6px; }
 
     /* ═════════════════════════════════════════════════════════════════════════
        INQUIRY LEDGER — EDITORIAL METADATA HEADERS & TAGS
@@ -248,13 +82,6 @@
       margin-bottom: clamp(1.25rem, 2.5vh, 1.85rem);
     }
 
-    .inq-meta-num {
-      font-family: var(--emg-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
-      color: var(--emg-gold);
-    }
-
     .inq-meta-line {
       width: 24px;
       height: 1px;
@@ -263,8 +90,8 @@
 
     .inq-meta-label {
       font-family: var(--emg-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.22em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-text-dim);
     }
@@ -273,7 +100,7 @@
        SECTION 01: INSIGHTS HERO — THE INQUIRY LEDGER
        ═════════════════════════════════════════════════════════════════════════ */
     .inq-hero-section {
-      padding: clamp(3.5rem, 8vh, 6.5rem) 0 clamp(4rem, 8vh, 6.5rem);
+      padding: calc(72px + clamp(3.5rem, 8vh, 6.5rem)) 0 clamp(4rem, 8vh, 6.5rem);
       position: relative;
       background:
         radial-gradient(ellipse 60% 40% at 15% 10%, rgba(201, 169, 110, 0.05), transparent 70%),
@@ -296,7 +123,7 @@
 
     .inq-hero-headline {
       font-family: var(--emg-serif);
-      font-size: clamp(2.4rem, 4.8vw, 4.2rem);
+      font-size: var(--fs-h1);
       font-weight: 300;
       line-height: 1.12;
       color: var(--emg-text-bright);
@@ -311,7 +138,7 @@
     }
 
     .inq-hero-lead {
-      font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+      font-size: var(--fs-lead);
       line-height: 1.8;
       color: var(--emg-text-primary);
       margin: 0 0 clamp(2rem, 4vh, 2.75rem);
@@ -336,7 +163,7 @@
 
     .inq-epigraph-text {
       font-family: var(--emg-serif);
-      font-size: 1.15rem;
+      font-size: var(--fs-lead);
       font-style: italic;
       line-height: 1.6;
       color: var(--emg-text-muted);
@@ -344,8 +171,8 @@
 
     .inq-epigraph-source {
       font-family: var(--emg-mono);
-      font-size: 0.66rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-text-dim);
     }
@@ -381,8 +208,8 @@
 
     .inq-ledger-title {
       font-family: var(--emg-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
     }
@@ -392,8 +219,8 @@
       align-items: center;
       gap: 0.45rem;
       font-family: var(--emg-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-text-dim);
     }
@@ -436,8 +263,8 @@
       justify-content: space-between;
       gap: 0.75rem;
       font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--emg-text-dim);
       text-transform: uppercase;
       flex-wrap: wrap;
@@ -455,11 +282,11 @@
 
     .inq-entry-count {
       color: var(--emg-gold-dim);
-      font-size: 0.62rem;
+      font-size: var(--fs-label);
     }
 
     .inq-entry-premise {
-      font-size: 0.82rem;
+      font-size: var(--fs-small);
       line-height: 1.6;
       color: var(--emg-text-muted);
       margin: 0;
@@ -469,20 +296,6 @@
 
     .inq-ledger-entry:hover .inq-entry-premise {
       color: var(--emg-text-primary);
-    }
-
-    .inq-ledger-footer {
-      margin-top: 1.75rem;
-      padding-top: 1.15rem;
-      border-top: 1px solid var(--emg-gold-hairline);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-family: var(--emg-mono);
-      font-size: 0.64rem;
-      letter-spacing: 0.14em;
-      color: var(--emg-text-dim);
-      text-transform: uppercase;
     }
 
     /* ═════════════════════════════════════════════════════════════════════════
@@ -512,16 +325,16 @@
       align-items: center;
       gap: 0.6rem;
       font-family: var(--emg-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.2em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
     }
 
     .inq-featured-coordinate {
       font-family: var(--emg-mono);
-      font-size: 0.64rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--emg-text-dim);
       text-transform: uppercase;
     }
@@ -542,17 +355,17 @@
 
     .inq-big-num {
       font-family: var(--emg-serif);
-      font-size: clamp(4.5rem, 7vw, 6.5rem);
+      font-size: var(--fs-h1);
       font-weight: 300;
       line-height: 0.9;
-      color: rgba(201, 169, 110, 0.22);
+      color: var(--emg-gold);
       letter-spacing: -0.04em;
     }
 
     .inq-index-meta {
       font-family: var(--emg-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold-dim);
       line-height: 1.6;
@@ -566,8 +379,8 @@
 
     .inq-core-tag {
       font-family: var(--emg-mono);
-      font-size: 0.66rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
       margin-bottom: 1rem;
@@ -575,7 +388,7 @@
 
     .inq-core-title {
       font-family: var(--emg-serif);
-      font-size: clamp(2rem, 3.5vw, 3.1rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       line-height: 1.2;
       color: var(--emg-text-bright);
@@ -585,7 +398,7 @@
 
     .inq-core-thesis {
       font-family: var(--emg-serif);
-      font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+      font-size: var(--fs-title);
       font-style: italic;
       line-height: 1.55;
       color: var(--emg-gold-glow);
@@ -596,7 +409,7 @@
     }
 
     .inq-core-body {
-      font-size: clamp(0.98rem, 1.2vw, 1.05rem);
+      font-size: var(--fs-body);
       line-height: 1.85;
       color: var(--emg-text-primary);
       margin: 0 0 2rem;
@@ -610,8 +423,8 @@
       text-decoration: none;
       color: var(--emg-gold);
       font-family: var(--emg-mono);
-      font-size: 0.74rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       font-weight: 500;
       padding-bottom: 6px;
@@ -639,8 +452,8 @@
 
     .inq-margin-label {
       font-family: var(--emg-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.2em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
       border-bottom: 1px solid var(--emg-gold-hairline);
@@ -649,7 +462,7 @@
 
     .inq-margin-quote {
       font-family: var(--emg-serif);
-      font-size: 1.1rem;
+      font-size: var(--fs-lead);
       font-style: italic;
       line-height: 1.6;
       color: var(--emg-text);
@@ -657,7 +470,7 @@
     }
 
     .inq-margin-note {
-      font-size: 0.82rem;
+      font-size: var(--fs-small);
       line-height: 1.7;
       color: var(--emg-text-muted);
       margin: 0;
@@ -675,15 +488,15 @@
 
     .inq-margin-nav-label {
       font-family: var(--emg-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-text-dim);
     }
 
     .inq-margin-link {
       font-family: var(--emg-serif);
-      font-size: 0.95rem;
+      font-size: var(--fs-body);
       font-style: italic;
       color: var(--emg-text-muted);
       text-decoration: none;
@@ -714,7 +527,7 @@
 
     .inq-transition-statement {
       font-family: var(--emg-serif);
-      font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       line-height: 1.35;
       color: var(--emg-text-bright);
@@ -734,7 +547,7 @@
     }
 
     .inq-transition-desc {
-      font-size: 0.96rem;
+      font-size: var(--fs-body);
       line-height: 1.8;
       color: var(--emg-text-muted);
       margin: 0;
@@ -746,8 +559,8 @@
       align-items: center;
       gap: 0.75rem;
       font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold-dim);
     }
@@ -779,16 +592,16 @@
 
     .inq-series-num {
       font-family: var(--emg-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.2em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
     }
 
     .inq-series-classification {
       font-family: var(--emg-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-text-dim);
     }
@@ -801,7 +614,7 @@
 
     .inq-series-title {
       font-family: var(--emg-serif);
-      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       line-height: 1.2;
       color: var(--emg-text-bright);
@@ -810,7 +623,7 @@
     }
 
     .inq-series-premise {
-      font-size: clamp(0.95rem, 1.15vw, 1.05rem);
+      font-size: var(--fs-body);
       line-height: 1.75;
       color: var(--emg-text-muted);
       margin: 0;
@@ -850,7 +663,7 @@
 
     .inq-ledger-idx {
       font-family: var(--emg-serif);
-      font-size: 1.75rem;
+      font-size: var(--fs-h3);
       font-weight: 300;
       line-height: 1;
       color: var(--emg-gold-dim);
@@ -863,8 +676,8 @@
 
     .inq-ledger-row-tag {
       font-family: var(--emg-mono);
-      font-size: 0.58rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-text-dim);
     }
@@ -878,7 +691,7 @@
 
     .inq-ledger-title {
       font-family: var(--emg-serif);
-      font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+      font-size: var(--fs-h3);
       font-weight: 300;
       line-height: 1.3;
       color: var(--emg-text-bright);
@@ -892,7 +705,7 @@
     }
 
     .inq-ledger-excerpt {
-      font-size: 0.92rem;
+      font-size: var(--fs-body);
       line-height: 1.75;
       color: var(--emg-text-muted);
       margin: 0;
@@ -906,8 +719,8 @@
       align-items: center;
       gap: 0.6rem;
       font-family: var(--emg-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
       white-space: nowrap;
@@ -939,8 +752,8 @@
       align-items: center;
       gap: 0.5rem;
       font-family: var(--emg-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
       margin-bottom: 0.25rem;
@@ -980,7 +793,7 @@
 
     .inq-working-title {
       font-family: var(--emg-serif);
-      font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+      font-size: var(--fs-h3);
       font-style: italic;
       font-weight: 300;
       line-height: 1.35;
@@ -993,8 +806,8 @@
       align-items: center;
       gap: 0.5rem;
       font-family: var(--emg-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold-dim);
       white-space: nowrap;
@@ -1028,8 +841,8 @@
       align-items: center;
       gap: 0.6rem;
       font-family: var(--emg-mono);
-      font-size: 0.66rem;
-      letter-spacing: 0.2em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
       margin-bottom: 1.25rem;
@@ -1037,7 +850,7 @@
 
     .inq-book-title {
       font-family: var(--emg-serif);
-      font-size: clamp(2.4rem, 4vw, 3.5rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       line-height: 1.15;
       color: var(--emg-text-bright);
@@ -1047,7 +860,7 @@
 
     .inq-book-kicker {
       font-family: var(--emg-serif);
-      font-size: clamp(1.15rem, 1.6vw, 1.35rem);
+      font-size: var(--fs-title);
       font-style: italic;
       line-height: 1.5;
       color: var(--emg-gold-glow);
@@ -1066,7 +879,7 @@
 
     .inq-book-epigraph {
       font-family: var(--emg-serif);
-      font-size: 1.15rem;
+      font-size: var(--fs-lead);
       font-style: italic;
       line-height: 1.6;
       color: var(--emg-text);
@@ -1075,8 +888,8 @@
 
     .inq-book-epigraph-meta {
       font-family: var(--emg-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-text-dim);
     }
@@ -1088,7 +901,7 @@
     }
 
     .inq-book-prose {
-      font-size: 0.98rem;
+      font-size: var(--fs-body);
       line-height: 1.85;
       color: var(--emg-text-muted);
       margin: 0;
@@ -1113,7 +926,7 @@
 
     .inq-triad-strong {
       font-family: var(--emg-serif);
-      font-size: 1.05rem;
+      font-size: var(--fs-body);
       font-style: italic;
       color: var(--emg-text-bright);
       line-height: 1.3;
@@ -1121,8 +934,8 @@
 
     .inq-triad-desc {
       font-family: var(--emg-mono);
-      font-size: 0.58rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold-dim);
     }
@@ -1145,8 +958,8 @@
       color: var(--emg-gold);
       text-decoration: none;
       font-family: var(--emg-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       font-weight: 500;
       border-radius: 2px;
@@ -1161,8 +974,8 @@
 
     .inq-book-meta-sub {
       font-family: var(--emg-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-text-dim);
     }
@@ -1198,7 +1011,7 @@
 
     .inq-closing-title {
       font-family: var(--emg-serif);
-      font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       color: var(--emg-text-bright);
       margin: 0;
@@ -1206,7 +1019,7 @@
     }
 
     .inq-closing-desc {
-      font-size: 0.94rem;
+      font-size: var(--fs-body);
       line-height: 1.8;
       color: var(--emg-text-muted);
       margin: 0;
@@ -1216,79 +1029,6 @@
     /* ─────────────────────────────────────────────────────────────────────────
        FOOTER — Exact match to philosophy.html
     ───────────────────────────────────────────────────────────────────────── */
-    .emg-footer {
-      background: #08080d;
-      border-top: 1px solid var(--emg-gold-hairline);
-      padding: clamp(4rem, 8vh, 6rem) 0 0;
-    }
-
-    .emg-footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
-      gap: clamp(2rem, 4vw, 4rem);
-      padding-bottom: clamp(3.5rem, 6vh, 5rem);
-    }
-
-    .emg-footer-brand-col {
-      display: flex;
-      flex-direction: column;
-      gap: 1.2rem;
-    }
-
-    .emg-footer-creds {
-      font-size: 0.88rem;
-      line-height: 1.65;
-      color: var(--emg-text-muted);
-      margin: 0;
-    }
-
-    .emg-footer-col h4 {
-      font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--emg-gold-dim);
-      margin: 0 0 1.25rem;
-    }
-
-    .emg-footer-col ul {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-    }
-
-    .emg-footer-col a {
-      font-size: 0.88rem;
-      color: var(--emg-text-muted);
-      text-decoration: none;
-      transition: color 0.2s ease;
-      line-height: 1.4;
-    }
-
-    .emg-footer-col a strong {
-      color: inherit;
-      font-weight: 500;
-    }
-
-    .emg-footer-col a:hover {
-      color: var(--emg-text);
-    }
-
-    .emg-footer-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1.5rem 0;
-      border-top: 1px solid var(--emg-gold-hairline);
-      font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--emg-text-dim);
-    }
 
     /* ═════════════════════════════════════════════════════════════════════════
        SCROLL REVEALS & MOTION (DISCIPLINED)
@@ -1331,33 +1071,9 @@
       .inq-featured-marginalia {
         grid-column: 1 / -1;
       }
-      .emg-footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-      .emg-footer-brand-col {
-        grid-column: 1 / -1;
-      }
     }
 
     @media (max-width: 900px) {
-      .emg-nav {
-        display: none;
-        position: absolute;
-        top: 72px;
-        left: 0;
-        width: 100%;
-        background: var(--emg-surface-elevated);
-        border-bottom: 1px solid var(--emg-gold-border);
-        flex-direction: column;
-        padding: 2rem;
-        gap: 1.5rem;
-      }
-      .emg-nav.open {
-        display: flex;
-      }
-      .emg-nav-toggle {
-        display: flex;
-      }
       .inq-hero-grid {
         grid-template-columns: 1fr;
         gap: 3rem;
@@ -1393,7 +1109,7 @@
         padding-bottom: 1rem;
       }
       .inq-big-num {
-        font-size: 3.5rem;
+        font-size: var(--fs-h2);
       }
       .inq-ledger-row {
         grid-template-columns: 1fr;
@@ -1419,17 +1135,9 @@
         width: 100%;
         justify-content: center;
       }
-      .emg-footer-grid {
-        grid-template-columns: 1fr;
-      }
-      .emg-header-cta {
-        display: none;
-      }
     }
-  
-    .emg-nav .v3-nav-tech { color: #9E9EAF; font-size: 0.64rem; letter-spacing: 0.16em; }
   </style>
-  <link rel="stylesheet" href="site-chrome.css" />
+  <link rel="stylesheet" href="/site-chrome.css" />
   <link rel="canonical" href="https://enablemygrowth.com/ideas.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Insights — Enable My Growth" />
@@ -1439,38 +1147,10 @@
   <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body>
+  <!-- emg:header -->
 
-  <!-- ═══════════════════════════════════════════════════════════════════════
-       GLOBAL HEADER — Canonical Order: Philosophy, Technology, Workshops, Insights (active), Services, About
-  ═══════════════════════════════════════════════════════════════════════════ -->
-  <nav id="site-nav" class="emg-chrome" aria-label="Primary navigation">
-    <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
-      <span class="nav-brand-symbol" aria-hidden="true"></span>
-      <span class="nav-brand-copy">
-        <b>Enable My <span>Growth</span></b>
-        <small>Feras Banna</small>
-      </span>
-    </a>
 
-    <ul class="nav-center-links" id="nav-links">
-      <li><a href="capabilities.html">Capabilities</a></li>
-      <li><a href="how-i-work.html">How I Work</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="ideas.html" class="active" aria-current="page">Insights</a></li>
-      <li class="v3-nav-tech-item"><a href="tech.html" class="v3-nav-tech">EMG Technology <span aria-hidden="true">&#8599;</span></a></li>
-      <li class="nav-cta-item"><a href="contact.html">Discuss a Program</a></li>
-    </ul>
-
-    <div class="nav-right-actions">
-      <a href="tech.html" class="v3-nav-tech v3-nav-tech-desktop">EMG Technology <span aria-hidden="true">&#8599;</span></a>
-      <a href="contact.html" class="btn-nav-cta">Discuss a Program</a>
-      <button class="nav-mobile-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <main>
+  <main id="main-content">
 
     <!-- ═══════════════════════════════════════════════════════════════════════
          SECTION 01 — INSIGHTS HERO: THE INQUIRY LEDGER
@@ -1483,9 +1163,8 @@
           <!-- Left / Primary: Editorial Statement -->
           <div class="inq-hero-primary inq-reveal">
             <div class="inq-meta-header">
-              <span class="inq-meta-num">01</span>
               <span class="inq-meta-line"></span>
-              <span class="inq-meta-label">INSIGHTS &amp; INQUIRY</span>
+              <span class="inq-meta-label">Insights</span>
             </div>
 
             <h1 class="inq-hero-headline">
@@ -1503,7 +1182,7 @@
                 &ldquo;We rarely experience the conditions that shape a judgment. We experience the conclusion.&rdquo;
               </div>
               <div class="inq-epigraph-source">
-                FERAS BANNA // CONDITIONS BEFORE CONVICTION
+                Feras Banna, Conditions Before Conviction
               </div>
             </div>
           </div>
@@ -1511,10 +1190,10 @@
           <!-- Right / Secondary: The Inquiry Registry -->
           <div class="inq-ledger-panel inq-reveal inq-reveal-delay-1" aria-label="Active inquiry registry">
             <div class="inq-ledger-topbar">
-              <span class="inq-ledger-title">INQUIRY REGISTRY</span>
+              <span class="inq-ledger-title">Themes</span>
               <div class="inq-ledger-status">
                 <span class="inq-ledger-dot" aria-hidden="true"></span>
-                <span>08 PUBLISHED ESSAYS</span>
+                <span>8 essays</span>
               </div>
             </div>
 
@@ -1522,10 +1201,10 @@
 
               <!-- Entry 01 -->
               <li>
-                <a href="conditions-before-conviction.html" class="inq-ledger-entry">
+                <a href="/conditions-before-conviction.html" class="inq-ledger-entry">
                   <div class="inq-entry-meta">
-                    <span class="inq-entry-tag">INQ &middot; 01 // CONDITIONS BEFORE CONVICTION</span>
-                    <span class="inq-entry-count">[BOOK IN DEVELOPMENT]</span>
+                    <span class="inq-entry-tag">Conditions Before Conviction</span>
+                    <span class="inq-entry-count">Book in development</span>
                   </div>
                   <p class="inq-entry-premise">
                     We rarely experience the conditions that shape a judgment. We experience the conclusion.
@@ -1535,10 +1214,10 @@
 
               <!-- Entry 02 -->
               <li>
-                <a href="essay-context.html" class="inq-ledger-entry">
+                <a href="/essay-context.html" class="inq-ledger-entry">
                   <div class="inq-entry-meta">
-                    <span class="inq-entry-tag">INQ &middot; 02 // CONTEXT BEFORE EXPLANATION</span>
-                    <span class="inq-entry-count">[3 ESSAYS]</span>
+                    <span class="inq-entry-tag">Context Before Explanation</span>
+                    <span class="inq-entry-count">3 essays</span>
                   </div>
                   <p class="inq-entry-premise">
                     We routinely explain behavior through the person before examining the conditions that made the behavior reasonable.
@@ -1550,8 +1229,8 @@
               <li>
                 <div class="inq-ledger-entry">
                   <div class="inq-entry-meta">
-                    <span class="inq-entry-tag">INQ &middot; 03 // THE INNER CONVERSATION</span>
-                    <span class="inq-entry-count">[IN DEVELOPMENT]</span>
+                    <span class="inq-entry-tag">The Inner Conversation</span>
+                    <span class="inq-entry-count">In development</span>
                   </div>
                   <p class="inq-entry-premise">
                     The assumptions we rarely examine often have more influence than the conclusions we consciously defend.
@@ -1563,8 +1242,8 @@
               <li>
                 <a href="#featured" class="inq-ledger-entry">
                   <div class="inq-entry-meta">
-                    <span class="inq-entry-tag">INQ &middot; 04 // DECISION INTEGRITY</span>
-                    <span class="inq-entry-count">[5 ESSAYS]</span>
+                    <span class="inq-entry-tag">Decision Integrity</span>
+                    <span class="inq-entry-count">5 essays</span>
                   </div>
                   <p class="inq-entry-premise">
                     The quality of decisions is constrained by the quality of the conditions surrounding them.
@@ -1574,10 +1253,6 @@
 
             </ul>
 
-            <div class="inq-ledger-footer">
-              <span>4 CORE INQUIRIES</span>
-              <span>FERAS BANNA</span>
-            </div>
           </div>
 
         </div>
@@ -1596,10 +1271,10 @@
         <div class="inq-featured-header-row inq-reveal">
           <div class="inq-featured-badge">
             <span class="inq-ledger-dot" aria-hidden="true"></span>
-            <span>SELECTED INQUIRY // LEAD ESSAY</span>
+            <span>Featured essay</span>
           </div>
           <div class="inq-featured-coordinate">
-            <span>SERIES: DECISION INTEGRITY &middot; ESSAY &middot; FERAS BANNA</span>
+            <span>Decision Integrity</span>
           </div>
         </div>
 
@@ -1609,9 +1284,7 @@
           <!-- Col 1: Large Number Coordinates -->
           <div class="inq-featured-index">
             <div class="inq-big-num">01</div>
-            <div class="inq-index-meta">
-              <span>ENTRY // 01</span><br />
-              <span>ARCHIVE REF: E-COND</span>
+            <div class="inq-index-meta"><span>Essay</span>
             </div>
           </div>
 
@@ -1635,7 +1308,7 @@
               Yet two individuals facing the same choice may be operating under entirely different circumstances&mdash;pressure, fatigue, urgency, social constraints, or perceived scarcity. The decision appears the same. The conditions are not. And conditions have a remarkable ability to alter judgment long before deliberate analysis begins.
             </p>
 
-            <a href="essay-conditions.html" class="inq-core-action">
+            <a href="/essay-conditions.html" class="inq-core-action">
               <span>Read Essay</span>
               <span aria-hidden="true">&rarr;</span>
             </a>
@@ -1643,7 +1316,7 @@
 
           <!-- Col 3: Marginal Deliberation Column -->
           <aside class="inq-featured-marginalia inq-reveal inq-reveal-delay-2" aria-label="Marginal observation">
-            <div class="inq-margin-label">DELIBERATION NOTE</div>
+            <div class="inq-margin-label">A closer look</div>
 
             <p class="inq-margin-quote">
               &ldquo;A good outcome does not necessarily indicate a sound decision. A poor outcome does not necessarily indicate a flawed one.&rdquo;
@@ -1655,10 +1328,10 @@
 
             <div class="inq-margin-nav">
               <span class="inq-margin-nav-label">Companion Inquiry</span>
-              <a href="essay-better-people.html" class="inq-margin-link">
+              <a href="/essay-better-people.html" class="inq-margin-link">
                 When Better People Don&rsquo;t Produce Better Decisions &rarr;
               </a>
-              <a href="essay-integrity.html" class="inq-margin-link">
+              <a href="/essay-integrity.html" class="inq-margin-link">
                 What Integrity in Decision-Making Actually Requires &rarr;
               </a>
             </div>
@@ -1680,9 +1353,8 @@
 
           <div class="inq-transition-col">
             <div class="inq-meta-header">
-              <span class="inq-meta-num">02</span>
               <span class="inq-meta-line"></span>
-              <span class="inq-meta-label">THE INQUIRY ARCHIVE</span>
+              <span class="inq-meta-label">All essays</span>
             </div>
 
             <h2 class="inq-transition-statement">
@@ -1715,7 +1387,7 @@
         <!-- Series Header -->
         <header class="inq-series-header inq-reveal">
           <div class="inq-series-meta-block">
-            <span class="inq-series-num">SERIES 01 // ARCHIVE</span>
+            <span class="inq-series-num">Series 1</span>
             <span class="inq-series-classification">CONTEXT &amp; ATTRIBUTION &middot; 3 ESSAYS</span>
           </div>
 
@@ -1734,7 +1406,7 @@
           <article class="inq-ledger-row inq-reveal inq-reveal-delay-1" aria-labelledby="inq-title-c01">
             <div class="inq-ledger-coord">
               <span class="inq-ledger-idx">01</span>
-              <span class="inq-ledger-row-tag">ESSAY // FOUNDATIONAL</span>
+              <span class="inq-ledger-row-tag">Foundational</span>
             </div>
 
             <div class="inq-ledger-content">
@@ -1745,7 +1417,7 @@
             </div>
 
             <div class="inq-ledger-action-col">
-              <a href="essay-context.html" class="inq-ledger-action" aria-label="Read essay: Context Before Explanation">
+              <a href="/essay-context.html" class="inq-ledger-action" aria-label="Read essay: Context Before Explanation">
                 <span>Read Essay</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -1756,7 +1428,7 @@
           <article class="inq-ledger-row inq-reveal inq-reveal-delay-1" aria-labelledby="inq-title-c02">
             <div class="inq-ledger-coord">
               <span class="inq-ledger-idx">02</span>
-              <span class="inq-ledger-row-tag">ESSAY // PSYCHOMETRICS</span>
+              <span class="inq-ledger-row-tag">Psychometrics</span>
             </div>
 
             <div class="inq-ledger-content">
@@ -1767,7 +1439,7 @@
             </div>
 
             <div class="inq-ledger-action-col">
-              <a href="essay-scores.html" class="inq-ledger-action" aria-label="Read essay: Why Assessment Scores Are Not Explanations">
+              <a href="/essay-scores.html" class="inq-ledger-action" aria-label="Read essay: Why Assessment Scores Are Not Explanations">
                 <span>Read Essay</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -1778,7 +1450,7 @@
           <article class="inq-ledger-row inq-reveal inq-reveal-delay-2" aria-labelledby="inq-title-c03">
             <div class="inq-ledger-coord">
               <span class="inq-ledger-idx">03</span>
-              <span class="inq-ledger-row-tag">ESSAY // LEADERSHIP</span>
+              <span class="inq-ledger-row-tag">Leadership</span>
             </div>
 
             <div class="inq-ledger-content">
@@ -1789,7 +1461,7 @@
             </div>
 
             <div class="inq-ledger-action-col">
-              <a href="essay-potential.html" class="inq-ledger-action" aria-label="Read essay: Leadership Potential and Leadership Performance">
+              <a href="/essay-potential.html" class="inq-ledger-action" aria-label="Read essay: Leadership Potential and Leadership Performance">
                 <span>Read Essay</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -1811,7 +1483,7 @@
         <!-- Series Header -->
         <header class="inq-series-header inq-reveal">
           <div class="inq-series-meta-block">
-            <span class="inq-series-num">SERIES 02 // ARCHIVE</span>
+            <span class="inq-series-num">Series 2</span>
             <span class="inq-series-classification">JUDGMENT &amp; CONDITIONS &middot; 5 ESSAYS</span>
           </div>
 
@@ -1836,7 +1508,7 @@
             <div class="inq-ledger-content">
               <div class="inq-featured-ref-badge">
                 <span class="inq-ledger-dot" aria-hidden="true"></span>
-                <span>SELECTED INQUIRY &middot; LEAD ESSAY</span>
+                <span>Featured essay</span>
               </div>
               <h3 class="inq-ledger-title" id="inq-title-d01">The Conditions We Forget to Examine</h3>
               <p class="inq-ledger-excerpt">
@@ -1856,7 +1528,7 @@
           <article class="inq-ledger-row inq-reveal inq-reveal-delay-1" aria-labelledby="inq-title-d02">
             <div class="inq-ledger-coord">
               <span class="inq-ledger-idx">02</span>
-              <span class="inq-ledger-row-tag">ESSAY // CAPABILITY</span>
+              <span class="inq-ledger-row-tag">Capability</span>
             </div>
 
             <div class="inq-ledger-content">
@@ -1867,7 +1539,7 @@
             </div>
 
             <div class="inq-ledger-action-col">
-              <a href="essay-better-people.html" class="inq-ledger-action" aria-label="Read essay: When Better People Don't Produce Better Decisions">
+              <a href="/essay-better-people.html" class="inq-ledger-action" aria-label="Read essay: When Better People Don't Produce Better Decisions">
                 <span>Read Essay</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -1878,7 +1550,7 @@
           <article class="inq-ledger-row inq-reveal inq-reveal-delay-1" aria-labelledby="inq-title-d03">
             <div class="inq-ledger-coord">
               <span class="inq-ledger-idx">03</span>
-              <span class="inq-ledger-row-tag">ESSAY // DELIBERATION</span>
+              <span class="inq-ledger-row-tag">Deliberation</span>
             </div>
 
             <div class="inq-ledger-content">
@@ -1889,7 +1561,7 @@
             </div>
 
             <div class="inq-ledger-action-col">
-              <a href="essay-integrity.html" class="inq-ledger-action" aria-label="Read essay: What Integrity in Decision-Making Actually Requires">
+              <a href="/essay-integrity.html" class="inq-ledger-action" aria-label="Read essay: What Integrity in Decision-Making Actually Requires">
                 <span>Read Essay</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -1900,7 +1572,7 @@
           <article class="inq-ledger-row inq-reveal inq-reveal-delay-2" aria-labelledby="inq-title-d04">
             <div class="inq-ledger-coord">
               <span class="inq-ledger-idx">04</span>
-              <span class="inq-ledger-row-tag">ESSAY // COMMITMENT</span>
+              <span class="inq-ledger-row-tag">Commitment</span>
             </div>
 
             <div class="inq-ledger-content">
@@ -1911,7 +1583,7 @@
             </div>
 
             <div class="inq-ledger-action-col">
-              <a href="essay-commitment.html" class="inq-ledger-action" aria-label="Read essay: Commitment Is the Result, Not the Decision">
+              <a href="/essay-commitment.html" class="inq-ledger-action" aria-label="Read essay: Commitment Is the Result, Not the Decision">
                 <span>Read Essay</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -1922,7 +1594,7 @@
           <article class="inq-ledger-row inq-reveal inq-reveal-delay-2" aria-labelledby="inq-title-d05">
             <div class="inq-ledger-coord">
               <span class="inq-ledger-idx">05</span>
-              <span class="inq-ledger-row-tag">ESSAY // CONVICTION</span>
+              <span class="inq-ledger-row-tag">Conviction</span>
             </div>
 
             <div class="inq-ledger-content">
@@ -1933,7 +1605,7 @@
             </div>
 
             <div class="inq-ledger-action-col">
-              <a href="essay-conviction.html" class="inq-ledger-action" aria-label="Read essay: Conviction Cannot Be Demanded">
+              <a href="/essay-conviction.html" class="inq-ledger-action" aria-label="Read essay: Conviction Cannot Be Demanded">
                 <span>Read Essay</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -1949,13 +1621,13 @@
          SECTION 04: THE INNER CONVERSATION
          Working Inquiries in Development · Unlinked, No Buttons, No Invented Dates
     ═══════════════════════════════════════════════════════════════════════════ -->
-    <section class="inq-working-section" id="inner-series" aria-label="The Inner Conversation working inquiries">
+    <section class="inq-working-section emg-light" id="inner-series" aria-label="The Inner Conversation working inquiries">
       <div class="emg-bound">
 
         <!-- Section Header -->
         <header class="inq-series-header inq-reveal">
           <div class="inq-series-meta-block">
-            <span class="inq-series-num">SERIES 03 // WORKING INQUIRIES</span>
+            <span class="inq-series-num">Series 3</span>
             <span class="inq-series-classification">INTERNAL NARRATIVE &middot; 3 INQUIRIES</span>
           </div>
 
@@ -2084,7 +1756,7 @@
             </div>
 
             <div class="inq-book-cta-row">
-              <a href="conditions-before-conviction.html" class="inq-book-action">
+              <a href="/conditions-before-conviction.html" class="inq-book-action">
                 <span>Explore the Book</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -2118,80 +1790,10 @@
 
   </main>
 
-  <!-- ═══════════════════════════════════════════════════════════════════════
-       FOOTER — Matching Global Site Architecture
-  ═══════════════════════════════════════════════════════════════════════════ -->
-  <footer class="emg-footer">
-    <div class="emg-bound">
-      <div class="emg-footer-grid">
-        <div class="emg-footer-brand-col">
-          <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
-            <span class="nav-brand-symbol" aria-hidden="true"></span>
-            <span class="nav-brand-copy">
-              <b>Enable My <span>Growth</span></b>
-              <small>Feras Banna</small>
-            </span>
-          </a>
-          <p class="emg-footer-creds">Leadership and capability development programs for organizations across the GCC and MENA.</p>
-        </div>
+  <!-- emg:footer -->
 
-        <div class="emg-footer-col">
-          <h4>Programs</h4>
-          <ul>
-            <li><a href="capabilities.html">Capabilities</a></li>
-            <li><a href="capabilities.html#assessment">Hogan Workshops</a></li>
-            <li><a href="how-i-work.html">How I Work</a></li>
-            <li><a href="contact.html">Discuss a Program</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>About</h4>
-          <ul>
-            <li><a href="about.html">About Feras</a></li>
-            <li><a href="about.html#clients">Clients</a></li>
-            <li><a href="speaking.html">Keynote Speaking</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>Thinking &amp; Writing</h4>
-          <ul>
-            <li><a href="ideas.html">Insights</a></li>
-            <li><a href="philosophy.html">Philosophy</a></li>
-            <li><a href="conditions-before-conviction.html">Conditions Before Conviction</a></li>
-            <li><a href="books.html">Books</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>More</h4>
-          <ul>
-            <li><a href="tech.html">EMG Technology &#8599;</a></li>
-            <li><a href="privacy.html">Privacy Notice</a></li>
-            <li><a href="terms.html">Terms</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="emg-footer-bottom">
-        <span>&copy; <span class="js-year">2026</span> Enable My Growth. All rights reserved.</span>
-        <span>Perspective changes what becomes possible.</span>
-      </div>
-    </div>
-    <script>document.querySelectorAll(".js-year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
-  </footer>
 
   <script>
-    // Mobile navigation toggle
-    const toggle = document.getElementById('nav-toggle');
-    const links  = document.getElementById('nav-links');
-    if (toggle && links) {
-      toggle.addEventListener('click', () => {
-        const open = links.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', String(open));
-      });
-    }
 
     // Scroll reveal — IntersectionObserver
     const revealEls = document.querySelectorAll('.inq-reveal');
@@ -2213,6 +1815,7 @@
     document.querySelectorAll('.inq-hero-section .inq-reveal').forEach(el => el.classList.add('visible'));
   </script>
 
-  <script src="analytics.js"></script>
+  <script src="/analytics.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

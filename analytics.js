@@ -1,44 +1,75 @@
-/*
- * analytics.js
- * Loads Google Analytics 4 and Microsoft Clarity.
- * Replace the IDs below with your own before deploying.
- *
- *   GA4_ID      — found in Google Analytics → Admin → Data Streams → your stream → Measurement ID
- *                 Format: G-XXXXXXXXXX
- *
- *   CLARITY_ID  — found in Microsoft Clarity → Settings → Overview → Project ID
- *                 Format: a short alphanumeric string, e.g. "abc123def4"
- */
-
+/* Google Analytics 4 and Microsoft Clarity. Neither loads until the visitor accepts.
+   The choice is kept in this browser and can be changed from "Cookie Settings" in the footer. */
 (function () {
+  'use strict';
+  var GA4_ID = 'G-ER7V2L9SGK';
+  var CLARITY_ID = 'xj94a9ak5a';
+  var KEY = 'emg-analytics-consent';
+  var loaded = false;
 
-  /* ── CONFIGURATION ─────────────────────────────────────────────────────── */
-  var GA4_ID     = 'G-ER7V2L9SGK';  // Google Analytics 4
-  var CLARITY_ID = 'xj94a9ak5a';     // Microsoft Clarity
-  /* ─────────────────────────────────────────────────────────────────────── */
+  function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(value) { try { localStorage.setItem(KEY, value); } catch (e) { /* choice lasts for this page only */ } }
 
-  /* ── GOOGLE ANALYTICS 4 ─────────────────────────────────────────────── */
-  var gaScript = document.createElement('script');
-  gaScript.async = true;
-  gaScript.src   = 'https://www.googletagmanager.com/gtag/js?id=' + GA4_ID;
-  document.head.appendChild(gaScript);
+  function load() {
+    if (loaded) return;
+    loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA4_ID);
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    window.clarity('consent');
+    ['https://www.googletagmanager.com/gtag/js?id=' + GA4_ID, 'https://www.clarity.ms/tag/' + CLARITY_ID].forEach(function (src) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = src;
+      document.head.appendChild(s);
+    });
+  }
 
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag('js', new Date());
-  gtag('config', GA4_ID, {
-    // Anonymise IPs (good practice, GDPR-friendly)
-    anonymize_ip: true
+  function clearCookies() {
+    var host = location.hostname.split('.').slice(-2).join('.');
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (!/^(_ga|_cl)/.test(name)) return;
+      ['', '; domain=.' + host, '; domain=' + location.hostname].forEach(function (d) {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+      });
+    });
+  }
+
+  window.emgTrack = function (name, params) {
+    if (loaded && window.gtag) window.gtag('event', name, params || {});
+  };
+
+  function choose(value) {
+    save(value);
+    var panel = document.getElementById('emg-consent');
+    if (panel) panel.remove();
+    if (value === 'granted') load();
+    else { clearCookies(); if (loaded) location.reload(); }
+  }
+
+  function ask(focus) {
+    if (document.getElementById('emg-consent')) return;
+    var panel = document.createElement('section');
+    panel.id = 'emg-consent';
+    panel.className = 'emg-consent';
+    panel.setAttribute('aria-label', 'Cookie settings');
+    panel.innerHTML = '<p>May I use analytics cookies to see how this site is used? This includes Microsoft Clarity, which records anonymized sessions. <a href="/privacy.html">Privacy policy</a></p>' +
+      '<div><button type="button" data-consent="denied">Decline</button><button type="button" data-consent="granted">Accept</button></div>';
+    panel.addEventListener('click', function (e) {
+      var button = e.target.closest('[data-consent]');
+      if (button) choose(button.getAttribute('data-consent'));
+    });
+    document.body.appendChild(panel);
+    if (focus) panel.querySelector('button').focus();
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.target instanceof Element && e.target.closest('[data-consent-open]')) ask(true);
   });
 
-  /* ── MICROSOFT CLARITY ──────────────────────────────────────────────── */
-  (function (c, l, a, r, i, t, y) {
-    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
-    t = l.createElement(r);
-    t.async = 1;
-    t.src   = 'https://www.clarity.ms/tag/' + i;
-    y = l.getElementsByTagName(r)[0];
-    y.parentNode.insertBefore(t, y);
-  })(window, document, 'clarity', 'script', CLARITY_ID);
-
+  if (read() === 'granted') load();
+  else if (read() !== 'denied') ask(false);
 })();

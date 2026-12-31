@@ -5,7 +5,7 @@ const principles = [
     num: '01',
     title: 'Participation Over Administration',
     desc: 'Software must reduce friction for participants and practitioners, not just generate compliance checklists for administrators.',
-    system: 'CapOS™',
+    system: 'CapabilityOS™',
   },
   {
     num: '02',

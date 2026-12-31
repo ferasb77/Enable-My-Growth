@@ -8,20 +8,20 @@ export function TechnologyClosing() {
           <p className="tv2-eyebrow">
             <span className="tv2-eyebrow-dot" /> Better Judgment in Action
           </p>
-          <h2 className="tv2-heading-xl">Perspective changes what becomes possible.</h2>
+          <h2 className="tv2-heading-xl">What would better judgment make possible?</h2>
           <p className="tv2-lead" style={{ margin: '0 auto' }}>
             Begin a conversation about your technology requirements. Whether you are coordinating an enterprise capability academy,
             seeking a pilot of AI Thinking Studio, or exploring custom decision architecture, we are ready to listen.
           </p>
 
           <div className="tv2-closing-actions">
-            <a href="contact.html?enquiry=Technology+Requirement" className="tv2-btn tv2-btn-gold">
+            <a href="/contact.html?enquiry=Technology+Requirement" className="tv2-btn tv2-btn-gold">
               Discuss a Project <span>→</span>
             </a>
-            <a href="capability-os.html" className="tv2-btn tv2-btn-outline">
-              Explore CapOS™
+            <a href="/capability-os.html" className="tv2-btn tv2-btn-outline">
+              Explore CapabilityOS™
             </a>
-            <a href="ai-thinking-studio.html" className="tv2-btn tv2-btn-outline">
+            <a href="/ai-thinking-studio.html" className="tv2-btn tv2-btn-outline">
               Thinking Studio™ Briefing
             </a>
           </div>

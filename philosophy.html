@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Philosophy — Enable My Growth</title>
   <meta name="description" content="The intellectual foundation of Enable My Growth. Conclusions should be earned — through context, evidence, and disciplined examination." />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="favicon-128.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon-128.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
@@ -48,7 +48,7 @@
       background-color: var(--emg-bg);
       color: var(--emg-text);
       font-family: var(--emg-sans);
-      overflow-x: hidden;
+      overflow-x: clip;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
@@ -64,131 +64,6 @@
     /* ─────────────────────────────────────────────────────────────────────────
        NAVIGATION — Exact match to index.html
     ───────────────────────────────────────────────────────────────────────── */
-    #site-nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      background: rgba(8, 8, 12, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid rgba(201, 169, 110, 0.12);
-      height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 clamp(1.25rem, 4vw, 3.5rem);
-      transition: background 0.3s ease, border-color 0.3s ease;
-    }
-
-    .nav-brand {
-      display: flex;
-      align-items: center;
-      gap: 0.9rem;
-      text-decoration: none;
-      color: var(--emg-text-bright);
-    }
-
-    .nav-brand-symbol {
-      width: 44px;
-      height: 40px;
-      flex: 0 0 44px;
-      background: url('emg-3d-nav-dark-192x96.png') center / contain no-repeat;
-      display: block;
-    }
-
-    .nav-brand-copy {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-
-    .nav-brand-copy b {
-      font-size: 1.05rem;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-    }
-
-    .nav-brand-copy small {
-      font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      color: var(--emg-gold);
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      margin-top: 1px;
-    }
-
-    .nav-center-links {
-      display: flex;
-      align-items: center;
-      gap: clamp(1.1rem, 2vw, 2.2rem);
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .nav-center-links a {
-      color: #B5B5C6;
-      text-decoration: none;
-      font-family: var(--emg-sans);
-      font-size: 0.72rem;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      transition: color 0.2s ease;
-    }
-
-    .nav-center-links a:hover,
-    .nav-center-links a.active {
-      color: var(--emg-gold-glow);
-    }
-
-    .nav-right-actions {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    .btn-nav-cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--emg-gold);
-      color: #0A0A0F;
-      font-family: var(--emg-sans);
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 0.72rem 1.45rem;
-      border-radius: 2px;
-      text-decoration: none;
-      transition: all 0.25s ease;
-    }
-
-    .btn-nav-cta:hover {
-      background: #dfbf85;
-      box-shadow: 0 0 20px rgba(201, 169, 110, 0.35);
-    }
-
-    .nav-mobile-toggle {
-      display: none;
-      background: none;
-      border: 1px solid rgba(201, 169, 110, 0.25);
-      padding: 0.5rem;
-      border-radius: 3px;
-      cursor: pointer;
-    }
-
-    .nav-mobile-toggle span {
-      display: block;
-      width: 20px;
-      height: 2px;
-      background: var(--emg-gold);
-      margin: 4px 0;
-      transition: 0.2s;
-    }
 
     /* ─────────────────────────────────────────────────────────────────────────
        HERO STAGE — Philosophy
@@ -264,15 +139,15 @@
 
     .phil-eyebrow-label {
       font-family: var(--emg-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.26em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
     }
 
     .phil-headline {
       font-family: var(--emg-serif);
-      font-size: clamp(3.2rem, 6.5vw, 6.4rem);
+      font-size: var(--fs-h1);
       font-weight: 300;
       line-height: 1.0;
       letter-spacing: -0.02em;
@@ -287,7 +162,7 @@
     }
 
     .phil-lead {
-      font-size: clamp(1rem, 1.3vw, 1.2rem);
+      font-size: var(--fs-lead);
       line-height: 1.85;
       color: var(--emg-text-muted);
       font-weight: 300;
@@ -308,9 +183,9 @@
       align-items: center;
       gap: 0.6rem;
       font-family: var(--emg-sans);
-      font-size: 0.72rem;
+      font-size: var(--fs-label);
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
       text-decoration: none;
@@ -334,7 +209,7 @@
       display: inline-flex;
       align-items: center;
       font-family: var(--emg-sans);
-      font-size: 0.72rem;
+      font-size: var(--fs-label);
       font-weight: 500;
       letter-spacing: 0.1em;
       text-transform: uppercase;
@@ -467,13 +342,6 @@
       flex-wrap: wrap;
     }
 
-    .phil-meta-num {
-      font-family: var(--emg-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.24em;
-      color: var(--emg-gold-dim);
-    }
-
     .phil-meta-line {
       width: 24px;
       height: 1px;
@@ -483,8 +351,8 @@
 
     .phil-meta-label {
       font-family: var(--emg-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.22em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
       font-weight: 500;
@@ -492,8 +360,8 @@
 
     .phil-meta-coords {
       font-family: var(--emg-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--emg-text-dim);
       margin-left: 0.5rem;
     }
@@ -505,7 +373,7 @@
 
     .phil-section-title {
       font-family: var(--emg-serif);
-      font-size: clamp(2.2rem, 4.2vw, 3.8rem);
+      font-size: var(--fs-h1);
       font-weight: 300;
       line-height: 1.15;
       letter-spacing: -0.01em;
@@ -519,7 +387,7 @@
     }
 
     .phil-section-intro {
-      font-size: clamp(1.05rem, 1.35vw, 1.2rem);
+      font-size: var(--fs-lead);
       line-height: 1.85;
       color: var(--emg-text-primary);
       font-weight: 300;
@@ -532,9 +400,9 @@
       align-items: center;
       gap: 0.6rem;
       font-family: var(--emg-sans);
-      font-size: 0.72rem;
+      font-size: var(--fs-label);
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold);
       text-decoration: none;
@@ -568,7 +436,7 @@
 
     .phil-vantage-statement {
       font-family: var(--emg-serif);
-      font-size: clamp(2.3rem, 4.4vw, 4.0rem);
+      font-size: var(--fs-h1);
       font-weight: 300;
       line-height: 1.12;
       letter-spacing: -0.01em;
@@ -582,7 +450,7 @@
     }
 
     .phil-vantage-lead {
-      font-size: clamp(1.05rem, 1.35vw, 1.2rem);
+      font-size: var(--fs-lead);
       line-height: 1.85;
       color: var(--emg-text-muted);
       font-weight: 300;
@@ -634,7 +502,7 @@
 
     .phil-pause-quote {
       font-family: var(--emg-serif);
-      font-size: clamp(1.8rem, 3.4vw, 2.8rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       font-style: italic;
       line-height: 1.35;
@@ -681,8 +549,8 @@
 
     .phil-dist-tag {
       font-family: var(--emg-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.22em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emg-gold-dim);
       display: block;
@@ -691,19 +559,11 @@
 
     .phil-dist-term {
       font-family: var(--emg-serif);
-      font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       color: var(--emg-text-bright);
       margin: 0;
       line-height: 1.2;
-    }
-
-    .phil-dist-desc {
-      font-size: 0.95rem;
-      line-height: 1.75;
-      color: var(--emg-text-muted);
-      margin: 0;
-      max-width: 440px;
     }
 
     .phil-dist-axis {
@@ -729,8 +589,8 @@
       z-index: 2;
       background: var(--emg-bg);
       font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--emg-gold);
       padding: 0.3rem 0.5rem;
       border: 1px solid var(--emg-gold-hairline);
@@ -764,7 +624,7 @@
 
     .phil-p-index {
       font-family: var(--emg-serif);
-      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      font-size: var(--fs-h1);
       font-weight: 300;
       color: var(--emg-gold);
       opacity: 0.55;
@@ -781,7 +641,7 @@
 
     .phil-p-title {
       font-family: var(--emg-serif);
-      font-size: clamp(1.6rem, 2.8vw, 2.3rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       color: var(--emg-text-bright);
       margin: 0;
@@ -790,7 +650,7 @@
     }
 
     .phil-p-text {
-      font-size: clamp(1rem, 1.25vw, 1.15rem);
+      font-size: var(--fs-lead);
       line-height: 1.85;
       color: var(--emg-text-muted);
       margin: 0;
@@ -809,7 +669,7 @@
 
     .phil-section-sub {
       font-family: var(--emg-serif);
-      font-size: clamp(1.2rem, 2vw, 1.5rem);
+      font-size: var(--fs-title);
       font-style: italic;
       color: var(--emg-text-muted);
       line-height: 1.5;
@@ -833,18 +693,18 @@
 
     .phil-boundary-dash {
       color: var(--emg-gold-dim);
-      font-size: 1.1rem;
+      font-size: var(--fs-lead);
     }
 
     .phil-boundary-idx {
       font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--emg-gold-dim);
     }
 
     .phil-boundary-text {
-      font-size: 1.05rem;
+      font-size: var(--fs-body);
       line-height: 1.7;
       color: var(--emg-text-primary);
       margin: 0;
@@ -862,7 +722,7 @@
 
     .phil-human-statement {
       font-family: var(--emg-serif);
-      font-size: clamp(2.2rem, 4vw, 3.6rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       line-height: 1.2;
       color: var(--emg-text-bright);
@@ -879,7 +739,7 @@
       display: flex;
       flex-direction: column;
       gap: 1.5rem;
-      font-size: clamp(1.05rem, 1.35vw, 1.2rem);
+      font-size: var(--fs-lead);
       line-height: 1.9;
       color: var(--emg-text-muted);
       font-weight: 300;
@@ -890,7 +750,7 @@
 
     .phil-human-quiet-note {
       font-family: var(--emg-serif);
-      font-size: clamp(1.2rem, 2vw, 1.55rem);
+      font-size: var(--fs-h3);
       font-style: italic;
       color: var(--emg-gold-glow);
       opacity: 0.85;
@@ -940,7 +800,7 @@
 
     .phil-culmination-statement {
       font-family: var(--emg-serif);
-      font-size: clamp(2.5rem, 5.2vw, 4.8rem);
+      font-size: var(--fs-h1);
       font-weight: 300;
       line-height: 1.12;
       color: var(--emg-text-bright);
@@ -951,15 +811,6 @@
     .phil-culmination-statement em {
       font-style: italic;
       color: var(--emg-gold-glow);
-    }
-
-    .phil-culmination-sub {
-      letter-spacing: 0.08em;
-      color: var(--emg-text-dim);
-      font-family: var(--emg-mono);
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      margin: 0;
     }
 
     /* ─────────────────────────────────────────────────────────────────────────
@@ -974,7 +825,7 @@
     .phil-book-title,
     .phil-insights-statement {
       font-family: var(--emg-serif);
-      font-size: clamp(2rem, 3.8vw, 3.2rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       color: var(--emg-text-bright);
       margin: 0 0 1.2rem;
@@ -983,7 +834,7 @@
 
     .phil-book-sentence,
     .phil-insights-text {
-      font-size: clamp(1.05rem, 1.3vw, 1.18rem);
+      font-size: var(--fs-lead);
       line-height: 1.85;
       color: var(--emg-text-muted);
       font-weight: 300;
@@ -1006,7 +857,7 @@
 
     .phil-final-quote {
       font-family: var(--emg-serif);
-      font-size: clamp(2.2rem, 4.4vw, 3.8rem);
+      font-size: var(--fs-h1);
       font-weight: 300;
       font-style: italic;
       line-height: 1.25;
@@ -1015,22 +866,14 @@
       letter-spacing: -0.01em;
     }
 
-    .phil-final-note {
-      font-size: 0.98rem;
-      line-height: 1.7;
-      color: var(--emg-text-muted);
-      margin: 0 0 2.5rem;
-      font-weight: 300;
-    }
-
     .btn-phil-primary {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       font-family: var(--emg-sans);
-      font-size: 0.76rem;
+      font-size: var(--fs-label);
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       background: var(--emg-gold);
       color: #0A0A0F;
@@ -1050,113 +893,11 @@
     /* ─────────────────────────────────────────────────────────────────────────
        FOOTER — Exact match to index.html
     ───────────────────────────────────────────────────────────────────────── */
-    .emg-footer {
-      background: #08080d;
-      border-top: 1px solid var(--emg-gold-hairline);
-      padding: clamp(4rem, 8vh, 6rem) 0 0;
-    }
-
-    .emg-footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
-      gap: clamp(2rem, 4vw, 4rem);
-      padding-bottom: clamp(3.5rem, 6vh, 5rem);
-    }
-
-    .emg-footer-brand-col {
-      display: flex;
-      flex-direction: column;
-      gap: 1.2rem;
-    }
-
-    .emg-footer-creds {
-      font-size: 0.88rem;
-      line-height: 1.65;
-      color: var(--emg-text-muted);
-      margin: 0;
-    }
-
-    .emg-footer-col h4 {
-      font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--emg-gold-dim);
-      margin: 0 0 1.25rem;
-    }
-
-    .emg-footer-col ul {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-    }
-
-    .emg-footer-col a {
-      font-size: 0.88rem;
-      color: var(--emg-text-muted);
-      text-decoration: none;
-      transition: color 0.2s ease;
-      line-height: 1.4;
-    }
-
-    .emg-footer-col a strong {
-      color: inherit;
-      font-weight: 500;
-    }
-
-    .emg-footer-col a:hover {
-      color: var(--emg-text);
-    }
-
-    .emg-footer-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1.5rem 0;
-      border-top: 1px solid var(--emg-gold-hairline);
-      font-family: var(--emg-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--emg-text-dim);
-    }
 
     /* ─────────────────────────────────────────────────────────────────────────
        RESPONSIVE
     ───────────────────────────────────────────────────────────────────────── */
     @media (max-width: 1024px) {
-      .nav-center-links {
-        display: none;
-      }
-      .nav-center-links.open {
-        display: flex;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: rgba(8, 8, 12, 0.98);
-        backdrop-filter: blur(24px);
-        -webkit-backdrop-filter: blur(24px);
-        padding: 1.5rem 2rem;
-        gap: 0.75rem;
-        border-bottom: 1px solid rgba(201, 169, 110, 0.2);
-        box-shadow: 0 16px 32px rgba(0, 0, 0, 0.7);
-        z-index: 1001;
-      }
-      .nav-center-links.open li { width: 100%; }
-      .nav-center-links.open a {
-        display: block;
-        padding: 0.6rem 0;
-        font-size: 0.85rem;
-        width: 100%;
-      }
-      .nav-mobile-toggle {
-        display: block;
-      }
 
       /* Hero stacks vertically — left-align for editorial clarity */
       .phil-hero-inner {
@@ -1199,32 +940,18 @@
       }
 
       /* Footer collapses */
-      .emg-footer-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 2.5rem;
-      }
-      .emg-footer-brand-col {
-        grid-column: 1 / -1;
-      }
     }
 
     @media (max-width: 768px) {
-      #site-nav {
-        height: 60px;
-        padding: 0 1.25rem;
-      }
       .phil-hero {
         padding-top: 60px;
         min-height: auto;
       }
-      .btn-nav-cta {
-        display: none;
-      }
       .phil-headline {
-        font-size: clamp(2.4rem, 9vw, 3.2rem);
+        font-size: var(--fs-h2);
       }
       .phil-lead {
-        font-size: 0.95rem; /* ~15.2px */
+        font-size: var(--fs-body); /* ~15.2px */
         line-height: 1.75;
         max-width: 38ch;
       }
@@ -1240,7 +967,7 @@
       }
       .btn-phil-read,
       .btn-phil-contact {
-        font-size: 0.66rem;
+        font-size: var(--fs-label);
         letter-spacing: 0.1em;
       }
       .phil-distinction-row {
@@ -1262,23 +989,15 @@
         padding: 2.5rem 0;
       }
       .phil-p-index {
-        font-size: 2.2rem;
+        font-size: var(--fs-h2);
       }
       .phil-boundary-item {
         grid-template-columns: 20px 36px 1fr;
-        font-size: 0.95rem;
+        font-size: var(--fs-body);
         padding: 1.2rem 0;
       }
       .phil-human-prose {
         text-align: left;
-      }
-      .emg-footer-grid {
-        grid-template-columns: 1fr;
-      }
-      .emg-footer-bottom {
-        flex-direction: column;
-        gap: 0.5rem;
-        text-align: center;
       }
     }
 
@@ -1288,24 +1007,24 @@
         padding: 2rem 0 3rem;
       }
       .phil-headline {
-        font-size: 2.4rem;
+        font-size: var(--fs-h2);
       }
       .phil-lead {
-        font-size: 0.95rem; /* ~15.2px */
+        font-size: var(--fs-body); /* ~15.2px */
         line-height: 1.75;
         max-width: 36ch;
       }
       .phil-vantage-statement {
-        font-size: clamp(2rem, 8vw, 2.5rem);
+        font-size: var(--fs-h2);
       }
       .phil-section-title {
-        font-size: clamp(1.9rem, 7.5vw, 2.4rem);
+        font-size: var(--fs-h2);
       }
       .phil-culmination-statement {
-        font-size: clamp(2.2rem, 8.5vw, 2.8rem);
+        font-size: var(--fs-h2);
       }
       .phil-final-quote {
-        font-size: clamp(1.8rem, 7vw, 2.3rem);
+        font-size: var(--fs-h2);
       }
     }
 
@@ -1334,12 +1053,8 @@
     }
   
     /* v3 nav: EMG Technology utility link */
-    .v3-nav-tech { color: #9E9EAF !important; text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; transition: color .2s ease; }
-    .v3-nav-tech:hover { color: #E8CCA0 !important; }
-    .v3-nav-tech-item { display: none; }
-    @media (max-width: 1024px) { .v3-nav-tech-desktop { display: none; } .v3-nav-tech-item { display: list-item; } }
   </style>
-  <link rel="stylesheet" href="site-chrome.css" />
+  <link rel="stylesheet" href="/site-chrome.css" />
   <link rel="canonical" href="https://enablemygrowth.com/philosophy.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Philosophy — Enable My Growth" />
@@ -1349,38 +1064,10 @@
   <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body>
+  <!-- emg:header -->
 
-  <!-- ═══════════════════════════════════════════════════════════════════════
-       GLOBAL HEADER — Locked navigation system
-  ═══════════════════════════════════════════════════════════════════════════ -->
-  <nav id="site-nav" class="emg-chrome" aria-label="Primary navigation">
-    <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
-      <span class="nav-brand-symbol" aria-hidden="true"></span>
-      <span class="nav-brand-copy">
-        <b>Enable My <span>Growth</span></b>
-        <small>Feras Banna</small>
-      </span>
-    </a>
 
-    <ul class="nav-center-links" id="nav-links">
-      <li><a href="capabilities.html">Capabilities</a></li>
-      <li><a href="how-i-work.html">How I Work</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="ideas.html">Insights</a></li>
-      <li class="v3-nav-tech-item"><a href="tech.html" class="v3-nav-tech">EMG Technology <span aria-hidden="true">&#8599;</span></a></li>
-      <li class="nav-cta-item"><a href="contact.html">Discuss a Program</a></li>
-    </ul>
-
-    <div class="nav-right-actions">
-      <a href="tech.html" class="v3-nav-tech v3-nav-tech-desktop">EMG Technology <span aria-hidden="true">&#8599;</span></a>
-      <a href="contact.html" class="btn-nav-cta">Discuss a Program</a>
-      <button class="nav-mobile-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <main>
+  <main id="main-content">
 
     <!-- ═══════════════════════════════════════════════════════════════════════
          01. PHILOSOPHY HERO
@@ -1416,7 +1103,7 @@
                   <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </a>
-              <a href="ideas.html" class="btn-phil-contact">Read the insights</a>
+              <a href="/ideas.html" class="btn-phil-contact">Read the insights</a>
             </div>
           </div>
 
@@ -1612,7 +1299,6 @@
           <!-- Left: Editorial Content -->
           <div class="phil-vantage-copy">
             <div class="phil-meta-header phil-reveal">
-              <span class="phil-meta-num">02</span>
               <span class="phil-meta-line"></span>
               <span class="phil-meta-label">THE VANTAGE POINT</span>
               <span class="phil-meta-coords">PERSPECTIVE · CONTEXT · INTERPRETATION</span>
@@ -1667,7 +1353,6 @@
       <div class="emg-bound">
         <div class="phil-section-header phil-reveal">
           <div class="phil-meta-header">
-            <span class="phil-meta-num">03</span>
             <span class="phil-meta-line"></span>
             <span class="phil-meta-label">THE DISCIPLINE OF DISTINCTION</span>
           </div>
@@ -1738,7 +1423,6 @@
       <div class="emg-bound">
         <div class="phil-section-header phil-reveal">
           <div class="phil-meta-header">
-            <span class="phil-meta-num">04</span>
             <span class="phil-meta-line"></span>
             <span class="phil-meta-label">FIVE COMMITMENTS</span>
           </div>
@@ -1801,12 +1485,11 @@
     <!-- ═══════════════════════════════════════════════════════════════════════
          SECTION 05 — WHAT THIS IS NOT (BOUNDARIES)
     ═══════════════════════════════════════════════════════════════════════════ -->
-    <section class="phil-section phil-boundaries-section" id="boundaries" aria-label="Boundaries">
+    <section class="phil-section phil-boundaries-section emg-light" id="boundaries" aria-label="Boundaries">
       <div class="emg-bound">
         <div class="phil-boundaries-grid">
           <div class="phil-boundaries-intro phil-reveal">
             <div class="phil-meta-header">
-              <span class="phil-meta-num">05</span>
               <span class="phil-meta-line"></span>
               <span class="phil-meta-label">BOUNDARIES</span>
             </div>
@@ -1856,7 +1539,6 @@
       <div class="emg-bound">
         <div class="phil-human-wrapper phil-reveal">
           <div class="phil-meta-header" style="justify-content: center;">
-            <span class="phil-meta-num">06</span>
             <span class="phil-meta-line"></span>
             <span class="phil-meta-label">HUMAN RESPONSIBILITY</span>
           </div>
@@ -1879,7 +1561,6 @@
       <div class="emg-bound">
         <div class="phil-culmination-container phil-reveal">
           <div class="phil-meta-header" style="justify-content: center;">
-            <span class="phil-meta-num">07</span>
             <span class="phil-meta-line"></span>
             <span class="phil-meta-label">THE CULMINATION</span>
           </div>
@@ -1906,7 +1587,6 @@
       <div class="emg-bound">
         <div class="phil-book-container phil-reveal">
           <div class="phil-meta-header">
-            <span class="phil-meta-num">08</span>
             <span class="phil-meta-line"></span>
             <span class="phil-meta-label">FORTHCOMING WORK</span>
           </div>
@@ -1920,7 +1600,7 @@
           </p>
 
           <div class="phil-book-action">
-            <a href="conditions-before-conviction.html" class="btn-phil-editorial">
+            <a href="/conditions-before-conviction.html" class="btn-phil-editorial">
               EXPLORE THE BOOK
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                 <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -1938,7 +1618,6 @@
       <div class="emg-bound">
         <div class="phil-insights-container phil-reveal">
           <div class="phil-meta-header">
-            <span class="phil-meta-num">09</span>
             <span class="phil-meta-line"></span>
             <span class="phil-meta-label">CONTINUOUS INQUIRY</span>
           </div>
@@ -1952,7 +1631,7 @@
           </p>
 
           <div class="phil-insights-action">
-            <a href="ideas.html" class="btn-phil-editorial">
+            <a href="/ideas.html" class="btn-phil-editorial">
               EXPLORE THE INSIGHTS
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                 <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -1973,7 +1652,7 @@
             “Perspective changes what becomes possible.”
           </p>
           <div class="phil-final-actions">
-            <a href="contact.html" class="btn-phil-primary">
+            <a href="/contact.html" class="btn-phil-primary">
               BEGIN A CONVERSATION
             </a>
           </div>
@@ -1983,80 +1662,10 @@
 
   </main>
 
-  <!-- ═══════════════════════════════════════════════════════════════════════
-       FOOTER — Matching homepage footer
-  ═══════════════════════════════════════════════════════════════════════════ -->
-  <footer class="emg-footer">
-    <div class="emg-bound">
-      <div class="emg-footer-grid">
-        <div class="emg-footer-brand-col">
-          <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
-            <span class="nav-brand-symbol" aria-hidden="true"></span>
-            <span class="nav-brand-copy">
-              <b>Enable My <span>Growth</span></b>
-              <small>Feras Banna</small>
-            </span>
-          </a>
-          <p class="emg-footer-creds">Leadership and capability development programs for organizations across the GCC and MENA.</p>
-        </div>
+  <!-- emg:footer -->
 
-        <div class="emg-footer-col">
-          <h4>Programs</h4>
-          <ul>
-            <li><a href="capabilities.html">Capabilities</a></li>
-            <li><a href="capabilities.html#assessment">Hogan Workshops</a></li>
-            <li><a href="how-i-work.html">How I Work</a></li>
-            <li><a href="contact.html">Discuss a Program</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>About</h4>
-          <ul>
-            <li><a href="about.html">About Feras</a></li>
-            <li><a href="about.html#clients">Clients</a></li>
-            <li><a href="speaking.html">Keynote Speaking</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>Thinking &amp; Writing</h4>
-          <ul>
-            <li><a href="ideas.html">Insights</a></li>
-            <li><a href="philosophy.html">Philosophy</a></li>
-            <li><a href="conditions-before-conviction.html">Conditions Before Conviction</a></li>
-            <li><a href="books.html">Books</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>More</h4>
-          <ul>
-            <li><a href="tech.html">EMG Technology &#8599;</a></li>
-            <li><a href="privacy.html">Privacy Notice</a></li>
-            <li><a href="terms.html">Terms</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="emg-footer-bottom">
-        <span>&copy; <span class="js-year">2026</span> Enable My Growth. All rights reserved.</span>
-        <span>Perspective changes what becomes possible.</span>
-      </div>
-    </div>
-    <script>document.querySelectorAll(".js-year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
-  </footer>
 
   <script>
-    // Mobile navigation toggle
-    const toggle = document.getElementById('nav-toggle');
-    const links  = document.getElementById('nav-links');
-    if (toggle && links) {
-      toggle.addEventListener('click', () => {
-        const open = links.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', String(open));
-      });
-    }
 
     // Scroll reveal — IntersectionObserver
     const revealEls = document.querySelectorAll('.phil-reveal');
@@ -2080,6 +1689,7 @@
     });
   </script>
 
-  <script src="analytics.js"></script>
+  <script src="/analytics.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

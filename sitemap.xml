@@ -23,12 +23,18 @@
   <url><loc>https://enablemygrowth.com/essay-commitment.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://enablemygrowth.com/essay-conviction.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 
-  <!-- EMG Technology (moving to tech.enablemygrowth.com) -->
+  <!-- EMG Technology -->
   <url><loc>https://enablemygrowth.com/tech.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://enablemygrowth.com/capability-os.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://enablemygrowth.com/ai-thinking-studio.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://enablemygrowth.com/contextual.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://enablemygrowth.com/phys-valid.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- AutoPaginate -->
+  <url><loc>https://enablemygrowth.com/autopaginate/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enablemygrowth.com/autopaginate/pricing/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://enablemygrowth.com/autopaginate/support/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://enablemygrowth.com/autopaginate/privacy/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 
   <!-- Legal -->
   <url><loc>https://enablemygrowth.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>

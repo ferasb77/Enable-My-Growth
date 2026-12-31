@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phys-Valid™ — Deterministic Constraint Validation &amp; Engineering Governance — Enable My Growth Tech</title>
+  <title>Phys-Valid™ | Enable My Growth</title>
   <meta name="description" content="Phys-Valid™ is a deterministic constraint-validation and operational governance platform for safety-critical assets — enforcing mathematical boundaries over probabilistic inference." />
   <link rel="canonical" href="https://enablemygrowth.com/phys-valid.html" />
   <meta property="og:title" content="Phys-Valid™ — Deterministic Constraint Validation" />
   <meta property="og:description" content="Deterministic rules and boundary envelopes for safety-critical asset governance." />
   <meta property="og:url" content="https://enablemygrowth.com/phys-valid.html" />
   <meta property="og:image" content="https://enablemygrowth.com/og-image.jpg" />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="favicon-128.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon-128.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/style.css" />
   <style>
     /* ═══════════════════════════════════════════════════════════════════════════
        PHYS-VALID™ NEO-TECH ENGINEERING SPECIFICATION
@@ -36,7 +37,7 @@
       --pv-text: #edeae3;
       --pv-text-bright: #ffffff;
       --pv-text-muted: #8d8da4;
-      --pv-text-subtle: #575770;
+      --pv-text-subtle: #8D8DA4;
       --pv-font-serif: 'Cormorant Garamond', Georgia, serif;
       --pv-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --pv-font-mono: 'JetBrains Mono', monospace;
@@ -70,8 +71,8 @@
     /* Typography */
     .pv-eyebrow {
       font-family: var(--pv-font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.24em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--pv-gold);
       display: inline-flex;
@@ -92,7 +93,7 @@
     .pv-heading-xl {
       font-family: var(--pv-font-serif);
       font-weight: 300;
-      font-size: clamp(2.5rem, 4.8vw, 4.2rem);
+      font-size: var(--fs-h1);
       line-height: 1.1;
       color: var(--pv-text-bright);
       letter-spacing: -0.015em;
@@ -102,7 +103,7 @@
     .pv-heading-lg {
       font-family: var(--pv-font-serif);
       font-weight: 300;
-      font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+      font-size: var(--fs-h2);
       line-height: 1.18;
       color: var(--pv-text-bright);
       letter-spacing: -0.01em;
@@ -110,7 +111,7 @@
     }
 
     .pv-lead {
-      font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+      font-size: var(--fs-lead);
       line-height: 1.8;
       color: var(--pv-text-muted);
       font-weight: 300;
@@ -136,8 +137,8 @@
 
     .pv-status-tag {
       font-family: var(--pv-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       padding: 0.25rem 0.65rem;
       border-radius: 9999px;
@@ -158,8 +159,8 @@
       color: #07070a;
       padding: 0.85rem 1.65rem;
       font-family: var(--pv-font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       font-weight: 500;
       border: 1px solid var(--pv-gold);
@@ -181,8 +182,8 @@
       color: var(--pv-text);
       padding: 0.85rem 1.65rem;
       font-family: var(--pv-font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       border: 1px solid var(--pv-border-light);
       display: inline-flex;
@@ -213,14 +214,14 @@
 
     .pv-manifest-quote {
       font-family: var(--pv-font-serif);
-      font-size: 1.45rem;
+      font-size: var(--fs-h3);
       font-style: italic;
       color: var(--pv-text-bright);
       line-height: 1.4;
     }
 
     .pv-manifest-body {
-      font-size: 0.88rem;
+      font-size: var(--fs-small);
       color: var(--pv-text-muted);
       line-height: 1.75;
     }
@@ -251,8 +252,8 @@
       border-bottom: 1px solid var(--pv-border);
       padding-bottom: 0.75rem;
       margin-bottom: 1.5rem;
-      font-size: 0.68rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--pv-text-subtle);
     }
 
@@ -270,15 +271,15 @@
       left: 1rem;
       background: var(--pv-surface);
       padding: 0 0.5rem;
-      font-size: 0.65rem;
+      font-size: var(--fs-label);
       color: var(--pv-gold);
-      letter-spacing: 0.14em;
+      letter-spacing: 0.1em;
     }
 
     .pv-rule-row {
       display: flex;
       justify-content: space-between;
-      font-size: 0.76rem;
+      font-size: var(--fs-label);
       padding: 0.45rem 0;
       border-bottom: 1px solid rgba(255, 255, 255, 0.04);
       color: var(--pv-text-muted);
@@ -298,14 +299,14 @@
 
     .pv-envelope-explainer h3 {
       font-family: var(--pv-font-serif);
-      font-size: 2rem;
+      font-size: var(--fs-h2);
       color: var(--pv-text-bright);
       margin-bottom: 1rem;
       line-height: 1.25;
     }
 
     .pv-envelope-explainer p {
-      font-size: 0.92rem;
+      font-size: var(--fs-body);
       color: var(--pv-text-muted);
       line-height: 1.8;
       margin-bottom: 1.25rem;
@@ -330,8 +331,8 @@
 
     .pv-stage-num {
       font-family: var(--pv-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.2em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--pv-gold);
       display: block;
       margin-bottom: 0.75rem;
@@ -339,14 +340,14 @@
 
     .pv-stage-title {
       font-family: var(--pv-font-serif);
-      font-size: 1.25rem;
+      font-size: var(--fs-title);
       color: var(--pv-text-bright);
       margin-bottom: 0.5rem;
       line-height: 1.25;
     }
 
     .pv-stage-desc {
-      font-size: 0.8rem;
+      font-size: var(--fs-small);
       color: var(--pv-text-muted);
       line-height: 1.65;
     }
@@ -373,8 +374,8 @@
 
     .pv-cap-pill {
       font-family: var(--pv-font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--pv-gold);
       margin-bottom: 0.65rem;
@@ -383,13 +384,13 @@
 
     .pv-cap-title {
       font-family: var(--pv-font-serif);
-      font-size: 1.35rem;
+      font-size: var(--fs-title);
       color: var(--pv-text-bright);
       margin-bottom: 0.6rem;
     }
 
     .pv-cap-desc {
-      font-size: 0.85rem;
+      font-size: var(--fs-small);
       color: var(--pv-text-muted);
       line-height: 1.65;
     }
@@ -405,15 +406,15 @@
 
     .pv-standards-header {
       font-family: var(--pv-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--pv-gold);
       margin-bottom: 0.5rem;
     }
 
     .pv-standards-text {
-      font-size: 0.86rem;
+      font-size: var(--fs-small);
       color: var(--pv-text-muted);
       line-height: 1.75;
     }
@@ -431,15 +432,16 @@
       .pv-capabilities-grid { grid-template-columns: 1fr; }
     }
   </style>
-  <link rel="stylesheet" href="site-chrome.css" />
+  <link rel="stylesheet" href="/site-chrome.css" />
 </head>
 <body>
-  <main>
+  <!-- emg:header -->
+  <main id="main-content">
     <!-- ═══ HERO ═══ -->
-    <header class="pv-hero" role="banner">
+    <header class="pv-hero" >
       <div class="pv-container">
         <nav class="tech-breadcrumb" aria-label="Breadcrumb">
-          <a href="tech.html">Enable My Growth Tech</a>
+          <a href="/tech.html">Enable My Growth Tech</a>
           <span>/</span>
           <span>Platforms</span>
           <span>/</span>
@@ -448,7 +450,7 @@
 
         <div class="pv-hero-meta">
           <span class="pv-status-tag">SYS-04 / Deterministic Engineering</span>
-          <span style="font-family:var(--pv-font-mono); font-size:0.68rem; color:var(--pv-text-subtle); text-transform:uppercase;">
+          <span style="font-family:var(--pv-font-mono); font-size:var(--fs-label); color:var(--pv-text-subtle); text-transform:uppercase;">
             Active Pilot · Controlled Deployment
           </span>
         </div>
@@ -460,13 +462,13 @@
         </p>
 
         <div class="pv-hero-actions">
-          <a href="contact.html?enquiry=Phys-Valid+Pilot" class="btn-pv-gold">
+          <a href="/contact.html?enquiry=Phys-Valid+Pilot" class="btn-pv-gold">
             Discuss Pilot Access <span>→</span>
           </a>
           <a href="#schematic" class="btn-pv-outline">
             Constraint Envelope <span>↓</span>
           </a>
-          <a href="tech.html" class="btn-pv-outline">
+          <a href="/tech.html" class="btn-pv-outline">
             ← Back to Tech Hub
           </a>
         </div>
@@ -522,7 +524,7 @@
               </div>
             </div>
 
-            <div style="display:flex; justify-content:space-between; font-size:0.68rem; color:var(--pv-text-subtle);">
+            <div style="display:flex; justify-content:space-between; font-size:var(--fs-label); color:var(--pv-text-subtle);">
               <span>AUDIT NODE: TAMPER-EVIDENT</span>
               <span style="color:var(--pv-gold);">ZERO PROBABILISTIC DRIFT</span>
             </div>
@@ -641,10 +643,10 @@
           Discuss pilot collaboration, technical briefings, or decision governance integration with Feras Banna.
         </p>
         <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
-          <a href="contact.html?enquiry=Phys-Valid+Pilot" class="btn-pv-gold">
+          <a href="/contact.html?enquiry=Phys-Valid+Pilot" class="btn-pv-gold">
             Discuss Pilot Access <span>→</span>
           </a>
-          <a href="tech.html" class="btn-pv-outline">
+          <a href="/tech.html" class="btn-pv-outline">
             ← Back to Tech Hub
           </a>
         </div>
@@ -652,8 +654,10 @@
     </section>
   </main>
 
-  <script src="analytics.js"></script>
-  <script src="effects.js"></script>
-  <script src="nav.js"></script>
+  <!-- emg:footer -->
+
+  <script src="/analytics.js"></script>
+  <script src="/effects.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

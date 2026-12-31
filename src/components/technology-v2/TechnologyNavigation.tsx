@@ -31,8 +31,8 @@ export function TechnologyNavigation() {
   }, []);
 
   return (
-    <div className="tv2-nav-wrapper" aria-label="Technology section navigation">
-      <nav className="tv2-nav-rail">
+    <div className="tv2-nav-wrapper">
+      <nav className="tv2-nav-rail" aria-label="On this page">
         {sections.map((sec) => (
           <a
             key={sec.id}
