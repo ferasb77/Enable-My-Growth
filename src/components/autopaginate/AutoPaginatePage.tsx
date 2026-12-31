@@ -1,16 +1,7 @@
 import React from 'react';
 import { GlobalNav } from '../global/GlobalNav';
 
-const workflow = [
-  ['01', 'Detect', 'Identify document pages and estimate the capture.'],
-  ['02', 'Capture', 'Capture the pages in sequence from the active tab.'],
-  ['03', 'Assemble', 'Bring the captured pages together as one document.'],
-  ['04', 'Edit / Redact', 'Review, annotate, and redact before export.'],
-  ['05', 'Export', 'Create a PDF or image output for the finished document.'],
-];
-
-const freeBenefits = ['Unlimited ordinary webpage capture', 'Visible-area capture', 'Selected-area capture', 'Full scrolling capture', 'PNG export', 'Clipboard copy', 'Basic crop', 'View documents created during trial', 'No login required', 'No watermark', 'No usage quotas'];
-const personalBenefits = ['Automatic document/page detection', 'Virtualized or next-page capture', 'Page ranges', 'Scrollable/element capture', 'Advanced paper/layout options', 'Searchable PDFs and links', 'WebP export', 'Document assembly', 'Advanced editing', 'Annotations', 'Pixelation / secure redaction', 'Extended history and recovery', 'Advanced settings'];
+import { freeBenefits, personalBenefits, annualPrice, lifetimePrice, storeUrl, trialTerms } from './plans';
 
 export function AutoPaginatePage() {
   return (
@@ -20,60 +11,79 @@ export function AutoPaginatePage() {
         <section className="ap-hero" aria-labelledby="autopaginate-title">
           <div className="ap-container ap-hero-grid">
             <div>
-              <div className="ap-brand-lockup"><img src="/assets/autopaginate/store-icon-512.png" alt="AutoPaginate icon" width="64" height="64" /><span>AutoPaginate 1.6</span></div>
+              <div className="ap-brand-lockup"><img src="/assets/autopaginate/store-icon-512.png" alt="AutoPaginate icon" width="64" height="64" /><span>AutoPaginate</span></div>
               <p className="ap-eyebrow">Enable My Growth / Chrome extension</p>
               <h1 id="autopaginate-title">Auto<span>Paginate</span></h1>
-              <p className="ap-hero-title">Capture the document, not just the webpage.</p>
-              <p className="ap-lead">AutoPaginate detects multi-page web documents, captures them in sequence, assembles them correctly, and lets you review, redact, and export them as clean PDFs or images.</p>
-              <p className="ap-positioning-line">Free captures webpages. Personal understands documents.</p>
+              <p className="ap-hero-title">Turn webpages and multi-page reports into one PDF.</p>
+              <p className="ap-lead">Save a full scrolling page as a PDF or image. With Personal, capture a range of pages, add material from other tabs and redact sensitive details before sharing.</p>
+              <p className="ap-positioning-line">Free to use. No account or watermark.</p>
               <div className="ap-actions">
-                <a className="ap-button ap-button-primary" href="https://chromewebstore.google.com/detail/autopaginate/aelphfappkhhegholojnkfmpgkehmkic" target="_blank" rel="noopener noreferrer">Add to Chrome</a>
-                <a className="ap-button ap-button-quiet" href="/autopaginate/support">Get Support <span aria-hidden="true">→</span></a>
+                <a className="ap-button ap-button-primary" href={storeUrl} target="_blank" rel="noopener noreferrer">Add to Chrome</a>
+                <a className="ap-button ap-button-quiet" href="/autopaginate/pricing/">Compare plans <span aria-hidden="true">→</span></a>
               </div>
             </div>
-            <div className="ap-hero-art"><img src="/assets/autopaginate/marquee-promo-tile-1400x560.png" alt="AutoPaginate product artwork showing page capture and browser support" width="1400" height="560" /></div>
+            <div className="ap-hero-art">
+              <img src="/assets/autopaginate/combined-report.svg" alt="A tender notice, specifications and a supplier sheet combined into a single PDF with three pages" width="520" height="380" />
+            </div>
           </div>
         </section>
 
         <section className="ap-section ap-trust ap-trust-early" aria-labelledby="trust-title"><div className="ap-container ap-trust-inner"><div><p className="ap-eyebrow">Local-first by design</p><h2 id="trust-title">Your documents stay on your device.</h2></div><p>AutoPaginate processes captures locally in your browser. Captured pages are not uploaded to Enable My Growth or a third-party service as part of the core capture workflow. <a href="/autopaginate/privacy">Read the Privacy Policy</a>.</p></div></section>
 
-        <section className="ap-section ap-gallery" aria-labelledby="gallery-title">
-          <div className="ap-container"><div className="ap-section-head"><div><p className="ap-eyebrow">Product walkthrough</p><h2 id="gallery-title">See AutoPaginate in action.</h2></div><p className="ap-gallery-intro">A closer look at the capture, editing, redaction, export, and browser-support surfaces in the production extension.</p></div>
-            <div className="ap-gallery-grid">
-              <figure><img src="/assets/autopaginate/screenshot-1-smart-capture.png" alt="AutoPaginate Smart Capture panel detecting an article and estimating pages" width="1280" height="800" loading="lazy" /><figcaption><b>01 / Smart Capture</b><span>Detects article content, estimates pages, and offers clean-article or entire-page capture.</span></figcaption></figure>
-              <figure><img src="/assets/autopaginate/screenshot-2-document-editor.png" alt="AutoPaginate document editor showing three pages and page properties" width="1280" height="800" loading="lazy" /><figcaption><b>02 / Document Editor</b><span>Review a multi-page document with page thumbnails, properties, and export controls.</span></figcaption></figure>
-              <figure><img src="/assets/autopaginate/screenshot-3-pii-redaction.png" alt="AutoPaginate redaction mode showing redacted fields and sanitization checks" width="1280" height="800" loading="lazy" /><figcaption><b>03 / PII Redaction</b><span>Redaction mode shows sanitized fields alongside checks for pixels, text tokens, and hyperlinks.</span></figcaption></figure>
-              <figure><img src="/assets/autopaginate/screenshot-4-export-formats.png" alt="AutoPaginate export screen showing PDF, PNG, JPG, and WebP options" width="1280" height="800" loading="lazy" /><figcaption><b>04 / Export Formats</b><span>Choose from PDF, PNG, JPG, or WebP output formats in the export surface.</span></figcaption></figure>
-              <figure><img src="/assets/autopaginate/screenshot-5-cross-browser.png" alt="AutoPaginate compatibility screen showing support across multiple desktop browsers" width="1280" height="800" loading="lazy" /><figcaption><b>05 / Browser compatibility</b><span>Shows the extension’s compatibility surfaces across multiple desktop browsers.</span></figcaption></figure>
+        <section className="ap-section ap-difference" aria-labelledby="combine-title">
+          <div className="ap-container ap-split">
+            <div><p className="ap-eyebrow">Personal / Continuous Capture</p><h2 id="combine-title">Collect pages from different tabs in one document.</h2></div>
+            <div>
+              <p>Start with a tender notice, switch tabs to add the specifications, then append a supplier’s product sheet. Continuous Capture adds each selection to the same document.</p>
+              <p>The Reference Index keeps links from captured pages so you can revisit your sources later. AutoPaginate collects those links without opening them.</p>
             </div>
           </div>
         </section>
 
-        <section className="ap-section" aria-labelledby="workflow-title">
-          <div className="ap-container"><div className="ap-section-head"><div><p className="ap-eyebrow">Document workflow</p><h2 id="workflow-title">AutoPaginate understands documents.</h2></div><p className="ap-gallery-intro">A capture workflow built around the document you want to keep, review, and use.</p></div>
-            <div className="ap-feature-grid ap-workflow-grid">{workflow.map(([number, title, text]) => <article className="ap-feature" key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>)}</div>
+        <section className="ap-section ap-gallery" aria-labelledby="gallery-title">
+          <div className="ap-container">
+            <div className="ap-section-head"><div><p className="ap-eyebrow">Product walkthrough</p><h2 id="gallery-title">From capture to export</h2></div><p className="ap-gallery-intro">Open any preview at full size to see the controls. Document detection and redaction require Personal.</p></div>
+            <div className="ap-gallery-grid">
+              {[
+                ['3-pii-redaction', 'Review and redact', 'Use Personal to review captured pages and redact sensitive details before sharing a file.'],
+                ['4-export-formats', 'Save your file', 'Export a PDF or image. Personal can preserve searchable text and links where the source allows it.'],
+              ].map(([id, title, caption]) => {
+                const src = '/assets/autopaginate/screenshot-' + id + '.png';
+                return (
+                  <figure key={id}>
+                    <a href={src}><img src={src} alt={title + ' — open full-size screenshot'} width="1280" height="800" loading="lazy" /></a>
+                    <figcaption><b>{title}</b><span>{caption}</span></figcaption>
+                  </figure>
+                );
+              })}
+            </div>
           </div>
         </section>
 
-        <section className="ap-section ap-how" aria-labelledby="how-title">
-          <div className="ap-container"><p className="ap-eyebrow">How it works</p><h2 id="how-title">From page to finished document.</h2>
-            <ol className="ap-steps">
-              <li><b>01</b><p>Open the document or paginated content you want to capture.</p></li>
-              <li><b>02</b><p>Launch AutoPaginate from Chrome.</p></li>
-              <li><b>03</b><p>Let AutoPaginate detect and capture the pages.</p></li>
-              <li><b>04</b><p>Review and annotate the captured content.</p></li>
-              <li><b>05</b><p>Export the finished document as PDF or images.</p></li>
-            </ol>
+        <section className="ap-section ap-pricing" aria-labelledby="pricing-title">
+          <div className="ap-container">
+            <div className="ap-section-head">
+              <div><p className="ap-eyebrow">Free and Personal</p><h2 id="pricing-title">Choose your capture tools</h2></div>
+              <a className="ap-button ap-button-quiet" href="/autopaginate/pricing/">Compare plans and pricing →</a>
+            </div>
+            <div className="ap-plan-grid">
+              <article className="ap-plan">
+                <p className="ap-plan-label">Free</p><h3>Everyday webpage capture</h3>
+                <p className="ap-plan-price">$0</p>
+                <p className="ap-plan-note">Install and capture right away. Free stays available after your trial ends.</p>
+                <ul>{freeBenefits.map(item => <li key={item}>{item}</li>)}</ul>
+              </article>
+              <article className="ap-plan ap-plan-featured">
+                <p className="ap-plan-label">Personal</p><h3>Multi-page documents</h3>
+                <p className="ap-plan-price">{annualPrice}/year <span>or</span> {lifetimePrice} lifetime</p>
+                <p className="ap-plan-note">{trialTerms}</p>
+                <ul>{personalBenefits.map(item => <li key={item}>{item}</li>)}</ul>
+              </article>
+            </div>
           </div>
         </section>
 
-        <section className="ap-section ap-difference" aria-labelledby="difference-title"><div className="ap-container ap-split"><div><p className="ap-eyebrow">The document difference</p><h2 id="difference-title">More than a long screenshot.</h2></div><p>Traditional screenshot tools capture what is on the page. AutoPaginate is designed to understand document structure, capture pages in sequence, preserve the workflow, and produce a usable document.</p></div></section>
-
-        <section className="ap-section ap-usecases" aria-labelledby="usecases-title"><div className="ap-container ap-split"><div><p className="ap-eyebrow">Built for document-heavy work</p><h2 id="usecases-title">Built for real documents.</h2></div><ul><li>Multi-page reports</li><li>Research and reference material</li><li>Online manuals</li><li>Tender and procurement documents</li><li>Legal or compliance records</li><li>Web-hosted document viewers</li><li>Long paginated content that would otherwise require repeated screenshots</li></ul></div></section>
-
-        <section className="ap-section ap-pricing" aria-labelledby="pricing-title"><div className="ap-container"><div className="ap-section-head"><div><p className="ap-eyebrow">Choose your workflow</p><h2 id="pricing-title">Free captures webpages. Personal understands documents.</h2></div><p className="ap-gallery-intro">Start with everyday capture. Upgrade when the work calls for document-aware tools.</p></div><div className="ap-plan-grid"><article className="ap-plan"><p className="ap-plan-label">Free</p><h3>Everyday webpage capture</h3><ul>{freeBenefits.map(item => <li key={item}>{item}</li>)}</ul></article><article className="ap-plan ap-plan-featured"><p className="ap-plan-label">Personal</p><h3>Document capture and reconstruction</h3><p className="ap-plan-price">$12/year <span>or</span> $29 lifetime</p><p className="ap-plan-note">7-day Personal trial · No card required · Coming soon</p><ul>{personalBenefits.map(item => <li key={item}>{item}</li>)}</ul></article></div></div></section>
-
-        <section className="ap-cta" id="get-autopaginate" aria-labelledby="get-title"><div className="ap-container"><p className="ap-eyebrow">AutoPaginate</p><h2 id="get-title">Ready when you need the whole document.</h2><p>AutoPaginate is available now in the Chrome Web Store.</p><a className="ap-button ap-button-primary" href="https://chromewebstore.google.com/detail/autopaginate/aelphfappkhhegholojnkfmpgkehmkic" target="_blank" rel="noopener noreferrer">Add to Chrome</a></div></section>
+        <section className="ap-cta" id="get-autopaginate" aria-labelledby="get-title"><div className="ap-container"><p className="ap-eyebrow">AutoPaginate</p><h2 id="get-title">Ready when you need the whole document.</h2><p>AutoPaginate is available now in the Chrome Web Store.</p><a className="ap-button ap-button-primary" href={storeUrl} target="_blank" rel="noopener noreferrer">Add to Chrome</a></div></section>
         <section className="ap-support-strip"><div className="ap-container"><div><h2>Need help with AutoPaginate?</h2><p>Find support for page capture, exports, permissions, bug reports, and feature requests.</p></div><a className="ap-button ap-button-quiet" href="/autopaginate/support">AutoPaginate Support <span aria-hidden="true">→</span></a></div></section>
       </main>
       <AutoPaginateFooter />
@@ -86,7 +96,15 @@ export function AutoPaginateSupportPage() {
   return <div className="ap-page"><GlobalNav currentPath="autopaginate" /><main id="main-content">
     <section className="ap-support-hero"><div className="ap-container"><div className="ap-title-lockup"><img src="/assets/autopaginate/store-icon-512.png" alt="AutoPaginate icon" width="72" height="72" /><div><p className="ap-eyebrow">Enable My Growth / Chrome extension</p><h1>AutoPaginate <span>Support</span></h1></div></div><p>Need help using AutoPaginate? We’re here to help.</p><a className="ap-button ap-button-quiet" href="/autopaginate">← Back to AutoPaginate</a></div></section>
     <section className="ap-section"><div className="ap-container"><p className="ap-eyebrow">Support topics</p><h2>What can we help with?</h2><ul className="ap-topic-list">{topics.map((topic, index) => <li key={topic}><span>{String(index + 1).padStart(2, '0')}</span>{topic}</li>)}</ul></div></section>
-    <section className="ap-section ap-before"><div className="ap-container ap-split"><div><p className="ap-eyebrow">Before contacting support</p><h2>Please include enough context to help us reproduce the issue.</h2></div><ul><li>The website where the issue occurred</li><li>Your Chrome version</li><li>Your AutoPaginate version</li><li>A short description of what happened</li><li>A screenshot, if relevant</li></ul></div></section>
+<section className="ap-section ap-difference" aria-labelledby="trial-help">
+      <div className="ap-container ap-split">
+        <div><p className="ap-eyebrow">Plans and access</p><h2 id="trial-help">When does my Personal trial start?</h2></div>
+        <div><p>{trialTerms}</p><p>Signing in alone does not start the trial. After it ends you can still capture scrolling webpages and export basic PDFs and images for free.</p>
+          <a className="ap-button ap-button-quiet" href="/autopaginate/pricing/">Compare plans →</a>
+        </div>
+      </div>
+    </section>
+    <section className="ap-section ap-before"><div className="ap-container ap-split"><div><p className="ap-eyebrow">Before contacting support</p><h2>Please include enough context to help us reproduce the issue.</h2></div><ul><li>The website domain, without private links or access codes</li><li>Your Chrome version</li><li>Your AutoPaginate version</li><li>A short description of what happened</li><li>A screenshot with private information removed, if relevant</li></ul></div></section>
     <section className="ap-cta"><div className="ap-container"><p className="ap-eyebrow">Contact</p><h2>For support, bug reports, or feature requests, contact:</h2><a className="ap-email" href="mailto:feras@enablemygrowth.com">feras@enablemygrowth.com</a><p>AutoPaginate is developed by Enable My Growth.</p></div></section>
   </main><AutoPaginateFooter /></div>;
 }
