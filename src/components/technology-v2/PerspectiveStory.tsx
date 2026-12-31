@@ -23,7 +23,7 @@ const progression = [
     num: '04',
     state: 'Actionable',
     label: 'Defensible Judgment',
-    desc: 'Empirical telemetry and institutional memory converge to support sound, defensible organizational decisions.',
+    desc: 'Evidence and institutional memory converge to support sound, defensible organizational decisions.',
   },
 ];
 

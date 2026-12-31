@@ -1,28 +1,25 @@
 # Enable My Growth website
 
-This is a static website and does not require a build step. Upload the contents of this folder to the web root for `enablemygrowth.com`.
+Pushing to `main` builds, checks and publishes the site to GitHub Pages (`.github/workflows/deploy.yml`). If a check fails, nothing is published.
 
-## Core public journey
+## Commands
 
-- `index.html` — philosophy-first homepage
-- `philosophy.html` — the broader philosophy and five commitments
-- `ideas.html` — insights and existing essays
-- `work.html` — founder-led engagement model
-- `training.html` — workshops, facilitation, and capability-statement access
-- `about.html` — Feras Banna and the origin of the work
-- `contact.html` — contextual enquiry form
+- `npm ci` installs the locked dependencies
+- `npm run build` builds the full site into `dist-deploy/`
+- `npm test` checks the built site for broken links, accessibility failures and pages that are too wide (run `npx playwright install chromium` once first)
 
-## Integrations preserved from the current site
+Preview `dist-deploy/` with any static server. Opening a source `.html` file directly shows it without its header and footer.
 
-- The contact form continues to use the existing Formspree endpoint.
-- The existing Google Analytics 4 and Microsoft Clarity configuration remains in `analytics.js`.
+## Where things live
 
-Before launch, submit one test enquiry and verify that the Formspree confirmation redirect and notification email both arrive as expected.
+- `*.html`: one file per static page
+- `partials/header.html`, `partials/footer.html`: the only copy of the header and footer, inserted into every page by the build
+- `site-chrome.css`: header, footer, cookie panel, light sections and the text sizes (`--fs-*`) used by the whole site
+- `site.js`: mobile menu, email signups and tracked actions
+- `analytics.js`: Google Analytics and Microsoft Clarity, loaded only after the visitor accepts
+- `src/`: EMG Technology (`tech.html`) and the AutoPaginate pages, built with Next.js
+- `archive/`: earlier versions and unused artwork; never published
 
-## Identity assets
+## Forms
 
-- `emg-mobius-hero.png` — approved dimensional Möbius used in the navigation, footer, and social preview
-- `enable-my-growth-capability-statement.pdf` — current downloadable capability statement
-- `favicon.svg`, `favicon.ico`, `favicon-32.png` — browser icons
-
-The homepage hero is intentionally copy-led and does not repeat the Möbius artwork. Workshops remain directly accessible from the primary navigation.
+The contact form and email signups go to Formspree. After changing either, send a test and confirm that the email arrives.

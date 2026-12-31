@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/style.css" />
   <style>
     .notfound-wrap {
       min-height: 100vh;
@@ -36,13 +36,13 @@
     }
     .notfound-title {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-size: var(--fs-h2);
       font-weight: 300;
       color: var(--text);
       margin: 0.5rem 0 1.5rem;
     }
     .notfound-body {
-      font-size: 0.95rem;
+      font-size: var(--fs-body);
       color: var(--muted);
       max-width: 420px;
       line-height: 1.8;
@@ -61,9 +61,11 @@
       margin: 0 auto 2rem;
     }
   </style>
-  <link rel="stylesheet" href="site-chrome.css" />
+  <link rel="stylesheet" href="/site-chrome.css" />
 </head>
 <body>
+  <!-- emg:header -->
+  <main id="main-content">
   <div class="notfound-wrap">
     <div class="notfound-num">404</div>
     <div class="gold-rule-center"></div>
@@ -73,14 +75,17 @@
       The ideas, however, are still here.
     </p>
     <div class="notfound-links">
-      <a href="index.html" class="btn btn-gold">Return Home</a>
-      <a href="capabilities.html" class="btn btn-outline">Explore Capabilities</a>
-      <a href="ideas.html" class="btn btn-outline">Read Insights</a>
-      <a href="contact.html" class="btn btn-outline">Discuss a Program</a>
+      <a href="/index.html" class="btn btn-gold">Return Home</a>
+      <a href="/capabilities.html" class="btn btn-outline">Explore Capabilities</a>
+      <a href="/ideas.html" class="btn btn-outline">Read Insights</a>
+      <a href="/contact.html" class="btn btn-outline">Discuss a Program</a>
     </div>
   </div>
-  <script src="analytics.js"></script>
-  <script src="effects.js"></script>
-  <script src="nav.js"></script>
+  </main>
+
+  <!-- emg:footer -->
+  <script src="/analytics.js"></script>
+  <script src="/effects.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

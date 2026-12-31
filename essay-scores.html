@@ -6,36 +6,36 @@
   <title>Why Assessment Scores Are Not Explanations — Feras Banna</title>  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/style.css" />
   <style>
     .essay-wrap { max-width:1080px; margin:0 auto; padding:0 3rem; display:grid; grid-template-columns:1fr 260px; gap:6rem; align-items:start; }
     .essay-body { max-width:640px; }
     .essay-meta { display:flex; align-items:center; gap:1.5rem; margin-bottom:3rem; padding-bottom:2rem; border-bottom:1px solid var(--border2); }
-    .essay-meta-tag { font-size:0.65rem; font-weight:500; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); border:1px solid var(--gold-dim); padding:0.25rem 0.7rem; border-radius:2px; }
-    .essay-meta-info { font-size:0.75rem; color:var(--muted); letter-spacing:0.06em; }
-    .essay-title { font-family:'Cormorant Garamond',serif; font-size:clamp(2.2rem,4vw,3.6rem); font-weight:300; line-height:1.1; color:var(--text); margin-bottom:2.5rem; }
-    .essay-prose p { font-family:'Cormorant Garamond',serif; font-size:1.2rem; font-weight:300; color:var(--text); line-height:1.85; margin-bottom:1.4rem; }
-    .essay-prose p.standalone { font-style:italic; color:var(--gold); font-size:1.1rem; margin:2rem 0; text-align:center; }
-    .essay-prose p.condition { padding-left:1.5rem; border-left:2px solid var(--gold-dim); color:var(--muted); font-size:1.1rem; margin-bottom:0.6rem; }
-    .essay-prose p.litany { padding-left:1.5rem; font-style:italic; color:var(--muted); font-size:1.05rem; margin-bottom:0.5rem; line-height:1.5; }
+    .essay-meta-tag { font-size:var(--fs-label); font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); border:1px solid var(--gold-dim); padding:0.25rem 0.7rem; border-radius:2px; }
+    .essay-meta-info { font-size:var(--fs-label); color:var(--muted); letter-spacing:0.06em; }
+    .essay-title { font-family:'Cormorant Garamond',serif; font-size:var(--fs-h2); font-weight:300; line-height:1.1; color:var(--text); margin-bottom:2.5rem; }
+    .essay-prose p { font-family:'Cormorant Garamond',serif; font-size:var(--fs-title); font-weight:300; color:var(--text); line-height:1.85; margin-bottom:1.4rem; }
+    .essay-prose p.standalone { font-style:italic; color:var(--gold); font-size:var(--fs-lead); margin:2rem 0; text-align:center; }
+    .essay-prose p.condition { padding-left:1.5rem; border-left:2px solid var(--gold-dim); color:var(--muted); font-size:var(--fs-lead); margin-bottom:0.6rem; }
+    .essay-prose p.litany { padding-left:1.5rem; font-style:italic; color:var(--muted); font-size:var(--fs-body); margin-bottom:0.5rem; line-height:1.5; }
     .essay-closing { margin-top:3rem; padding-top:2.5rem; border-top:1px solid var(--border2); }
-    .essay-closing p { font-family:'Cormorant Garamond',serif; font-size:1.25rem; font-weight:300; font-style:italic; color:var(--text); line-height:1.8; margin-bottom:1.2rem; }
+    .essay-closing p { font-family:'Cormorant Garamond',serif; font-size:var(--fs-title); font-weight:300; font-style:italic; color:var(--text); line-height:1.8; margin-bottom:1.2rem; }
     .essay-sidebar { position:sticky; top:6rem; display:flex; flex-direction:column; gap:2rem; }
     .sidebar-card { background:var(--surface); border:1px solid var(--border); border-radius:2px; padding:1.6rem 1.4rem; }
-    .sidebar-card-label { font-size:0.62rem; font-weight:500; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:0.8rem; }
-    .sidebar-card-title { font-family:'Cormorant Garamond',serif; font-size:1rem; font-weight:400; color:var(--text); line-height:1.4; margin-bottom:0.5rem; }
-    .sidebar-card p { font-size:0.8rem; line-height:1.7; }
+    .sidebar-card-label { font-size:var(--fs-label); font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); margin-bottom:0.8rem; }
+    .sidebar-card-title { font-family:'Cormorant Garamond',serif; font-size:var(--fs-body); font-weight:400; color:var(--text); line-height:1.4; margin-bottom:0.5rem; }
+    .sidebar-card p { font-size:var(--fs-small); line-height:1.7; }
     .sidebar-nav-list { list-style:none; display:flex; flex-direction:column; gap:0; }
     .sidebar-nav-list li { border-bottom:1px solid var(--border2); }
     .sidebar-nav-list li:first-child { border-top:1px solid var(--border2); }
-    .sidebar-nav-list a { display:block; font-family:'Cormorant Garamond',serif; font-size:0.95rem; font-style:italic; color:var(--muted); text-decoration:none; padding:0.65rem 0; transition:color 0.2s; line-height:1.35; }
+    .sidebar-nav-list a { display:block; font-family:'Cormorant Garamond',serif; font-size:var(--fs-body); font-style:italic; color:var(--muted); text-decoration:none; padding:0.65rem 0; transition:color 0.2s; line-height:1.35; }
     .sidebar-nav-list a:hover { color:var(--gold); }
     .sidebar-nav-list a.current { color:var(--text); font-style:normal; }
     .essay-footer { max-width:1080px; margin:0 auto; padding:3rem 3rem 0; border-top:1px solid var(--border2); display:flex; align-items:center; justify-content:space-between; gap:2rem; flex-wrap:wrap; }
     .essay-footer-author { display:flex; align-items:center; gap:1rem; }
-    .author-initial { width:42px; height:42px; border-radius:50%; background:var(--surface); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--gold); flex-shrink:0; }
-    .author-name-block .name { font-size:0.88rem; color:var(--text); font-weight:500; }
-    .author-name-block .role { font-size:0.72rem; color:var(--muted); margin-top:0.15rem; }
+    .author-initial { width:42px; height:42px; border-radius:50%; background:var(--surface); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; font-family:'Cormorant Garamond',serif; font-size:var(--fs-title); color:var(--gold); flex-shrink:0; }
+    .author-name-block .name { font-size:var(--fs-small); color:var(--text); font-weight:500; }
+    .author-name-block .role { font-size:var(--fs-label); color:var(--muted); margin-top:0.15rem; }
     @media (max-width:900px) { .essay-wrap { grid-template-columns:1fr; gap:3rem; padding:0 1.5rem; } .essay-sidebar { position:static; } .essay-footer { padding:2rem 1.5rem 0; flex-direction:column; align-items:flex-start; } }
 
   /* Reading progress bar */
@@ -94,16 +94,18 @@
     "@type": "Person",
     "name": "Feras Banna"
   },
-  "mainEntityOfPage": "https://enablemygrowth.com/essay-scores.html"
-}
-  </script>
-  <link rel="stylesheet" href="site-chrome.css" />
+  "mainEntityOfPage": "https://enablemygrowth.com/essay-scores.html",
+  "datePublished": "2026-07-18"
+}</script>
+  <link rel="stylesheet" href="/site-chrome.css" />
 </head>
 <body>
+  <!-- emg:header -->
+  <main id="main-content">
   <div id="reading-progress"></div>
   <div class="page-hero" style="padding-bottom:3rem;">
     <div class="container">
-      <a href="ideas.html#context" style="font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); text-decoration:none;">← Context Before Explanation</a>
+      <a href="/ideas.html#context" style="font-size:var(--fs-label); letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); text-decoration:none;">← Context Before Explanation</a>
     </div>
   </div>
 
@@ -159,22 +161,22 @@
           <div class="sidebar-card-label">Part of</div>
           <div class="sidebar-card-title">Context Before Explanation</div>
           <p>We routinely explain behavior through the person before examining the conditions that made the behavior reasonable.</p>
-          <a href="ideas.html#context" class="btn-text btn" style="margin-top:1rem; display:inline-block;">Explore the idea</a>
+          <a href="/ideas.html#context" class="btn-text btn" style="margin-top:1rem; display:inline-block;">Explore the idea</a>
         </div>
         <div class="sidebar-card">
           <div class="sidebar-card-label">Essays in this series</div>
           <ul class="sidebar-nav-list">
-            <li><a href="essay-context.html">Context Before Explanation</a></li>
-            <li><a href="essay-scores.html" class="current">Why Assessment Scores Are Not Explanations</a></li>
-            <li><a href="essay-potential.html">Leadership Potential and Leadership Performance</a></li>
+            <li><a href="/essay-context.html">Context Before Explanation</a></li>
+            <li><a href="/essay-scores.html" class="current">Why Assessment Scores Are Not Explanations</a></li>
+            <li><a href="/essay-potential.html">Leadership Potential and Leadership Performance</a></li>
           </ul>
         </div>
         <div class="sidebar-card">
           <div class="sidebar-card-label">Newsletter</div>
           <p style="margin-bottom:1rem;">Essays like this, delivered occasionally.</p>
-          <form onsubmit="handleCapture(event)" style="display:flex; flex-direction:column; gap:0.6rem;">
-            <input type="email" id="essay-email" placeholder="Your email" style="background:var(--bg); border:1px solid var(--border); border-radius:2px; padding:0.65rem 0.9rem; font-family:Inter,sans-serif; font-size:0.82rem; color:var(--text); outline:none;" />
-            <button type="submit" style="background:var(--gold); border:none; border-radius:2px; padding:0.65rem; font-family:Inter,sans-serif; font-size:0.72rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--bg); cursor:pointer;">Subscribe</button>
+          <form data-newsletter style="display:flex; flex-direction:column; gap:0.6rem;">
+            <input type="email" id="essay-email" aria-label="Email address" autocomplete="email" required placeholder="Your email" style="background:var(--bg); border:1px solid var(--border); border-radius:2px; padding:0.65rem 0.9rem; font-family:Inter,sans-serif; font-size:var(--fs-small); color:var(--text); " />
+            <button type="submit" style="background:var(--gold); border:none; border-radius:2px; padding:0.65rem; font-family:Inter,sans-serif; font-size:var(--fs-label); font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--bg); cursor:pointer;">Subscribe</button>
           </form>
         </div>
       </aside>
@@ -182,7 +184,7 @@
   </section>
 
   <section style="padding-top:3rem; padding-bottom:5rem;">
-    <p class="essay-program-link" style="max-width:984px; width:calc(100% - 3rem); box-sizing:border-box; margin:0 auto 2rem; padding:1.25rem 1.5rem; border:1px solid var(--border); border-left:2px solid var(--gold); font-size:.92rem; line-height:1.7;">These ideas are built into my <a href="capabilities.html#assessment" style="color:var(--gold); text-decoration:none;">Hogan practitioner workshops &rarr;</a></p>
+    <p class="essay-program-link" style="max-width:984px; width:calc(100% - 3rem); box-sizing:border-box; margin:0 auto 2rem; padding:1.25rem 1.5rem; border:1px solid var(--border); border-left:2px solid var(--gold); font-size:var(--fs-body); line-height:1.7;">These ideas are built into my <a href="/capabilities.html#assessment" style="color:var(--gold); text-decoration:none;">Hogan practitioner workshops &rarr;</a></p>
     <div class="essay-footer">
       <div class="essay-footer-author">
         <div class="author-initial">F</div>
@@ -192,45 +194,12 @@
         </div>
       </div>
       <div style="display:flex; gap:1rem; flex-wrap:wrap;">
-        <a href="ideas.html" class="btn btn-outline" style="font-size:0.72rem; padding:0.65rem 1.4rem;">All Ideas</a>
-        <a href="contact.html" class="btn btn-gold" style="font-size:0.72rem; padding:0.65rem 1.4rem;">Discuss a Program</a>
+        <a href="/ideas.html" class="btn btn-outline" style="font-size:var(--fs-label); padding:0.65rem 1.4rem;">All Ideas</a>
+        <a href="/contact.html" class="btn btn-gold" style="font-size:var(--fs-label); padding:0.65rem 1.4rem;">Discuss a Program</a>
       </div>
     </div>
   </section>
 
-  <script>
-    
-  </script>
-  <script>
-  function handleCapture(e) {
-    e.preventDefault();
-    const form = e.target;
-    const email = form.querySelector('input[type="email"]').value.trim();
-    if (!email) return;
-    const btn = form.querySelector('button');
-    btn.textContent = 'Subscribing...';
-    btn.disabled = true;
-    fetch('https://formspree.io/f/xnjkjvkz', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ email: email, _subject: 'New newsletter subscriber — EnableMyGrowth.com', type: 'newsletter' })
-    })
-    .then(r => r.json())
-    .then(data => {
-      if (data.ok) {
-        form.innerHTML = '<p style="font-size:0.82rem; color:var(--gold); font-family:Inter,sans-serif;">Thank you. You\'re on the list.</p>';
-      } else {
-        btn.textContent = 'Try again';
-        btn.disabled = false;
-      }
-    })
-    .catch(() => {
-      btn.textContent = 'Try again';
-      btn.disabled = false;
-    });
-  }
-  function handleNotify(e) { handleCapture(e); }
-  </script>
   <script>
   // Reading progress bar
   (function() {
@@ -246,14 +215,17 @@
 
   <section style="padding:3rem 0; border-top:1px solid var(--border2);">
     <div class="container-md">
-      <p style="font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:1rem;">Continue Reading</p>
+      <p style="font-size:var(--fs-label); letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); margin-bottom:1rem;">Continue Reading</p>
       <ul style="list-style:none; display:flex; flex-direction:column; gap:0.8rem;">
-        <li><a href="essay-context.html" style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.05rem; color:var(--text); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--text)'">Context Before Explanation</a></li><li><a href="essay-potential.html" style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.05rem; color:var(--text); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--text)'">Leadership Potential and Leadership Performance</a></li>
+        <li><a href="/essay-context.html" style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:var(--fs-body); color:var(--text); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--text)'">Context Before Explanation</a></li><li><a href="/essay-potential.html" style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:var(--fs-body); color:var(--text); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--text)'">Leadership Potential and Leadership Performance</a></li>
       </ul>
     </div>
   </section>
-  <script src="analytics.js"></script>
-  <script src="effects.js"></script>
-  <script src="nav.js"></script>
+  </main>
+
+  <!-- emg:footer -->
+  <script src="/analytics.js"></script>
+  <script src="/effects.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Thinking Studio™ — Disciplined Deliberation Architecture — Enable My Growth Tech</title>
+  <title>AI Thinking Studio™ | Enable My Growth</title>
   <meta name="description" content="AI Thinking Studio™ is a structured environment for examining high-stakes decisions before conclusions harden. Not an answer machine or chatbot. A structured reasoning engine." />
   <link rel="canonical" href="https://enablemygrowth.com/ai-thinking-studio.html" />
   <meta property="og:title" content="AI Thinking Studio™ — Structured Deliberation Architecture" />
   <meta property="og:description" content="Slow down premature certainty. Deconstruct high-stakes decisions across five distinct reasoning dimensions." />
   <meta property="og:url" content="https://enablemygrowth.com/ai-thinking-studio.html" />
   <meta property="og:image" content="https://enablemygrowth.com/og-image.jpg" />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="favicon-128.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon-128.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/style.css" />
   <style>
     /* ═══════════════════════════════════════════════════════════════════════════
        AI THINKING STUDIO™ NEO-TECH DELIBERATION SPECIFICATION
@@ -36,7 +37,7 @@
       --ats-text: #edeae3;
       --ats-text-bright: #ffffff;
       --ats-text-muted: #8d8da4;
-      --ats-text-subtle: #575770;
+      --ats-text-subtle: #8D8DA4;
       --ats-font-serif: 'Cormorant Garamond', Georgia, serif;
       --ats-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --ats-font-mono: 'JetBrains Mono', monospace;
@@ -70,8 +71,8 @@
     /* Typography */
     .ats-eyebrow {
       font-family: var(--ats-font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.24em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--ats-gold);
       display: inline-flex;
@@ -92,7 +93,7 @@
     .ats-heading-xl {
       font-family: var(--ats-font-serif);
       font-weight: 300;
-      font-size: clamp(2.5rem, 4.8vw, 4.2rem);
+      font-size: var(--fs-h1);
       line-height: 1.1;
       color: var(--ats-text-bright);
       letter-spacing: -0.015em;
@@ -102,7 +103,7 @@
     .ats-heading-lg {
       font-family: var(--ats-font-serif);
       font-weight: 300;
-      font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+      font-size: var(--fs-h2);
       line-height: 1.18;
       color: var(--ats-text-bright);
       letter-spacing: -0.01em;
@@ -110,7 +111,7 @@
     }
 
     .ats-lead {
-      font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+      font-size: var(--fs-lead);
       line-height: 1.8;
       color: var(--ats-text-muted);
       font-weight: 300;
@@ -136,8 +137,8 @@
 
     .ats-status-tag {
       font-family: var(--ats-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       padding: 0.25rem 0.65rem;
       border-radius: 9999px;
@@ -158,8 +159,8 @@
       color: #07070a;
       padding: 0.85rem 1.65rem;
       font-family: var(--ats-font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       font-weight: 500;
       border: 1px solid var(--ats-gold);
@@ -181,8 +182,8 @@
       color: var(--ats-text);
       padding: 0.85rem 1.65rem;
       font-family: var(--ats-font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       border: 1px solid var(--ats-border-light);
       display: inline-flex;
@@ -213,14 +214,14 @@
 
     .ats-manifest-quote {
       font-family: var(--ats-font-serif);
-      font-size: 1.45rem;
+      font-size: var(--fs-h3);
       font-style: italic;
       color: var(--ats-text-bright);
       line-height: 1.4;
     }
 
     .ats-manifest-body {
-      font-size: 0.88rem;
+      font-size: var(--fs-small);
       color: var(--ats-text-muted);
       line-height: 1.75;
     }
@@ -248,7 +249,7 @@
 
     .ats-delib-question {
       font-family: var(--ats-font-serif);
-      font-size: 1.45rem;
+      font-size: var(--fs-h3);
       line-height: 1.35;
       color: var(--ats-text-bright);
       margin-top: 1rem;
@@ -256,7 +257,7 @@
     }
 
     .ats-delib-sub {
-      font-size: 0.84rem;
+      font-size: var(--fs-small);
       line-height: 1.65;
       color: var(--ats-text-muted);
     }
@@ -298,21 +299,21 @@
 
     .ats-dim-num {
       font-family: var(--ats-font-mono);
-      font-size: 0.72rem;
+      font-size: var(--fs-label);
       letter-spacing: 0.1em;
       color: var(--ats-text-subtle);
     }
 
     .ats-dim-label {
       font-family: var(--ats-font-mono);
-      font-size: 0.74rem;
-      letter-spacing: 0.12em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
     }
 
     .ats-dim-stage-tag {
       font-family: var(--ats-font-mono);
-      font-size: 0.65rem;
+      font-size: var(--fs-label);
       color: var(--ats-text-subtle);
       letter-spacing: 0.1em;
     }
@@ -362,7 +363,7 @@
 
     .ats-dim-title {
       font-family: var(--ats-font-serif);
-      font-size: 1.6rem;
+      font-size: var(--fs-h3);
       color: var(--ats-text-bright);
       font-weight: 300;
       margin: 0;
@@ -370,8 +371,8 @@
 
     .ats-dim-fraction {
       font-family: var(--ats-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--ats-gold);
     }
 
@@ -383,8 +384,8 @@
 
     .ats-spec-key {
       font-family: var(--ats-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--ats-gold-dim);
       text-transform: uppercase;
       display: block;
@@ -393,14 +394,14 @@
 
     .ats-stage-inquiry {
       font-family: var(--ats-font-serif);
-      font-size: 1.35rem;
+      font-size: var(--fs-title);
       font-style: italic;
       color: var(--ats-text-bright);
       line-height: 1.45;
     }
 
     .ats-stage-exam {
-      font-size: 0.94rem;
+      font-size: var(--fs-body);
       line-height: 1.8;
       color: var(--ats-text-muted);
     }
@@ -415,7 +416,7 @@
     }
 
     .ats-finding-text {
-      font-size: 0.9rem;
+      font-size: var(--fs-body);
       line-height: 1.7;
       color: var(--ats-text);
     }
@@ -430,7 +431,7 @@
     }
 
     .ats-synthesis-desc {
-      font-size: 0.88rem;
+      font-size: var(--fs-small);
       line-height: 1.7;
       color: var(--ats-text-muted);
     }
@@ -457,21 +458,21 @@
 
     .ats-principle-num {
       font-family: var(--ats-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.2em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--ats-gold);
       margin-bottom: 0.75rem;
     }
 
     .ats-principle-title {
       font-family: var(--ats-font-serif);
-      font-size: 1.35rem;
+      font-size: var(--fs-title);
       color: var(--ats-text-bright);
       margin-bottom: 0.6rem;
     }
 
     .ats-principle-desc {
-      font-size: 0.85rem;
+      font-size: var(--fs-small);
       color: var(--ats-text-muted);
       line-height: 1.65;
     }
@@ -488,15 +489,16 @@
       .ats-grid-5 { grid-template-columns: 1fr; }
     }
   </style>
-  <link rel="stylesheet" href="site-chrome.css" />
+  <link rel="stylesheet" href="/site-chrome.css" />
 </head>
 <body>
-  <main>
+  <!-- emg:header -->
+  <main id="main-content">
     <!-- ═══ HERO ═══ -->
-    <header class="ats-hero" role="banner">
+    <header class="ats-hero" >
       <div class="ats-container">
         <nav class="tech-breadcrumb" aria-label="Breadcrumb">
-          <a href="tech.html">Enable My Growth Tech</a>
+          <a href="/tech.html">Enable My Growth Tech</a>
           <span>/</span>
           <span>Platforms</span>
           <span>/</span>
@@ -505,7 +507,7 @@
 
         <div class="ats-hero-meta">
           <span class="ats-status-tag">SYS-02 / Strategy &amp; Executive</span>
-          <span style="font-family:var(--ats-font-mono); font-size:0.68rem; color:var(--ats-text-subtle); text-transform:uppercase;">
+          <span style="font-family:var(--ats-font-mono); font-size:var(--fs-label); color:var(--ats-text-subtle); text-transform:uppercase;">
             Disciplined Deliberation Architecture
           </span>
         </div>
@@ -517,13 +519,11 @@
         </p>
 
         <div class="ats-hero-actions">
-          <a href="https://studio.enablemygrowth.com/" target="_blank" rel="noopener noreferrer" class="btn-ats-gold">
-            Enter Live Studio ↗
-          </a>
+          <a href="/contact.html?enquiry=AI+Thinking+Studio+Access" class="btn-ats-gold">Request Access &rarr;</a>
           <a href="#stress-test" class="btn-ats-outline">
             Interactive Stress-Test <span>↓</span>
           </a>
-          <a href="contact.html?enquiry=AI+Thinking+Studio+Pilot" class="btn-ats-outline">
+          <a href="/contact.html?enquiry=AI+Thinking+Studio+Pilot" class="btn-ats-outline">
             Request Team Pilot
           </a>
         </div>
@@ -553,15 +553,15 @@
           <div class="ats-delib-control-rail">
             <div class="ats-delib-inquiry-block">
               <div style="display:inline-flex; align-items:center; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-family:var(--ats-font-mono); font-size:0.68rem; color:var(--ats-gold); letter-spacing:0.18em;">INQUIRY SPEC</span>
+                <span style="font-family:var(--ats-font-mono); font-size:var(--fs-label); color:var(--ats-gold); letter-spacing:0.1em;">INQUIRY SPEC</span>
                 <span style="color:var(--ats-border-light);">/</span>
-                <span style="font-family:var(--ats-font-mono); font-size:0.68rem; color:var(--ats-text-subtle); text-transform:uppercase;">Case Study</span>
+                <span style="font-family:var(--ats-font-mono); font-size:var(--fs-label); color:var(--ats-text-subtle); text-transform:uppercase;">Case Study</span>
               </div>
               <h3 class="ats-delib-question">&ldquo;Should we expand into the regulated enterprise tier this fiscal quarter?&rdquo;</h3>
               <p class="ats-delib-sub">Human-led deliberation deconstructing high-stakes choices before capital and commitments are deployed.</p>
             </div>
 
-            <div class="ats-delib-dimension-track" role="tablist">
+            <div class="ats-delib-dimension-track" role="group" aria-label="Select a stage">
               <button type="button" class="ats-dim-row-btn active" onclick="setDim('assumptions')">
                 <div class="ats-dim-row-left">
                   <span class="ats-dim-marker"></span>
@@ -610,7 +610,7 @@
             <div>
               <div class="ats-delib-canvas-header">
                 <div class="ats-delib-active-index">
-                  <span id="activeDimStage" style="font-family:var(--ats-font-mono); font-size:0.72rem; color:var(--ats-gold); letter-spacing:0.16em;">STAGE 01</span>
+                  <span id="activeDimStage" style="font-family:var(--ats-font-mono); font-size:var(--fs-label); color:var(--ats-gold); letter-spacing:0.1em;">STAGE 01</span>
                   <span style="color:var(--ats-border-light);">/</span>
                   <h3 id="activeDimTitle" class="ats-dim-title">Assumptions</h3>
                 </div>
@@ -701,13 +701,11 @@
           Whether preparing for high-stakes board deliberations, strategic market entries, or major operational capital allocations.
         </p>
         <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
-          <a href="https://studio.enablemygrowth.com/" target="_blank" rel="noopener noreferrer" class="btn-ats-gold">
-            Enter AI Thinking Studio ↗
-          </a>
-          <a href="contact.html?enquiry=AI+Thinking+Studio+Pilot" class="btn-ats-outline">
+          <a href="/contact.html?enquiry=AI+Thinking+Studio+Access" class="btn-ats-gold">Request Access &rarr;</a>
+          <a href="/contact.html?enquiry=AI+Thinking+Studio+Pilot" class="btn-ats-outline">
             Request Executive Pilot
           </a>
-          <a href="tech.html" class="btn-ats-outline">
+          <a href="/tech.html" class="btn-ats-outline">
             ← Back to Tech Hub
           </a>
         </div>
@@ -715,9 +713,8 @@
     </section>
   </main>
 
-  <script src="analytics.js"></script>
-  <script src="effects.js"></script>
-  <script src="nav.js"></script>
+  <!-- emg:footer -->
+
   <script>
     const dimensionsData = {
       assumptions: {
@@ -775,5 +772,8 @@
       document.getElementById('activeDimFinding').textContent = data.finding;
     }
   </script>
+  <script src="/analytics.js"></script>
+  <script src="/effects.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

@@ -36,7 +36,7 @@ export function TechnologyHero() {
             <a href="#tv2-systems" className="tv2-btn tv2-btn-gold">
               Explore Systems <span>↓</span>
             </a>
-            <a href="contact.html?enquiry=Technology+Requirement" className="tv2-btn tv2-btn-outline">
+            <a href="/contact.html?enquiry=Technology+Requirement" className="tv2-btn tv2-btn-outline">
               Discuss a Requirement <span>→</span>
             </a>
           </div>
@@ -117,12 +117,12 @@ export function TechnologyHero() {
             </g>
 
             {/* BETTER JUDGMENT Plaque */}
-            <g className="tv2-judgment-plaque" transform="translate(320, 482)">
+            <g transform="translate(320, 482)"><g className="tv2-judgment-plaque">
               <rect x="-95" y="-16" width="190" height="32" rx="2" fill="#13131D" stroke="#C9A96E" strokeWidth="1" />
               <text x="0" y="5" textAnchor="middle" fill="#DEC28F" fontFamily="'JetBrains Mono', monospace" fontSize="10.5" fontWeight="600" letterSpacing="2">
                 BETTER JUDGMENT
               </text>
-            </g>
+            </g></g>
           </svg>
 
           {/* Spatial Labels inside the Stage Container */}
@@ -143,7 +143,7 @@ export function TechnologyHero() {
 
           <div className="tv2-stage-node tv2-snode-evidence">
             <div className="node-tag"><span className="node-dot" /> Evidence</div>
-            <span className="node-desc">Verifiable Telemetry</span>
+            <span className="node-desc">Verifiable Records</span>
           </div>
 
           <div className="tv2-stage-node tv2-snode-decisions">

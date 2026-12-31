@@ -12,65 +12,35 @@
   <meta property="og:url" content="https://enablemygrowth.com/about.html" />
   <meta property="og:image" content="https://enablemygrowth.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="favicon-128.png" />
-  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon-128.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="site-v3.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/site-v3.css" />
   <style>
     .v3-about-hero { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: end; }
     .v3-about-hero .emg-portrait-frame { max-width: 360px; justify-self: end; width: 100%; }
     .v3-countries-grid { columns: 3; column-gap: clamp(2rem, 4vw, 4rem); }
     .v3-country { break-inside: avoid; margin: 0 0 2.5rem; }
-    .v3-country h3 { font-family: var(--emg-serif); font-size: 1.6rem; font-weight: 400; color: var(--emg-text-bright); margin: 0 0 .9rem; padding-bottom: .7rem; border-bottom: 1px solid var(--emg-gold-border); display: flex; justify-content: space-between; align-items: baseline; }
-    .v3-country h3 span { font-family: var(--emg-mono); font-size: .66rem; letter-spacing: .16em; color: var(--emg-gold-dim); }
+    .v3-country h3 { font-family: var(--emg-serif); font-size: var(--fs-h3); font-weight: 400; color: var(--emg-text-bright); margin: 0 0 .9rem; padding-bottom: .7rem; border-bottom: 1px solid var(--emg-gold-border); display: flex; justify-content: space-between; align-items: baseline; }
+    .v3-country h3 span { font-family: var(--emg-mono); font-size: var(--fs-label); letter-spacing: 0.1em; color: var(--emg-gold-dim); }
     .v3-country ul { list-style: none; margin: 0; padding: 0; }
-    .v3-country li { font-size: .92rem; line-height: 1.5; color: var(--emg-text-muted); padding: .32rem 0; }
-    .v3-contact-layout { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }
-    .v3-contact-direct { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--emg-gold-border); font-size: .95rem; color: var(--emg-text-muted); line-height: 1.8; }
-    .v3-contact-direct a { color: var(--emg-gold); text-decoration: none; }
-    .v3-form-card { background: var(--emg-surface); border: 1px solid var(--emg-gold-hairline); padding: clamp(1.75rem, 3.5vw, 2.75rem); }
-    .v3-form-card .form-group label { font-family: var(--emg-mono); font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--emg-text-muted); }
-    @media (max-width: 1024px) { .v3-about-hero, .v3-contact-layout { grid-template-columns: 1fr; } .v3-about-hero .emg-portrait-frame { justify-self: start; max-width: 300px; } .v3-countries-grid { columns: 2; } }
+    .v3-country li { font-size: var(--fs-body); line-height: 1.5; color: var(--emg-text-muted); padding: .32rem 0; }
+    @media (max-width: 1024px) { .v3-about-hero { grid-template-columns: 1fr; } .v3-about-hero .emg-portrait-frame { justify-self: start; max-width: 300px; } .v3-countries-grid { columns: 2; } }
     @media (max-width: 640px) { .v3-countries-grid { columns: 1; } }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://enablemygrowth.com/#feras", "name": "Feras Banna", "jobTitle": "Founder and Lead Facilitator", "worksFor": {"@type": "Organization", "@id": "https://enablemygrowth.com/#org", "name": "Enable My Growth"}, "url": "https://enablemygrowth.com/about.html", "image": "https://enablemygrowth.com/feras-banna.jpg", "knowsAbout": ["Leadership development", "Hogan assessment", "Saville assessment", "Executive coaching", "Facilitation", "AI in the workplace"]}</script>
-  <link rel="stylesheet" href="site-chrome.css" />
+  <link rel="stylesheet" href="/site-chrome.css" />
 </head>
 <body>
+  <!-- emg:header -->
 
-  <nav id="site-nav" class="emg-chrome" aria-label="Primary navigation">
-    <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
-      <span class="nav-brand-symbol" aria-hidden="true"></span>
-      <span class="nav-brand-copy">
-        <b>Enable My <span>Growth</span></b>
-        <small>Feras Banna</small>
-      </span>
-    </a>
 
-    <ul class="nav-center-links" id="nav-links">
-      <li><a href="capabilities.html">Capabilities</a></li>
-      <li><a href="how-i-work.html">How I Work</a></li>
-      <li><a href="about.html" class="active" aria-current="page">About</a></li>
-      <li><a href="ideas.html">Insights</a></li>
-      <li class="v3-nav-tech-item"><a href="tech.html" class="v3-nav-tech">EMG Technology <span aria-hidden="true">&#8599;</span></a></li>
-      <li class="nav-cta-item"><a href="contact.html">Discuss a Program</a></li>
-    </ul>
-
-    <div class="nav-right-actions">
-      <a href="tech.html" class="v3-nav-tech v3-nav-tech-desktop">EMG Technology <span aria-hidden="true">&#8599;</span></a>
-      <a href="contact.html" class="btn-nav-cta">Discuss a Program</a>
-      <button class="nav-mobile-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <main>
+  <main id="main-content">
     <header class="v3-page-hero">
       <div class="emg-bound">
         <div class="v3-about-hero">
@@ -79,12 +49,12 @@
             <h1>Feras Banna, founder and <em>lead facilitator.</em></h1>
             <p class="v3-lead">I design and deliver leadership and capability development programs for organizations across the GCC and MENA, and every program is led by me.</p>
             <div class="hero-actions">
-              <a href="contact.html" class="btn-hero-primary">Discuss a Program <span>&rarr;</span></a>
-              <a href="speaking.html" class="btn-hero-ghost">Keynote Speaking</a>
+              <a href="/contact.html" class="btn-hero-primary">Discuss a Program <span>&rarr;</span></a>
+              <a href="/speaking.html" class="btn-hero-ghost">Keynote Speaking</a>
             </div>
           </div>
           <div class="emg-portrait-frame">
-            <img src="feras-banna.jpg" alt="Feras Banna, founder of Enable My Growth" class="emg-portrait-img" width="360" height="450" />
+            <img src="/feras-banna.jpg" alt="Feras Banna, founder of Enable My Growth" class="emg-portrait-img" width="360" height="450" />
             <div class="emg-portrait-caption"><span>FERAS BANNA</span><span>FOUNDER &amp; LEAD FACILITATOR</span></div>
           </div>
         </div>
@@ -107,7 +77,6 @@
       <div class="emg-bound">
         <div class="v3-two-col">
           <div>
-            <div class="emg-rail-num">01 // THE PRACTICE</div>
             <div class="emg-rail-label">What I Do</div>
             <h2 id="practice-title">Programs built around the context people actually work in.</h2>
           </div>
@@ -115,17 +84,16 @@
             <p>For more than twenty-five years I have developed leaders, managers and professionals across eight countries, in government, banking, energy, healthcare, telecommunications, aviation and infrastructure.</p>
             <p>The work spans leadership development, assessment, coaching, facilitation and keynotes. Whatever the format, one question keeps returning: <em>what conditions are shaping the judgment we are seeing here?</em></p>
             <p>That question is why every program starts with the audience and the situation, not with a course title. Enable My Growth is the founder-led practice that carries it.</p>
-            <a href="how-i-work.html" class="v3-text-link">How I work &rarr;</a>
+            <a href="/how-i-work.html" class="v3-text-link">How I work &rarr;</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="v3-section v3-design" aria-labelledby="creds-title">
+    <section class="v3-section v3-design emg-light" aria-labelledby="creds-title">
       <div class="emg-bound">
         <div class="v3-two-col">
           <div>
-            <div class="emg-rail-num">02 // CREDENTIALS</div>
             <div class="emg-rail-label">Specialisms</div>
             <h2 id="creds-title">Certified practice, not just experience.</h2>
           </div>
@@ -134,8 +102,8 @@
             <li><h3>Saville</h3><p>Certified practitioner.</p></li>
             <li><h3>Psytech</h3><p>Assessments delivered through Phoenix.</p></li>
             <li><h3>Executive coaching</h3><p>Coaching for 100+ leaders a year.</p></li>
-            <li><h3>Keynote speaking</h3><p>AI, leadership development, personal growth and technology for non-profits. <a href="speaking.html" style="color:var(--emg-gold);text-decoration:none;">See topics &rarr;</a></p></li>
-            <li><h3>Author</h3><p><em>Conditions Before Conviction</em>, in development. <a href="conditions-before-conviction.html" style="color:var(--emg-gold);text-decoration:none;">About the book &rarr;</a></p></li>
+            <li><h3>Keynote speaking</h3><p>AI, leadership development, personal growth and technology for non-profits. <a href="/speaking.html" style="color:var(--emg-gold);text-decoration:none;">See topics &rarr;</a></p></li>
+            <li><h3>Author</h3><p><em>Conditions Before Conviction</em>, in development. <a href="/conditions-before-conviction.html" style="color:var(--emg-gold);text-decoration:none;">About the book &rarr;</a></p></li>
           </ol>
         </div>
       </div>
@@ -145,7 +113,6 @@
       <div class="emg-bound">
         <div class="v3-head">
           <div>
-            <div class="emg-rail-num">03 // CLIENTS</div>
             <div class="emg-rail-label">Where the Work Has Been</div>
             <h2 id="clients-title">85 organizations across eight countries.</h2>
           </div>
@@ -161,14 +128,13 @@
       <div class="emg-bound">
         <div class="v3-ai-layout">
           <div>
-            <div class="emg-rail-num">04 // HOW I THINK</div>
             <div class="emg-rail-label">Perspective</div>
             <h2 id="thinking-title">Most explanations arrive too quickly.</h2>
           </div>
           <div>
             <p class="v3-lead">Organizations explain performance through personality, hesitation through motivation and disagreement through resistance. These explanations may contain truth, but they can close the inquiry before the conditions have been examined. My role is to create enough structure for a better question to emerge, and then help the people responsible act on it.</p>
-            <a href="philosophy.html" class="v3-text-link">Read the philosophy &rarr;</a>&nbsp;&nbsp;&nbsp;
-            <a href="ideas.html" class="v3-text-link">Insights &rarr;</a>
+            <a href="/philosophy.html" class="v3-text-link">Read the philosophy &rarr;</a>&nbsp;&nbsp;&nbsp;
+            <a href="/ideas.html" class="v3-text-link">Insights &rarr;</a>
           </div>
         </div>
       </div>
@@ -177,87 +143,20 @@
     <section class="emg-final-horizon">
       <div class="emg-bound">
         <div class="emg-horizon-inner">
-          <div class="emg-horizon-kicker">05 // DISCUSS A PROGRAM</div>
+          <div class="emg-horizon-kicker">DISCUSS A PROGRAM</div>
           <h2>What do your people need to do differently?</h2>
           <p>Tell me about the audience, the challenge and the outcome that matters. I&rsquo;ll come back with how a program could be shaped around it.</p>
-          <a href="contact.html" class="btn-hero-primary" style="padding:1.1rem 3.2rem; font-size:0.8rem;">Discuss a Program</a>
+          <a href="/contact.html" class="btn-hero-primary" style="padding:1.1rem 3.2rem; font-size:var(--fs-small);">Discuss a Program</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="emg-footer">
-    <div class="emg-bound">
-      <div class="emg-footer-grid">
-        <div class="emg-footer-brand-col">
-          <a class="nav-brand" href="index.html" aria-label="Enable My Growth home">
-            <span class="nav-brand-symbol" aria-hidden="true"></span>
-            <span class="nav-brand-copy">
-              <b>Enable My <span>Growth</span></b>
-              <small>Feras Banna</small>
-            </span>
-          </a>
-          <p class="emg-footer-creds">Leadership and capability development programs for organizations across the GCC and MENA.</p>
-        </div>
+  <!-- emg:footer -->
 
-        <div class="emg-footer-col">
-          <h4>Programs</h4>
-          <ul>
-            <li><a href="capabilities.html">Capabilities</a></li>
-            <li><a href="capabilities.html#assessment">Hogan Workshops</a></li>
-            <li><a href="how-i-work.html">How I Work</a></li>
-            <li><a href="contact.html">Discuss a Program</a></li>
-          </ul>
-        </div>
 
-        <div class="emg-footer-col">
-          <h4>About</h4>
-          <ul>
-            <li><a href="about.html">About Feras</a></li>
-            <li><a href="about.html#clients">Clients</a></li>
-            <li><a href="speaking.html">Keynote Speaking</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>Thinking &amp; Writing</h4>
-          <ul>
-            <li><a href="ideas.html">Insights</a></li>
-            <li><a href="philosophy.html">Philosophy</a></li>
-            <li><a href="conditions-before-conviction.html">Conditions Before Conviction</a></li>
-            <li><a href="books.html">Books</a></li>
-          </ul>
-        </div>
-
-        <div class="emg-footer-col">
-          <h4>More</h4>
-          <ul>
-            <li><a href="tech.html">EMG Technology &#8599;</a></li>
-            <li><a href="privacy.html">Privacy Notice</a></li>
-            <li><a href="terms.html">Terms</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="emg-footer-bottom">
-        <span>&copy; <span class="js-year">2026</span> Enable My Growth. All rights reserved.</span>
-        <span>Perspective changes what becomes possible.</span>
-      </div>
-    </div>
-    <script>document.querySelectorAll(".js-year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
-  </footer>
-
-  <script src="analytics.js"></script>
-  <script src="effects.js"></script>
-  <script>
-    const toggle = document.getElementById('nav-toggle');
-    const links = document.getElementById('nav-links');
-    if (toggle && links) {
-      toggle.addEventListener('click', () => {
-        const open = links.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', String(open));
-      });
-    }
-  </script>
+  <script src="/analytics.js"></script>
+  <script src="/effects.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

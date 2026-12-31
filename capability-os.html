@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CapabilityOS™ — Operational Infrastructure for Capability Delivery — Enable My Growth Tech</title>
+  <title>CapabilityOS™ | Enable My Growth</title>
   <meta name="description" content="CapabilityOS™ is purpose-built operational infrastructure for capability development organizations, academies, and providers — connecting people, structured evidence, and institutional memory." />
   <link rel="canonical" href="https://enablemygrowth.com/capability-os.html" />
   <meta property="og:title" content="CapabilityOS™ — Operational Infrastructure — Enable My Growth Tech" />
   <meta property="og:description" content="Operational infrastructure connecting participants, facilitators, sponsors, and verifiable proof of work." />
   <meta property="og:url" content="https://enablemygrowth.com/capability-os.html" />
   <meta property="og:image" content="https://enablemygrowth.com/og-image.jpg" />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="favicon-128.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon-128.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/style.css" />
   <style>
     /* ═══════════════════════════════════════════════════════════════════════════
        CAPABILITYOS™ NEO-TECH PRODUCT SPECIFICATION
@@ -31,12 +32,12 @@
       --cap-border-gold-faint: rgba(201, 169, 110, 0.12);
       --cap-gold: #c9a96e;
       --cap-gold-light: #dec28f;
-      --cap-gold-dim: #90764b;
+      --cap-gold-dim: #a88c5b;
       --cap-gold-faint: rgba(201, 169, 110, 0.08);
       --cap-text: #edeae3;
       --cap-text-bright: #ffffff;
       --cap-text-muted: #8d8da4;
-      --cap-text-subtle: #575770;
+      --cap-text-subtle: #8D8DA4;
       --cap-font-serif: 'Cormorant Garamond', Georgia, serif;
       --cap-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --cap-font-mono: 'JetBrains Mono', monospace;
@@ -70,8 +71,8 @@
     /* Editorial Typography */
     .cap-eyebrow {
       font-family: var(--cap-font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.24em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--cap-gold);
       display: inline-flex;
@@ -92,7 +93,7 @@
     .cap-heading-xl {
       font-family: var(--cap-font-serif);
       font-weight: 300;
-      font-size: clamp(2.5rem, 4.8vw, 4.2rem);
+      font-size: var(--fs-h1);
       line-height: 1.1;
       color: var(--cap-text-bright);
       letter-spacing: -0.015em;
@@ -102,7 +103,7 @@
     .cap-heading-lg {
       font-family: var(--cap-font-serif);
       font-weight: 300;
-      font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+      font-size: var(--fs-h2);
       line-height: 1.18;
       color: var(--cap-text-bright);
       letter-spacing: -0.01em;
@@ -110,7 +111,7 @@
     }
 
     .cap-lead {
-      font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+      font-size: var(--fs-lead);
       line-height: 1.8;
       color: var(--cap-text-muted);
       font-weight: 300;
@@ -136,8 +137,8 @@
 
     .cap-status-tag {
       font-family: var(--cap-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       padding: 0.25rem 0.65rem;
       border-radius: 9999px;
@@ -148,8 +149,8 @@
 
     .cap-edition-tag {
       font-family: var(--cap-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--cap-text-subtle);
     }
@@ -166,8 +167,8 @@
       color: #07070a;
       padding: 0.85rem 1.65rem;
       font-family: var(--cap-font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       font-weight: 500;
       border: 1px solid var(--cap-gold);
@@ -189,8 +190,8 @@
       color: var(--cap-text);
       padding: 0.85rem 1.65rem;
       font-family: var(--cap-font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       border: 1px solid var(--cap-border-light);
       display: inline-flex;
@@ -221,14 +222,14 @@
 
     .cap-premise-quote {
       font-family: var(--cap-font-serif);
-      font-size: 1.45rem;
+      font-size: var(--fs-h3);
       font-style: italic;
       color: var(--cap-text-bright);
       line-height: 1.4;
     }
 
     .cap-premise-body {
-      font-size: 0.88rem;
+      font-size: var(--fs-small);
       color: var(--cap-text-muted);
       line-height: 1.75;
     }
@@ -285,36 +286,36 @@
 
     .cap-ctx-num {
       font-family: var(--cap-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--cap-gold);
       text-transform: uppercase;
     }
 
     .cap-ctx-role {
       font-family: var(--cap-font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.12em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--cap-text-subtle);
     }
 
     .cap-ctx-title {
       font-family: var(--cap-font-serif);
-      font-size: 1.6rem;
+      font-size: var(--fs-h3);
       color: var(--cap-text-bright);
       margin-bottom: 0.5rem;
     }
 
     .cap-ctx-desc {
-      font-size: 0.85rem;
+      font-size: var(--fs-small);
       color: var(--cap-text-muted);
       line-height: 1.65;
       margin-bottom: 1rem;
     }
 
     .cap-ctx-highlight {
-      font-size: 0.78rem;
+      font-size: var(--fs-label);
       font-style: italic;
       color: var(--cap-gold-light);
       border-top: 1px solid var(--cap-border);
@@ -394,8 +395,8 @@
 
     .cap-pipe-num {
       font-family: var(--cap-font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--cap-text-subtle);
     }
 
@@ -417,7 +418,7 @@
 
     .cap-pipe-name {
       font-family: var(--cap-font-mono);
-      font-size: 0.76rem;
+      font-size: var(--fs-label);
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--cap-text-muted);
@@ -437,8 +438,8 @@
 
     .cap-pipe-stage-label {
       font-family: var(--cap-font-mono);
-      font-size: 0.66rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       color: var(--cap-gold);
       margin-bottom: 0.6rem;
       display: block;
@@ -446,7 +447,7 @@
 
     .cap-pipe-title {
       font-family: var(--cap-font-serif);
-      font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+      font-size: var(--fs-h3);
       font-weight: 300;
       color: var(--cap-text-bright);
       line-height: 1.3;
@@ -454,7 +455,7 @@
     }
 
     .cap-pipe-text {
-      font-size: 0.94rem;
+      font-size: var(--fs-body);
       line-height: 1.8;
       color: var(--cap-text-muted);
     }
@@ -469,16 +470,16 @@
 
     .cap-telemetry-val {
       font-family: var(--cap-font-mono);
-      font-size: 1.35rem;
+      font-size: var(--fs-title);
       color: var(--cap-gold-light);
       font-weight: 400;
       display: block;
     }
 
     .cap-telemetry-lbl {
-      font-size: 0.72rem;
+      font-size: var(--fs-label);
       font-family: var(--cap-font-mono);
-      letter-spacing: 0.14em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--cap-text-subtle);
     }
@@ -511,8 +512,8 @@
 
     .cap-mesh-role {
       font-family: var(--cap-font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.18em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--cap-gold);
       margin-bottom: 0.5rem;
@@ -520,14 +521,14 @@
 
     .cap-mesh-title {
       font-family: var(--cap-font-serif);
-      font-size: 1.2rem;
+      font-size: var(--fs-title);
       color: var(--cap-text-bright);
       margin-bottom: 0.6rem;
       line-height: 1.3;
     }
 
     .cap-mesh-desc {
-      font-size: 0.82rem;
+      font-size: var(--fs-small);
       color: var(--cap-text-muted);
       line-height: 1.65;
     }
@@ -548,8 +549,8 @@
     .cap-comp-header-cell {
       padding: 1.2rem 2rem;
       font-family: var(--cap-font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
+      font-size: var(--fs-label);
+      letter-spacing: 0.1em;
       text-transform: uppercase;
     }
 
@@ -565,7 +566,7 @@
 
     .cap-comp-cell {
       padding: 1.25rem 2rem;
-      font-size: 0.9rem;
+      font-size: var(--fs-body);
       line-height: 1.65;
     }
 
@@ -595,15 +596,16 @@
       .cap-comp-trad { border-right: none; border-bottom: 1px solid var(--cap-border); }
     }
   </style>
-  <link rel="stylesheet" href="site-chrome.css" />
+  <link rel="stylesheet" href="/site-chrome.css" />
 </head>
 <body>
-  <main>
+  <!-- emg:header -->
+  <main id="main-content">
     <!-- ═══ HERO ═══ -->
-    <header class="cap-hero" role="banner">
+    <header class="cap-hero" >
       <div class="cap-container">
         <nav class="tech-breadcrumb" aria-label="Breadcrumb">
-          <a href="tech.html">Enable My Growth Tech</a>
+          <a href="/tech.html">Enable My Growth Tech</a>
           <span>/</span>
           <span>Platforms</span>
           <span>/</span>
@@ -622,13 +624,13 @@
         </p>
 
         <div class="cap-hero-actions">
-          <a href="contact.html?enquiry=CapabilityOS+Demonstration" class="btn-cap-gold">
+          <a href="/contact.html?enquiry=CapabilityOS+Demonstration" class="btn-cap-gold">
             Request Demonstration <span>→</span>
           </a>
           <a href="#pipeline" class="btn-cap-outline">
             Explore Architecture <span>↓</span>
           </a>
-          <a href="tech.html" class="btn-cap-outline">
+          <a href="/tech.html" class="btn-cap-outline">
             ← Back to Tech Hub
           </a>
         </div>
@@ -699,22 +701,22 @@
         <p class="cap-eyebrow"><span class="cap-eyebrow-dot"></span> Core Pipeline Architecture</p>
         <h2 class="cap-heading-lg">Connecting people, evidence, and institutional memory.</h2>
         <p class="cap-lead">
-          A four-stage telemetry pipeline that organizes action deliverables and participant artifacts as verifiable proof of work over time.
+          A four-stage pipeline that organizes action deliverables and participant artifacts as verifiable proof of work over time.
         </p>
 
         <div class="cap-pipeline-container" style="margin-top:3.5rem;">
           <div class="cap-pipeline-header">
             <div style="display:inline-flex; align-items:center; gap:0.5rem;">
-              <span style="font-family:var(--cap-font-mono); font-size:0.72rem; color:var(--cap-gold); letter-spacing:0.16em;">PIPELINE SPEC</span>
+              <span style="font-family:var(--cap-font-mono); font-size:var(--fs-label); color:var(--cap-gold); letter-spacing:0.1em;">PIPELINE SPEC</span>
               <span style="color:var(--cap-border-light);">/</span>
-              <span id="activeContextBadge" style="font-family:var(--cap-font-mono); font-size:0.72rem; color:var(--cap-text-muted); text-transform:uppercase;">Active Context: Provider</span>
+              <span id="activeContextBadge" style="font-family:var(--cap-font-mono); font-size:var(--fs-label); color:var(--cap-text-muted); text-transform:uppercase;">Active Context: Provider</span>
             </div>
-            <span id="activeContextHighlight" style="font-family:var(--cap-font-serif); font-size:0.95rem; font-style:italic; color:var(--cap-gold-light);">
+            <span id="activeContextHighlight" style="font-family:var(--cap-font-serif); font-size:var(--fs-body); font-style:italic; color:var(--cap-gold-light);">
               Unified facilitator coordination with client-sponsor transparency.
             </span>
           </div>
 
-          <div class="cap-pipeline-nav" role="tablist">
+          <div class="cap-pipeline-nav" role="group" aria-label="Select a stage">
             <button type="button" class="cap-pipe-btn active" onclick="setCapStep(1)">
               <div class="cap-pipe-indicator">
                 <span class="cap-pipe-num">01</span>
@@ -755,7 +757,7 @@
             </div>
 
             <div class="cap-telemetry-spec">
-              <span style="font-family:var(--cap-font-mono); font-size:0.68rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--cap-gold-dim);">VERIFIED TELEMETRY</span>
+              <span style="font-family:var(--cap-font-mono); font-size:var(--fs-label); letter-spacing:0.1em; text-transform:uppercase; color:var(--cap-gold-dim);">Records</span>
               <div id="telemetryBox">
                 <div style="margin-bottom:1.25rem;">
                   <span class="cap-telemetry-val">Verifiable</span>
@@ -863,10 +865,10 @@
           Schedule an operational briefing to see how CapabilityOS can support your internal academy or provider delivery practice.
         </p>
         <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
-          <a href="contact.html?enquiry=CapabilityOS+Demonstration" class="btn-cap-gold">
+          <a href="/contact.html?enquiry=CapabilityOS+Demonstration" class="btn-cap-gold">
             Request Platform Briefing <span>→</span>
           </a>
-          <a href="tech.html" class="btn-cap-outline">
+          <a href="/tech.html" class="btn-cap-outline">
             Explore Full Technology Ecosystem
           </a>
         </div>
@@ -874,9 +876,8 @@
     </section>
   </main>
 
-  <script src="analytics.js"></script>
-  <script src="effects.js"></script>
-  <script src="nav.js"></script>
+  <!-- emg:footer -->
+
   <script>
     const capContexts = [
       {
@@ -964,5 +965,8 @@
       `;
     }
   </script>
+  <script src="/analytics.js"></script>
+  <script src="/effects.js"></script>
+  <script src="/site.js"></script>
 </body>
 </html>

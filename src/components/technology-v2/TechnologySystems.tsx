@@ -21,8 +21,6 @@ export function TechnologySystems() {
             <div className="tv2-panel-inner">
               <div className="tv2-card-meta">
                 <div className="tv2-system-index">
-                  <span className="tv2-index-tag">SYS-01</span>
-                  <span className="tv2-index-divider">/</span>
                   <span className="tv2-eyebrow" style={{ margin: 0 }}>Core Operating Platform</span>
                 </div>
                 <span className="tv2-status-badge active">
@@ -54,10 +52,10 @@ export function TechnologySystems() {
             </div>
 
             <div className="tv2-card-actions">
-              <a href="capability-os.html" className="tv2-btn tv2-btn-gold">
+              <a href="/capability-os.html" className="tv2-btn tv2-btn-gold">
                 Explore CapabilityOS <span>→</span>
               </a>
-              <a href="contact.html?enquiry=CapabilityOS+Demonstration" className="tv2-btn tv2-btn-outline">
+              <a href="/contact.html?enquiry=CapabilityOS+Demonstration" className="tv2-btn tv2-btn-outline">
                 Platform Briefing
               </a>
             </div>
@@ -68,8 +66,6 @@ export function TechnologySystems() {
             <div className="tv2-panel-inner">
               <div className="tv2-card-meta">
                 <div className="tv2-system-index">
-                  <span className="tv2-index-tag">SYS-02</span>
-                  <span className="tv2-index-divider">/</span>
                   <span className="tv2-eyebrow" style={{ margin: 0 }}>Strategy &amp; Executive</span>
                 </div>
                 <span className="tv2-status-badge">
@@ -97,11 +93,11 @@ export function TechnologySystems() {
             </div>
 
             <div className="tv2-card-actions">
-              <a href="ai-thinking-studio.html" className="tv2-btn tv2-btn-gold">
+              <a href="/ai-thinking-studio.html" className="tv2-btn tv2-btn-gold">
                 Explore Thinking Studio <span>→</span>
               </a>
-              <a href="https://studio.enablemygrowth.com/" target="_blank" rel="noopener noreferrer" className="tv2-btn tv2-btn-outline">
-                Enter Studio <span>↗</span>
+              <a href="/contact.html?enquiry=AI+Thinking+Studio+Access" className="tv2-btn tv2-btn-outline">
+                Request Access
               </a>
             </div>
           </article>
@@ -111,8 +107,6 @@ export function TechnologySystems() {
             <div className="tv2-panel-inner">
               <div className="tv2-card-meta">
                 <div className="tv2-system-index">
-                  <span className="tv2-index-tag">SYS-03</span>
-                  <span className="tv2-index-divider">/</span>
                   <span className="tv2-eyebrow" style={{ margin: 0 }}>Human Judgment</span>
                 </div>
                 <span className="tv2-status-badge">
@@ -130,7 +124,7 @@ export function TechnologySystems() {
               <div className="tv2-feature-spec-grid">
                 <div className="tv2-spec-item">
                   <span className="tv2-spec-key">SITUATIONAL MAPPING</span>
-                  <span className="tv2-spec-val">Contextualizes psychometric telemetry with operating realities.</span>
+                  <span className="tv2-spec-val">Reads psychometric evidence against operating realities.</span>
                 </div>
                 <div className="tv2-spec-item">
                   <span className="tv2-spec-key">PRIMARY USERS</span>
@@ -140,10 +134,10 @@ export function TechnologySystems() {
             </div>
 
             <div className="tv2-card-actions">
-              <a href="contextual.html" className="tv2-btn tv2-btn-outline">
+              <a href="/contextual.html" className="tv2-btn tv2-btn-outline">
                 Explore Contextual <span>→</span>
               </a>
-              <a href="contact.html?enquiry=Contextual+Practitioner+Access" className="tv2-btn tv2-btn-outline">
+              <a href="/contact.html?enquiry=Contextual+Practitioner+Access" className="tv2-btn tv2-btn-outline">
                 Inquire Access
               </a>
             </div>
@@ -154,8 +148,6 @@ export function TechnologySystems() {
             <div className="tv2-panel-inner">
               <div className="tv2-card-meta">
                 <div className="tv2-system-index">
-                  <span className="tv2-index-tag">SYS-04</span>
-                  <span className="tv2-index-divider">/</span>
                   <span className="tv2-eyebrow" style={{ margin: 0 }}>Deterministic Engineering</span>
                 </div>
                 <span className="tv2-status-badge">
@@ -172,15 +164,26 @@ export function TechnologySystems() {
             </div>
 
             <div className="tv2-card-actions">
-              <a href="phys-valid.html" className="tv2-btn tv2-btn-outline">
+              <a href="/phys-valid.html" className="tv2-btn tv2-btn-outline">
                 Explore Phys-Valid <span>→</span>
               </a>
-              <a href="contact.html?enquiry=Phys-Valid+Pilot" className="tv2-btn tv2-btn-outline">
+              <a href="/contact.html?enquiry=Phys-Valid+Pilot" className="tv2-btn tv2-btn-outline">
                 Discuss Pilot Access
               </a>
             </div>
           </article>
         </div>
+
+        <aside className="tv2-also" aria-label="AutoPaginate">
+          <div>
+            <p className="tv2-eyebrow">Chrome Extension</p>
+            <h3 className="tv2-system-title">AutoPaginate</h3>
+            <p className="tv2-system-summary">Turns webpages and multi-page web documents into a single PDF. Free to use, with a Personal plan.</p>
+          </div>
+          <a href="/autopaginate/" className="tv2-btn tv2-btn-outline">
+            Explore AutoPaginate <span>→</span>
+          </a>
+        </aside>
       </div>
     </section>
   );

@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import React from 'react';
 import Script from 'next/script';
 import '../../style.css';
@@ -45,6 +45,7 @@ export default function RootLayout({
       <body className="tech-page-body">
         {children}
         <Script src="/analytics.js" strategy="afterInteractive" />
+        <Script src="/site.js" strategy="afterInteractive" />
       </body>
     </html>
   );
